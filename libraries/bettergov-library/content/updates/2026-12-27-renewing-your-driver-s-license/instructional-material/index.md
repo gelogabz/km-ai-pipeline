@@ -1,7 +1,7 @@
 # Renewing your driver's license
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** Licensed driver
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source guide](https://bettergov.ph/guides/drivers)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/drivers)
 
 ## What you'll be able to do
 

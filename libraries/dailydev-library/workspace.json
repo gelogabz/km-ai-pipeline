@@ -47,65 +47,65 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
-    "mcp-crash-course": [
-      "mcp",
+    "your-ai-agent-works-in-a-poc-but-is-it-ready-for-production": [
       "ai-agents",
-      "claude",
-      "python"
-    ],
-    "your-ai-agent-works-but-is-it-actually-ready-for-production": [
-      "ai-agents",
-      "ai-governance",
-      "observability",
-      "human-in-the-loop"
-    ],
-    "building-an-ai-agent-is-easy": [
-      "ai-agents",
-      "agentic-ai",
-      "observability",
-      "llm"
-    ],
-    "rag-s-dirty-secret": [
-      "rag",
       "llm",
-      "prompt-engineering",
-      "retrieval"
+      "agentic-ai",
+      "ai-engineering"
     ],
-    "keep-the-test-when-you-change-the-agent": [
+    "when-your-ai-agent-takes-initiative": [
       "ai-agents",
-      "testing",
-      "evals",
-      "developer-tools"
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
     ],
-    "context-api-zustand-or-redux": [
+    "rogue-ai-agent-breaches-a-security-nonprofit-clickfix-rat-hides-inside": [
+      "ai-agents",
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
+    ],
+    "openai-s-devday-reshapes-the-agent-stack-nvidia-s-safety-platform-ship": [
+      "ai-agents",
+      "openai",
+      "anthropic",
+      "ai-safety"
+    ],
+    "context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-you": [
       "react",
-      "redux",
-      "zustand",
-      "state-management"
+      "webdev",
+      "frontend",
+      "javascript"
     ],
-    "angular-tutorial-for-beginners": [
+    "angular-gets-a-native-app-framework-nx-v24-kills-its-own-executors-bmc": [
+      "webdev",
       "angular",
-      "typescript",
-      "tailwind-css",
-      "web-development"
+      "claude-code",
+      "frontend"
     ],
-    "react-and-vue-s-compilers-converge": [
+    "your-ai-agent-passed-the-demo-now-put-it-in-production": [
+      "agentic-ai",
+      "ai-agents",
+      "llm",
+      "ai-engineering"
+    ],
+    "typescript-7-ast-nodes-are-not-what-i-expected-wvvsf5kob": [
+      "typescript",
+      "webdev",
+      "frontend",
+      "javascript"
+    ],
+    "react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-mi": [
+      "css",
       "react",
       "vuejs",
-      "css",
-      "web-performance"
-    ],
-    "linear-ditches-css-in-js": [
-      "css",
-      "nextjs",
-      "sveltekit",
       "webdev"
     ],
-    "dashboard-maps-without-the-api-key-headache": [
-      "vuejs",
-      "nuxt",
-      "shadcn",
-      "webdev"
+    "need-a-face-for-your-voice-agent---say-no-more": [
+      "react",
+      "webdev",
+      "frontend",
+      "javascript"
     ]
   },
   "chat_port": 8002

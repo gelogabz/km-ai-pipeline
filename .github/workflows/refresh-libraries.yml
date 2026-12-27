@@ -32,6 +32,7 @@ jobs:
             needs_node: false
             paths: >-
               libraries/dailydev-library/source.json
+              libraries/dailydev-library/workspace.json
               libraries/dailydev-library/data/vault.jsonl
               libraries/dailydev-library/data/guides.json
               libraries/dailydev-library/data/source-map.json

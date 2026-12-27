@@ -1,7 +1,7 @@
 # Claiming your SSS pension
 
 **Category:** Benefits · **Type:** How-to guide · **Audience:** Public · **Persona:** SSS member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/sss-claim)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/sss-claim)
 
 ## What you'll be able to do
 

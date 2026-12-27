@@ -1,7 +1,7 @@
 # Getting a Philippine passport
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** First-time or renewing applicant
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [Source guide](https://bettergov.ph/guides/passport)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/passport)
 
 ## What you'll be able to do
 

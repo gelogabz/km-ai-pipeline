@@ -2,15 +2,15 @@
 
 Each approved post has three Markdown pages: a lesson, a learning path, and a knowledge check. The site pages are built from those files.
 
-## Dashboard maps without the API key headache: 74 shadcn-style Vue examples
+## Your AI Agent Works. But Is It Actually Ready for Production?
 
-Web Development · 2026-09-28 · run `2026-12-27-dashboard-maps-without-the-api-key-headache-74-s`
+AI Agents · 2026-10-02 · run `2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for`
 
-[Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
+[Source post](https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9)
 
-- [Instructional material](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/)
-- [Learning path](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/)
-- [Knowledge check](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/)
+- [Instructional material](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/)
+- [Learning path](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/)
+- [Knowledge check](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/)
 
 ## Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off
 
@@ -21,6 +21,26 @@ Web Development · 2026-10-01 · run `2026-12-27-linear-ditches-css-in-js-for-st
 - [Instructional material](/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/instructional-material/)
 - [Learning path](/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/learning-path/)
 - [Knowledge check](/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/quiz/)
+
+## Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.
+
+AI Agents · 2026-10-01 · run `2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher`
+
+[Source post](https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc)
+
+- [Instructional material](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/)
+- [Learning path](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/)
+- [Knowledge check](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/)
+
+## Context API, Zustand, or Redux — which one actually deserves a spot in your app?
+
+Web Development · 2026-09-30 · run `2026-12-27-context-api-zustand-or-redux-which-one-actually-`
+
+[Source post](https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk)
+
+- [Instructional material](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/)
+- [Learning path](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/)
+- [Knowledge check](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/)
 
 ## React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration
 
@@ -42,16 +62,6 @@ Web Development · 2026-09-29 · run `2026-12-27-angular-tutorial-for-beginners-
 - [Learning path](/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/learning-path/)
 - [Knowledge check](/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/quiz/)
 
-## Context API, Zustand, or Redux — which one actually deserves a spot in your app?
-
-Web Development · 2026-09-30 · run `2026-12-27-context-api-zustand-or-redux-which-one-actually-`
-
-[Source post](https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk)
-
-- [Instructional material](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/)
-- [Learning path](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/)
-- [Knowledge check](/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/)
-
 ## Keep the Test When You Change the Agent
 
 AI Agents · 2026-09-29 · run `2026-12-27-keep-the-test-when-you-change-the-agent`
@@ -72,25 +82,15 @@ AI Agents · 2026-09-29 · run `2026-12-27-rag-s-dirty-secret-your-retrieval-isn
 - [Learning path](/updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/learning-path/)
 - [Knowledge check](/updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/quiz/)
 
-## Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.
+## Dashboard maps without the API key headache: 74 shadcn-style Vue examples
 
-AI Agents · 2026-10-01 · run `2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher`
+Web Development · 2026-09-28 · run `2026-12-27-dashboard-maps-without-the-api-key-headache-74-s`
 
-[Source post](https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc)
+[Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
 
-- [Instructional material](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/)
-- [Learning path](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/)
-- [Knowledge check](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/)
-
-## Your AI Agent Works. But Is It Actually Ready for Production?
-
-AI Agents · 2026-10-02 · run `2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for`
-
-[Source post](https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9)
-
-- [Instructional material](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/)
-- [Learning path](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/)
-- [Knowledge check](/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/)
+- [Instructional material](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/)
+- [Learning path](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/)
+- [Knowledge check](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/)
 
 ## MCP Crash Course: Model Context Protocol Explained (Simply)
 

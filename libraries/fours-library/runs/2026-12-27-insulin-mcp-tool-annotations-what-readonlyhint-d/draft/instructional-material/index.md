@@ -1,7 +1,7 @@
 # Insulin: MCP Tool Annotations: What readOnlyHint Decides
 
 **Domain:** Fours · **Type:** What's New · **Audience:** Tracker · **Persona:** Sales Operations & Biz Tech
-**Published:** 2026-12-15 · **Status:** UPDATED · **Relevancy:** ●●●○○ · **Source:** [Fours What's New](https://www.insulin.dev/blog/mcp-tool-annotations/)
+**Published:** 2026-12-15 · **Status:** UPDATED · **Source:** [Fours What's New](https://www.insulin.dev/blog/mcp-tool-annotations/)
 
 ## What you'll be able to do
 

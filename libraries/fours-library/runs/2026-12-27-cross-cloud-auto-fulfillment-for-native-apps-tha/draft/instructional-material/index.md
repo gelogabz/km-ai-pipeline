@@ -1,7 +1,7 @@
 # Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables
 
 **Domain:** Snowflake · **Type:** What's New · **Audience:** Tracker · **Persona:** Sales Operations & Biz Tech
-**Published:** 2026-11-17 · **Status:** NEW · **Relevancy:** ●●○○○ · **Source:** [Snowflake What's New](https://docs.snowflake.com/en/release-notes/2026/other/2026-11-17-native-apps-iceberg-laf)
+**Published:** 2026-11-17 · **Status:** NEW · **Source:** [Snowflake What's New](https://docs.snowflake.com/en/release-notes/2026/other/2026-11-17-native-apps-iceberg-laf)
 
 ## What you'll be able to do
 

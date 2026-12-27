@@ -1,7 +1,7 @@
 # Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off
 
 **Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Frontend developer
-**Reviewed:** 2026-10-01 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9)
+**Reviewed:** 2026-10-01 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9)
 
 ## What you'll be able to do
 

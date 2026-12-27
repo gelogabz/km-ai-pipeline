@@ -1,7 +1,7 @@
 # MCP Crash Course: Model Context Protocol Explained (Simply)
 
 **Category:** AI Agents · **Type:** Explainer · **Audience:** Public · **Persona:** AI engineer
-**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source post](https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb)
+**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb)
 
 ## What you'll be able to do
 

@@ -1,7 +1,7 @@
 # Pag-IBIG Fund Membership
 
 **Category:** Benefits · **Type:** How-to guide · **Audience:** Public · **Persona:** Pag-IBIG member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source guide](https://bettergov.ph/guides/pagibig)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/pagibig)
 
 ## What you'll be able to do
 

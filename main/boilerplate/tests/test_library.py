@@ -210,7 +210,8 @@ class TestLibraryFlow(unittest.TestCase):
         self.assertIn("## Key concepts", self.draft_material)
         self.assertIn("## Try it", self.draft_material)
         self.assertIn(f"**Category:** {self.guide['category']}", self.draft_material)
-        self.assertIn("**Relevancy:**", self.draft_material)
+        self.assertNotIn("**Relevancy:**", self.draft_material)
+        self.assertNotIn("●", self.draft_material)
         self.assertIn("## What you'll be able to do", self.draft_path)
         self.assertIn("## Steps", self.draft_path)
         self.assertIn("Apply it to your work", self.draft_path)
@@ -300,6 +301,8 @@ class TestLibraryFlow(unittest.TestCase):
         self.assertIn('href="updates/', self.site_index)
         published_ids = [entry["run_id"] for entry in self.published_manifest["runs"]]
         self.assertIn(self.main_run.name, published_ids)
+        source_dates = [entry["source_update"]["date"] for entry in self.published_manifest["runs"]]
+        self.assertEqual(source_dates, sorted(source_dates, reverse=True))
         vault_lines = (POC_ROOT / "data" / "published-vault.jsonl").read_text(encoding="utf-8").splitlines()
         units = [json.loads(line) for line in vault_lines if line.strip()]
         self.assertTrue(any(unit["meta"]["run_id"] == self.main_run.name for unit in units))

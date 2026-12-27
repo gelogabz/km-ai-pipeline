@@ -1,7 +1,7 @@
 # Apply for NBI Clearance online
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** Clearance applicant
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/nbi)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/nbi)
 
 ## What you'll be able to do
 

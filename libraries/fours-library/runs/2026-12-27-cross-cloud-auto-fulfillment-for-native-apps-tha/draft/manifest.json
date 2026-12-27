@@ -45,11 +45,6 @@
   }
  },
  "status_label": "NEW",
- "relevancy": {
-  "score": 3,
-  "max": 8,
-  "dots": "●●○○○"
- },
  "objectives": [
   "Describe what changed in the Snowflake update from 2026-11-17 in one or two sentences.",
   "Identify 3 key concepts connected to the update: Cortex Agents and MCP Servers — Snowflake, Limited Trial Listing — Snowflake, Snowflake Marketplace — Snowflake.",

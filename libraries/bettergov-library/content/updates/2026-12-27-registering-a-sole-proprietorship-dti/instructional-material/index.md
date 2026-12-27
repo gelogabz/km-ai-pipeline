@@ -1,7 +1,7 @@
 # Registering a sole proprietorship (DTI)
 
 **Category:** Business · **Type:** How-to guide · **Audience:** Public · **Persona:** Business owner
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source guide](https://bettergov.ph/guides/dti)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/dti)
 
 ## What you'll be able to do
 

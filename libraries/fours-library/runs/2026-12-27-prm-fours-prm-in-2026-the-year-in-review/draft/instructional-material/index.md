@@ -1,7 +1,7 @@
 # PRM Fours PRM in 2026: The Year in Review
 
 **Domain:** Fours · **Type:** What's New · **Audience:** Tracker · **Persona:** Partnerships & Alliances
-**Published:** 2026-12-17 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [Fours What's New](https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/)
+**Published:** 2026-12-17 · **Status:** UPDATED · **Source:** [Fours What's New](https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/)
 
 ## What you'll be able to do
 

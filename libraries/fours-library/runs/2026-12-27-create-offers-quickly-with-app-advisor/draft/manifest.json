@@ -45,11 +45,6 @@
   }
  },
  "status_label": "UPDATED",
- "relevancy": {
-  "score": 7,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what changed in the Azure update from 2026-12-18 in one or two sentences.",
   "Identify 3 key concepts connected to the update: Microsoft Marketplace — Azure, Partner Center — Azure, Partner Center Agent — Azure.",

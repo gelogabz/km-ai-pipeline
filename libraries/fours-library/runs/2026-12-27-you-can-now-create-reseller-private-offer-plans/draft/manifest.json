@@ -45,11 +45,6 @@
   }
  },
  "status_label": "NEW",
- "relevancy": {
-  "score": 3,
-  "max": 8,
-  "dots": "●●○○○"
- },
  "objectives": [
   "Describe what changed in the GCP update from 2026-11-08 in one or two sentences.",
   "Identify 3 key concepts connected to the update: Reseller Program — GCP, Private Offer — AWS, Reseller Private Offer Plan (RPOP) — GCP.",

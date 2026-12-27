@@ -24,7 +24,7 @@ cd libraries/__LIBRARY_SLUG__-library
 ./run.sh ingest                                    # build vault from source.json
 ./run.sh discover --guide <topic-slug>             # or --query "...", or --default
 ./run.sh report approve <run-id>                   # Gate 1
-./run.sh products approve <run-id>                 # Gate 2
+./run.sh products approve <run-id> --reviewer "Name"  # Gate 2; reviewer is logged when a workspace log exists
 uv run python bot/web.py --port 8000               # site + local Ollama chat
 ```
 

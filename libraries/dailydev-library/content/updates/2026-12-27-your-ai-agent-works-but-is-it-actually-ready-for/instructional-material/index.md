@@ -1,7 +1,7 @@
 # Your AI Agent Works. But Is It Actually Ready for Production?
 
 **Category:** AI Agents · **Type:** Explainer · **Audience:** Public · **Persona:** AI engineer
-**Reviewed:** 2026-10-02 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source post](https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9)
+**Reviewed:** 2026-10-02 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9)
 
 ## What you'll be able to do
 

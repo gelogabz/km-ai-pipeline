@@ -45,11 +45,6 @@
   }
  },
  "status_label": "NEW",
- "relevancy": {
-  "score": 8,
-  "max": 8,
-  "dots": "●●●●●"
- },
  "objectives": [
   "Describe what changed in the AWS update from 2026-12-15 in one or two sentences.",
   "Identify 3 key concepts connected to the update: Tax Details Dashboard — AWS, Marketplace Tax Management — GCP, Marketplace Tax Management — Azure.",

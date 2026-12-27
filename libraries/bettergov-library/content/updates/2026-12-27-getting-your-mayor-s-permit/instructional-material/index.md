@@ -1,7 +1,7 @@
 # Getting your Mayor's Permit
 
 **Category:** Business · **Type:** How-to guide · **Audience:** Public · **Persona:** Business owner
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/mayors)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/mayors)
 
 ## What you'll be able to do
 

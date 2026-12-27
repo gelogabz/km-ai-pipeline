@@ -55,7 +55,11 @@ def _backup_library(cls):
     tmp = tempfile.TemporaryDirectory()
     root = Path(tmp.name)
     dirs = ("runs", "content", "site")
-    files = ("data/published.json", "data/published-vault.jsonl")
+    files = ("data/published.json", "data/published-vault.jsonl", "data/vault.jsonl", "data/guides.json", "data/source-map.json")
+    review_log = POC_ROOT.parents[1] / "contexts" / "review-log.md"
+    review_log_backup = root / "review-log.md"
+    if review_log.exists():
+        shutil.copy2(review_log, review_log_backup)
     for rel in dirs:
         source = POC_ROOT / rel
         if source.exists():
@@ -81,6 +85,10 @@ def _backup_library(cls):
                 target = POC_ROOT / rel
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+        if review_log.exists() and review_log_backup.exists():
+            shutil.copy2(review_log_backup, review_log)
+        elif review_log.exists() and not review_log_backup.exists():
+            review_log.unlink()
         tmp.cleanup()
 
     cls.addClassCleanup(restore)
@@ -99,7 +107,7 @@ class TestLibraryFlow(unittest.TestCase):
         cls.source_map = load("data/source-map.json")
         cls.workspace = load("workspace.json")
         cls.guides = load("data/guides.json")
-        cls.main_slug = next(iter(cls.workspace["topic_concepts"]))
+        cls.main_slug = cls.guides[0]["slug"]
         cls.guide = next(guide for guide in cls.guides if guide["slug"] == cls.main_slug)
 
         cls.rejected_run = discover(cls.main_slug)
@@ -212,7 +220,8 @@ class TestLibraryFlow(unittest.TestCase):
         self.assertIn("## Key concepts", self.draft_material)
         self.assertIn("## Try it", self.draft_material)
         self.assertIn(f"**Category:** {self.guide['category']}", self.draft_material)
-        self.assertIn("**Relevancy:**", self.draft_material)
+        self.assertNotIn("**Relevancy:**", self.draft_material)
+        self.assertNotIn("●", self.draft_material)
         self.assertIn("## What you'll be able to do", self.draft_path)
         self.assertIn("## Steps", self.draft_path)
         self.assertIn("### 2. Get ready to read", self.draft_path)
@@ -304,6 +313,13 @@ class TestLibraryFlow(unittest.TestCase):
         self.assertIn('href="updates/', self.site_index)
         published_ids = [entry["run_id"] for entry in self.published_manifest["runs"]]
         self.assertIn(self.main_run.name, published_ids)
+        source_dates = [entry["source_update"]["date"] for entry in self.published_manifest["runs"]]
+        self.assertEqual(source_dates, sorted(source_dates, reverse=True))
+        review_log = POC_ROOT.parents[1] / "contexts" / "review-log.md"
+        if review_log.exists():
+            log_text = review_log.read_text(encoding="utf-8")
+            self.assertIn(self.main_run.name, log_text)
+            self.assertIn(self.report["trigger"]["url"], log_text)
         vault_lines = (POC_ROOT / "data" / "published-vault.jsonl").read_text(encoding="utf-8").splitlines()
         units = [json.loads(line) for line in vault_lines if line.strip()]
         self.assertTrue(any(unit["meta"]["run_id"] == self.main_run.name for unit in units))

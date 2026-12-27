@@ -1,7 +1,7 @@
 # Create offers quickly with App Advisor
 
 **Domain:** Azure · **Type:** What's New · **Audience:** Tracker · **Persona:** Sales Operations & Biz Tech
-**Published:** 2026-12-18 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor)
+**Published:** 2026-12-18 · **Status:** UPDATED · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor)
 
 ## What you'll be able to do
 

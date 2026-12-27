@@ -10,6 +10,7 @@ from __future__ import annotations
 
 import hashlib
 import re
+from pathlib import Path
 
 CITATION_RE = re.compile(r"\s*\[\d+\](?:\s*\[\d+\])*")
 SENTENCE_SPLIT_RE = re.compile(r"(?<=[.!?])\s+")
@@ -547,7 +548,58 @@ def quiz_items(trigger, guide, concepts, indexes, persona, copy, hooks, count_n=
     return questions[:count_n]
 
 
-def build_products(trigger, guide, concepts, indexes, persona, audience, copy, run_id, dots, hooks):
+def sort_published_runs(runs):
+    """Return published runs newest first by source date, then publish time."""
+    return sorted(
+        runs,
+        key=lambda entry: (
+            str((entry.get("source_update") or {}).get("date") or ""),
+            str(entry.get("published_at") or ""),
+        ),
+        reverse=True,
+    )
+
+
+def _md_cell(value):
+    return " ".join(str(value or "").split()).replace("|", "\\|")
+
+
+def append_review_log(log_path, entry, library, reviewer=""):
+    """Append one publish row to the internal Markdown review log, if present."""
+    path = Path(log_path)
+    if not path.is_file():
+        return False
+    source = entry.get("source_update") or {}
+    title = _md_cell(source.get("title") or source.get("slug") or entry.get("run_id"))
+    url = str(source.get("url") or "").strip().replace("|", "\\|")
+    source_cell = f"[{title}]({url})" if url else title
+    products = entry.get("products") or {}
+    changed = [
+        label
+        for key, label in (
+            ("instructional-material", "instructional material"),
+            ("learning-path", "learning path"),
+            ("quiz", "knowledge check"),
+        )
+        if key in products
+    ]
+    row = "| " + " | ".join([
+        _md_cell(str(entry.get("published_at") or "")[:10]),
+        _md_cell(library),
+        f"`{_md_cell(entry.get('run_id'))}`",
+        source_cell,
+        _md_cell(source.get("date") or ""),
+        _md_cell(", ".join(changed) or "published products"),
+        _md_cell(reviewer or "not recorded"),
+    ]) + " |\n"
+    text = path.read_text(encoding="utf-8")
+    if text and not text.endswith("\n"):
+        text += "\n"
+    path.write_text(text + row, encoding="utf-8")
+    return True
+
+
+def build_products(trigger, guide, concepts, indexes, persona, audience, copy, run_id, hooks):
     base_url = f"/updates/{run_id}"
     essential = concepts[:3]
     overview = overview_text(guide)
@@ -589,7 +641,7 @@ def build_products(trigger, guide, concepts, indexes, persona, audience, copy, r
             f"# {guide['title']}",
             "",
             f"**Category:** {guide['category']} · **Type:** {copy['content_type']} · **Audience:** {audience} · **Persona:** {persona}",
-            f"**Reviewed:** {guide['last_reviewed']} · **Status:** CURRENT · **Relevancy:** {dots} · **Source:** [{copy['source_label']}]({guide['url']})",
+            f"**Reviewed:** {guide['last_reviewed']} · **Status:** CURRENT · **Source:** [{copy['source_label']}]({guide['url']})",
             "",
             "## What you'll be able to do",
             "",

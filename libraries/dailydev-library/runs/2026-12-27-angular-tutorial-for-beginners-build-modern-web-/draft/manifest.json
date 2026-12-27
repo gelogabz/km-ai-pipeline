@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” post argues and who it is for.",
   "Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.",

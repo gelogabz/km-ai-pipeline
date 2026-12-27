@@ -1,7 +1,7 @@
 # Getting your TIN for the first time
 
 **Category:** Taxes · **Type:** How-to guide · **Audience:** Public · **Persona:** Taxpayer or business owner
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [Source guide](https://bettergov.ph/guides/tin)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/tin)
 
 ## What you'll be able to do
 

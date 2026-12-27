@@ -321,6 +321,11 @@ def main(argv=None):
     temp = output.with_suffix(".json.tmp")
     temp.write_text(json.dumps(spec, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     temp.replace(output)
+    workspace_path = ROOT / "workspace.json"
+    if workspace_path.exists():
+        workspace = json.loads(workspace_path.read_text(encoding="utf-8"))
+        workspace["topic_concepts"] = {topic["slug"]: topic.get("concepts", []) for topic in topics}
+        workspace_path.write_text(json.dumps(workspace, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     print(f"wrote {len(topics)} topics and {len(spec['concepts'])} concepts to {output}")
     return 0
 

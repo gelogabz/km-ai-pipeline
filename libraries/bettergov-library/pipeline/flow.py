@@ -28,6 +28,7 @@ PUBLISHED_MANIFEST = DATA_DIR / "published.json"
 PUBLISHED_VAULT = DATA_DIR / "published-vault.jsonl"
 GUIDES_FILE = DATA_DIR / "guides.json"
 WORKSPACE_FILE = POC_ROOT / "workspace.json"
+REVIEW_LOG = POC_ROOT.parents[1] / "contexts" / "review-log.md"
 
 sys.path.insert(0, str(POC_ROOT / "bot"))
 sys.path.insert(0, str(Path(__file__).resolve().parent))
@@ -143,11 +144,6 @@ def md_to_text(md):
     text = re.sub(r"^#{1,6}\s+", "", text, flags=re.MULTILINE)
     text = re.sub(r"[*_`>]+", "", text)
     return re.sub(r"\s+", " ", text).strip()
-
-
-def relevance_dots(score):
-    filled = max(1, min(5, round((score / 8) * 5)))
-    return "●" * filled + "○" * (5 - filled)
 
 
 def section_text(guide, heading):
@@ -383,7 +379,6 @@ def build_draft(run, report, indexes):
     content_type = report["writing_plan"]["content_type"]
     persona = report["writing_plan"]["persona"]
     audience = report["writing_plan"]["ux_audience"]
-    dots = relevance_dots(report["score"]["total"])
     base_url = f"/updates/{run['run_id']}"
     concepts = indexes.related_concepts(guide)
     essential = concepts[:3]
@@ -398,7 +393,7 @@ def build_draft(run, report, indexes):
     }
     built = sourcegen.build_products(
         trigger, guide, concepts, indexes, persona, audience, copy,
-        run["run_id"], dots, hooks,
+        run["run_id"], hooks,
     )
     objectives = built["objectives"]
     practice = built["practice"]
@@ -438,7 +433,7 @@ def build_draft(run, report, indexes):
     checklist = [
         {"item": "Source URL and reviewed date present", "status": "pass" if guide["url"] and guide["last_reviewed"] else "fail"},
         {"item": "Persona and audience set", "status": "pass" if persona and audience else "fail"},
-        {"item": "Metadata present (category, type, status, reviewed date, relevancy)", "status": "pass"},
+        {"item": "Metadata present (category, type, status, reviewed date, source)", "status": "pass"},
         {"item": "Learning objectives visible and measurable", "status": "pass" if objectives else "fail"},
         {"item": "Persona-specific action included", "status": "pass" if persona_note else "fail"},
         {"item": "Practice or transfer task included", "status": "pass" if "## Try it" in material_md else "fail"},
@@ -465,7 +460,6 @@ def build_draft(run, report, indexes):
         "guides": guides,
         "writing_plan": report["writing_plan"],
         "status_label": "CURRENT",
-        "relevancy": {"score": report["score"]["total"], "max": 8, "dots": dots},
         "objectives": objectives,
         "persona_action": persona_note,
         "deadline": None,
@@ -931,6 +925,17 @@ def _load_published():
     return {"updated_at": None, "runs": []}
 
 
+def _review_log_path():
+    if not REVIEW_LOG.is_file():
+        return None
+    gitignore = POC_ROOT.parents[1] / ".gitignore"
+    if gitignore.is_file():
+        marker = f"libraries/{POC_ROOT.name}/"
+        if any(line.strip() == marker for line in gitignore.read_text(encoding="utf-8").splitlines()):
+            return None
+    return REVIEW_LOG
+
+
 def _markdown_sections(md):
     lines = md.splitlines()
     sections = []
@@ -1072,7 +1077,7 @@ def write_library_index(published):
     ]
     if not published["runs"]:
         lines.append("No published runs yet.")
-    for entry in published["runs"]:
+    for entry in sourcegen.sort_published_runs(published["runs"]):
         lines += [
             f"## {entry['source_update']['title']}",
             "",
@@ -1088,7 +1093,7 @@ def write_library_index(published):
     write_text(CONTENT_DIR / "index.md", "\n".join(lines))
 
 
-def publish_run(run_dir, run):
+def publish_run(run_dir, run, reviewer=""):
     draft_root = run_dir / "draft"
     manifest = load_json(draft_root / "manifest.json")
     stamp = now()
@@ -1107,8 +1112,9 @@ def publish_run(run_dir, run):
         "alignment": manifest["alignment"],
         "content_dir": f"updates/{run['run_id']}",
     }
-    published["runs"] = [existing for existing in published["runs"] if existing["run_id"] != run["run_id"]]
-    published["runs"].insert(0, entry)
+    runs = [existing for existing in published["runs"] if existing["run_id"] != run["run_id"]]
+    runs.append(entry)
+    published["runs"] = sourcegen.sort_published_runs(runs)
     published["updated_at"] = stamp
 
     write_glossary_pages(published)
@@ -1136,6 +1142,9 @@ def publish_run(run_dir, run):
     write_json(draft_root / "manifest.json", manifest)
     write_json(PUBLISHED_MANIFEST, published)
     units = rebuild_published_vault()
+    log_path = _review_log_path()
+    if log_path:
+        sourcegen.append_review_log(log_path, entry, POC_ROOT.name, reviewer)
     return pages, len(units), len(published["runs"])
 
 
@@ -1143,7 +1152,7 @@ def cmd_products(args):
     run_dir, run = _find_run(args.run_id)
     if run["status"] != "awaiting_products_review":
         raise SystemExit(f"run {run['run_id']} is {run['status']}, not awaiting_products_review")
-    decision = {"decision": "approved" if args.decision == "approve" else "rejected", "at": now(), "note": args.note or ""}
+    decision = {"decision": "approved" if args.decision == "approve" else "rejected", "at": now(), "note": args.note or "", "reviewer": args.reviewer or ""}
     run["gate_2_products"] = decision
     draft_report = load_json(run_dir / "draft-report.json")
     draft_report["decision"] = decision
@@ -1158,7 +1167,7 @@ def cmd_products(args):
         return
 
     _append_history(run, "gate_2_products", "approved", args.note or "Draft report approved by reviewer.")
-    pages, vault_units, published_runs = publish_run(run_dir, run)
+    pages, vault_units, published_runs = publish_run(run_dir, run, decision.get("reviewer", ""))
     _append_history(run, "publishing", "published", "Markdown products published; site rebuilt; bot index updated.")
     run["status"] = "published"
     write_json(run_dir / "run.json", run)
@@ -1191,6 +1200,7 @@ def main(argv=None):
     products.add_argument("decision", choices=["approve", "reject"])
     products.add_argument("run_id")
     products.add_argument("--note", default="")
+    products.add_argument("--reviewer", default="", help="Name of the human reviewer recorded in decisions and the admin review log.")
     products.set_defaults(func=cmd_products)
 
     args = parser.parse_args(argv)

@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 6,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.",
   "Identify 3 key concepts: React, Vue.js, CSS.",

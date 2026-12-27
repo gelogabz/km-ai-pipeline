@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 7,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.",
   "Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.",

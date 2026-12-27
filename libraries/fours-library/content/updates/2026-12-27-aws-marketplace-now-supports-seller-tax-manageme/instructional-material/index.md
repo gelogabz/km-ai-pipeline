@@ -1,7 +1,7 @@
 # AWS Marketplace now supports seller tax management in AWS Partner Central
 
 **Domain:** AWS · **Type:** What's New · **Audience:** Tracker · **Persona:** Finance & Deal Desk
-**Published:** 2026-12-15 · **Status:** NEW · **Relevancy:** ●●●●● · **Source:** [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/)
+**Published:** 2026-12-15 · **Status:** NEW · **Source:** [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/)
 
 ## What you'll be able to do
 

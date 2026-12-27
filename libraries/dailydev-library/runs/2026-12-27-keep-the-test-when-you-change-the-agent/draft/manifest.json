@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Keep the Test When You Change the Agent” post argues and who it is for.",
   "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",

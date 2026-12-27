@@ -1,7 +1,7 @@
 # Dashboard maps without the API key headache: 74 shadcn-style Vue examples
 
 **Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Frontend developer
-**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
+**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
 
 ## What you'll be able to do
 

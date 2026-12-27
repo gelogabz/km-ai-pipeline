@@ -20,6 +20,7 @@ One repo for generating and running source-grounded libraries. Each library inge
 - The bot uses BM25 over the base and approved vaults, local Ollama models for answers, and citations. Keep quiz pages out of the retrieval index.
 - Glossary links in content point to local glossary pages. Only concepts used by published topics get pages.
 - Keep state on disk as JSON and JSONL. No database, auth, CMS, or scheduler.
+- Keep the internal admin review log in `contexts/review-log.md` rather than on library sites; include source links and provenance for every published change.
 - Keep edits inside `km-ai-pipeline-proj/`. Do not modify source projects or copy their files without approval.
 
 ## Next steps

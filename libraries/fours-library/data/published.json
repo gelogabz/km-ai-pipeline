@@ -2,6 +2,1061 @@
  "updated_at": "2026-12-27T01:07:39+00:00",
  "runs": [
   {
+   "run_id": "2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+   "published_at": "2026-12-27T01:07:36+00:00",
+   "source_update": {
+    "vault_id": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+    "id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+    "title": "CSP Program Guide clarifications take effect January 19, 2027",
+    "source_title": "CSP Program Guide clarifications take effect January 19, 2027",
+    "platform": "Azure",
+    "date": "2026-12-21",
+    "type": "pricing",
+    "impact": "medium",
+    "summary": "Review the updated guide to prepare for the changes.",
+    "deadline": "take effect January 19, 2027",
+    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Action Required",
+    "persona": "Partnerships & Alliances",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "CSP Program Guide clarifications take effect January 19, 2027",
+     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — CSP Program Guide clarifications take effect January 19, 2027",
+     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — CSP Program Guide clarifications take effect January 19, 2027",
+     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the Azure update from 2026-12-21 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
+     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+      "name": "CSP Program Guide clarifications take effect January 19, 2027",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "csp-promotions-—-azure",
+      "name": "CSP Promotions — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "cloud-solution-provider-csp-—-azure",
+      "name": "Cloud Solution Provider (CSP) — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "csp-private-offer-—-azure",
+      "name": "CSP Private Offer — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "microsoft-marketplace-—-azure",
+      "name": "Microsoft Marketplace — Azure",
+      "is_update": false,
+      "grounded": false
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "csp-promotions-—-azure",
+      "term_name": "CSP Promotions — Azure"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "cloud-solution-provider-csp-—-azure",
+      "term_name": "Cloud Solution Provider (CSP) — Azure"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "csp-private-offer-—-azure",
+      "term_name": "CSP Private Offer — Azure"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "csp-promotions-—-azure",
+      "term_name": "CSP Promotions — Azure"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan"
+  },
+  {
+   "run_id": "2026-12-27-create-offers-quickly-with-app-advisor",
+   "published_at": "2026-12-27T01:07:36+00:00",
+   "source_update": {
+    "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+    "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+    "title": "Create offers quickly with App Advisor",
+    "source_title": "Create offers quickly with App Advisor",
+    "platform": "Azure",
+    "date": "2026-12-18",
+    "type": "blog",
+    "impact": "high",
+    "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+    "deadline": "",
+    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Sales Operations & Biz Tech",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Create offers quickly with App Advisor",
+     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Create offers quickly with App Advisor",
+     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Create offers quickly with App Advisor",
+     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the Azure update from 2026-12-18 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: Microsoft Marketplace — Azure, Partner Center — Azure, Partner Center Agent — Azure.",
+     "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+      "name": "Create offers quickly with App Advisor",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "microsoft-marketplace-—-azure",
+      "name": "Microsoft Marketplace — Azure",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "partner-center-—-azure",
+      "name": "Partner Center — Azure",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "partner-center-agent-—-azure",
+      "name": "Partner Center Agent — Azure",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "plan-—-azure",
+      "name": "Plan — Azure",
+      "is_update": false,
+      "grounded": false
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "microsoft-marketplace-—-azure",
+      "term_name": "Microsoft Marketplace — Azure"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "partner-center-—-azure",
+      "term_name": "Partner Center — Azure"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "partner-center-agent-—-azure",
+      "term_name": "Partner Center Agent — Azure"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "microsoft-marketplace-—-azure",
+      "term_name": "Microsoft Marketplace — Azure"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-create-offers-quickly-with-app-advisor"
+  },
+  {
+   "run_id": "2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
+   "published_at": "2026-12-27T01:07:37+00:00",
+   "source_update": {
+    "vault_id": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+    "id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+    "title": "PRM Fours PRM in 2026: The Year in Review",
+    "source_title": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs",
+    "platform": "Fours",
+    "date": "2026-12-17",
+    "type": "blog",
+    "impact": "low",
+    "summary": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.",
+    "deadline": "",
+    "url": "https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Partnerships & Alliances",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "PRM Fours PRM in 2026: The Year in Review",
+     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — PRM Fours PRM in 2026: The Year in Review",
+     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — PRM Fours PRM in 2026: The Year in Review",
+     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": {
+     "slug": "partner-relationship-management",
+     "title": "Partner Relationship Management (Fours PRM)",
+     "url": "/glossary/paths/partner-relationship-management/",
+     "category": "operations",
+     "description": "How to run a channel partner program using Fours PRM — from portal setup and partner tiering to deal registration, commission plans, incentive programs, and multi-tier DSOR reporting. Built around Fours' native PRM capabilities at fours.com/prm."
+    },
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the Fours update from 2026-12-17 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: PRM Partner Events — Fours, Partner Relationship Management (PRM) System, PRM Journeys — Fours.",
+     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+      "name": "PRM Fours PRM in 2026: The Year in Review",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "prm-partner-events-—-fours",
+      "name": "PRM Partner Events — Fours",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "partner-relationship-management-prm-system",
+      "name": "Partner Relationship Management (PRM) System",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "prm-journeys-—-fours",
+      "name": "PRM Journeys — Fours",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "partner-relationship-management-prm-—-fours",
+      "name": "Partner Relationship Management (PRM) — Fours",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "prm-partner-events-—-fours",
+      "term_name": "PRM Partner Events — Fours"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "partner-relationship-management-prm-system",
+      "term_name": "Partner Relationship Management (PRM) System"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "prm-journeys-—-fours",
+      "term_name": "PRM Journeys — Fours"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "prm-partner-events-—-fours",
+      "term_name": "PRM Partner Events — Fours"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review"
+  },
+  {
+   "run_id": "2026-12-27-aws-partner-central-now-supports-aws-marketplace",
+   "published_at": "2026-12-27T01:07:37+00:00",
+   "source_update": {
+    "vault_id": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+    "id": "aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+    "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+    "source_title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+    "platform": "AWS",
+    "date": "2026-12-17",
+    "type": "release",
+    "impact": "medium",
+    "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).",
+    "deadline": "",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Finance & Deal Desk",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — AWS Partner Central now supports AWS Marketplace disbursement settings",
+     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — AWS Partner Central now supports AWS Marketplace disbursement settings",
+     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the AWS update from 2026-12-17 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: AWS Marketplace — AWS, AWS Marketplace Management Portal (AMMP) — AWS, AWS Partner Network (APN) — AWS.",
+     "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+      "name": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "aws-marketplace-—-aws",
+      "name": "AWS Marketplace — AWS",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "aws-marketplace-management-portal-ammp-—-aws",
+      "name": "AWS Marketplace Management Portal (AMMP) — AWS",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "aws-partner-network-apn-—-aws",
+      "name": "AWS Partner Network (APN) — AWS",
+      "is_update": false,
+      "grounded": false
+     },
+     {
+      "slug": "partner-revenue-measurement-prm-—-aws",
+      "name": "Partner Revenue Measurement (PRM) — AWS",
+      "is_update": false,
+      "grounded": false
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "aws-marketplace-—-aws",
+      "term_name": "AWS Marketplace — AWS"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "aws-marketplace-management-portal-ammp-—-aws",
+      "term_name": "AWS Marketplace Management Portal (AMMP) — AWS"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "aws-partner-network-apn-—-aws",
+      "term_name": "AWS Partner Network (APN) — AWS"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "aws-marketplace-—-aws",
+      "term_name": "AWS Marketplace — AWS"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace"
+  },
+  {
+   "run_id": "2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n",
+   "published_at": "2026-12-27T01:07:35+00:00",
+   "source_update": {
+    "vault_id": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+    "id": "azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+    "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+    "source_title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+    "platform": "Azure",
+    "date": "2026-12-16",
+    "type": "blog",
+    "impact": "high",
+    "summary": "New and updated CSP offers are available for partners to drive Microsoft 365 upgrades and adoption of Copilot and usage-based Copilot experiences.",
+    "deadline": "",
+    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Partnerships & Alliances",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the Azure update from 2026-12-16 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
+     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+      "name": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "csp-promotions-—-azure",
+      "name": "CSP Promotions — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "cloud-solution-provider-csp-—-azure",
+      "name": "Cloud Solution Provider (CSP) — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "csp-private-offer-—-azure",
+      "name": "CSP Private Offer — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "saas-auto-activation-—-azure",
+      "name": "SaaS Auto Activation — Azure",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "csp-promotions-—-azure",
+      "term_name": "CSP Promotions — Azure"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "cloud-solution-provider-csp-—-azure",
+      "term_name": "Cloud Solution Provider (CSP) — Azure"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "csp-private-offer-—-azure",
+      "term_name": "CSP Private Offer — Azure"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "csp-promotions-—-azure",
+      "term_name": "CSP Promotions — Azure"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n"
+  },
+  {
+   "run_id": "2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d",
+   "published_at": "2026-12-27T01:07:38+00:00",
+   "source_update": {
+    "vault_id": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+    "id": "suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+    "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+    "source_title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+    "platform": "Fours",
+    "date": "2026-12-15",
+    "type": "blog",
+    "impact": "low",
+    "summary": "MCP tool annotations decide which of a server’s tools an agent keeps once you narrow its access. A server that sends none leaves it nothing below Full.",
+    "deadline": "",
+    "url": "https://www.insulin.dev/blog/mcp-tool-annotations/"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Sales Operations & Biz Tech",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the Fours update from 2026-12-15 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: MCP Integration — Fours, Fours MCP Server, Cortex Agents and MCP Servers — Snowflake.",
+     "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+      "name": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "mcp-integration-—-fours",
+      "name": "MCP Integration — Fours",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "fours-mcp-server",
+      "name": "Fours MCP Server",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "cortex-agents-and-mcp-servers-—-snowflake",
+      "name": "Cortex Agents and MCP Servers — Snowflake",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "aws-marketplace-mcp-server-—-aws",
+      "name": "AWS Marketplace MCP Server — AWS",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "mcp-integration-—-fours",
+      "term_name": "MCP Integration — Fours"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "fours-mcp-server",
+      "term_name": "Fours MCP Server"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "cortex-agents-and-mcp-servers-—-snowflake",
+      "term_name": "Cortex Agents and MCP Servers — Snowflake"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "mcp-integration-—-fours",
+      "term_name": "MCP Integration — Fours"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d"
+  },
+  {
+   "run_id": "2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
+   "published_at": "2026-12-27T01:07:35+00:00",
+   "source_update": {
+    "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+    "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+    "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+    "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+    "platform": "AWS",
+    "date": "2026-12-15",
+    "type": "feature",
+    "impact": "high",
+    "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+    "deadline": "",
+    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/"
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+     "title": "Suger Intelligence — Writing Guide",
+     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+    },
+    "ux_outline": {
+     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+     "title": "UX Outline — CS Newsletter",
+     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+    }
+   },
+   "writing_plan": {
+    "content_type": "What's New",
+    "persona": "Finance & Deal Desk",
+    "ux_audience": "Tracker",
+    "guides": {
+     "writing_guide": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+      "title": "Suger Intelligence — Writing Guide",
+      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+     },
+     "ux_outline": {
+      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+      "title": "UX Outline — CS Newsletter",
+      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — AWS Marketplace now supports seller tax management in AWS Partner Central",
+     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — AWS Marketplace now supports seller tax management in AWS Partner Central",
+     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": {
+     "slug": "marketplace-tax-compliance",
+     "title": "Marketplace Tax & Compliance",
+     "url": "/glossary/paths/marketplace-tax-compliance/",
+     "category": "billing",
+     "description": "How tax collection and remittance works across AWS, Azure, and GCP — who's responsible for what, and how ISVs manage tax settings on each platform."
+    },
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what changed in the AWS update from 2026-12-15 in one or two sentences.",
+     "Identify 3 key concepts connected to the update: Tax Details Dashboard — AWS, Marketplace Tax Management — GCP, Marketplace Tax Management — Azure.",
+     "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+      "name": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+      "is_update": true,
+      "grounded": true
+     },
+     {
+      "slug": "tax-details-dashboard-—-aws",
+      "name": "Tax Details Dashboard — AWS",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "marketplace-tax-management-—-gcp",
+      "name": "Marketplace Tax Management — GCP",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "marketplace-tax-management-—-azure",
+      "name": "Marketplace Tax Management — Azure",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "seller-of-record",
+      "name": "Seller of Record",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+      "term_name": "Source update"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "tax-details-dashboard-—-aws",
+      "term_name": "Tax Details Dashboard — AWS"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "marketplace-tax-management-—-gcp",
+      "term_name": "Marketplace Tax Management — GCP"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "marketplace-tax-management-—-azure",
+      "term_name": "Marketplace Tax Management — Azure"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "tax-details-dashboard-—-aws",
+      "term_name": "Tax Details Dashboard — AWS"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme"
+  },
+  {
    "run_id": "2026-12-27-microsoft-365-data-residency-update",
    "published_at": "2026-12-27T01:07:39+00:00",
    "source_update": {
@@ -447,1061 +1502,6 @@
     ]
    },
    "content_dir": "updates/2026-12-27-you-can-now-create-reseller-private-offer-plans"
-  },
-  {
-   "run_id": "2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d",
-   "published_at": "2026-12-27T01:07:38+00:00",
-   "source_update": {
-    "vault_id": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
-    "id": "suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
-    "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-    "source_title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-    "platform": "Fours",
-    "date": "2026-12-15",
-    "type": "blog",
-    "impact": "low",
-    "summary": "MCP tool annotations decide which of a server’s tools an agent keeps once you narrow its access. A server that sends none leaves it nothing below Full.",
-    "deadline": "",
-    "url": "https://www.insulin.dev/blog/mcp-tool-annotations/"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Sales Operations & Biz Tech",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-     "url": "/updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the Fours update from 2026-12-15 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: MCP Integration — Fours, Fours MCP Server, Cortex Agents and MCP Servers — Snowflake.",
-     "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
-      "name": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "mcp-integration-—-fours",
-      "name": "MCP Integration — Fours",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "fours-mcp-server",
-      "name": "Fours MCP Server",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "cortex-agents-and-mcp-servers-—-snowflake",
-      "name": "Cortex Agents and MCP Servers — Snowflake",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "aws-marketplace-mcp-server-—-aws",
-      "name": "AWS Marketplace MCP Server — AWS",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "mcp-integration-—-fours",
-      "term_name": "MCP Integration — Fours"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "fours-mcp-server",
-      "term_name": "Fours MCP Server"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "cortex-agents-and-mcp-servers-—-snowflake",
-      "term_name": "Cortex Agents and MCP Servers — Snowflake"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "mcp-integration-—-fours",
-      "term_name": "MCP Integration — Fours"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d"
-  },
-  {
-   "run_id": "2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
-   "published_at": "2026-12-27T01:07:37+00:00",
-   "source_update": {
-    "vault_id": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
-    "id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
-    "title": "PRM Fours PRM in 2026: The Year in Review",
-    "source_title": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs",
-    "platform": "Fours",
-    "date": "2026-12-17",
-    "type": "blog",
-    "impact": "low",
-    "summary": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.",
-    "deadline": "",
-    "url": "https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Partnerships & Alliances",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "PRM Fours PRM in 2026: The Year in Review",
-     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — PRM Fours PRM in 2026: The Year in Review",
-     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — PRM Fours PRM in 2026: The Year in Review",
-     "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": {
-     "slug": "partner-relationship-management",
-     "title": "Partner Relationship Management (Fours PRM)",
-     "url": "/glossary/paths/partner-relationship-management/",
-     "category": "operations",
-     "description": "How to run a channel partner program using Fours PRM — from portal setup and partner tiering to deal registration, commission plans, incentive programs, and multi-tier DSOR reporting. Built around Fours' native PRM capabilities at fours.com/prm."
-    },
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the Fours update from 2026-12-17 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: PRM Partner Events — Fours, Partner Relationship Management (PRM) System, PRM Journeys — Fours.",
-     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
-      "name": "PRM Fours PRM in 2026: The Year in Review",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "prm-partner-events-—-fours",
-      "name": "PRM Partner Events — Fours",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "partner-relationship-management-prm-system",
-      "name": "Partner Relationship Management (PRM) System",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "prm-journeys-—-fours",
-      "name": "PRM Journeys — Fours",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "partner-relationship-management-prm-—-fours",
-      "name": "Partner Relationship Management (PRM) — Fours",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "prm-partner-events-—-fours",
-      "term_name": "PRM Partner Events — Fours"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "partner-relationship-management-prm-system",
-      "term_name": "Partner Relationship Management (PRM) System"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "prm-journeys-—-fours",
-      "term_name": "PRM Journeys — Fours"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "prm-partner-events-—-fours",
-      "term_name": "PRM Partner Events — Fours"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review"
-  },
-  {
-   "run_id": "2026-12-27-aws-partner-central-now-supports-aws-marketplace",
-   "published_at": "2026-12-27T01:07:37+00:00",
-   "source_update": {
-    "vault_id": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
-    "id": "aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
-    "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-    "source_title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-    "platform": "AWS",
-    "date": "2026-12-17",
-    "type": "release",
-    "impact": "medium",
-    "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).",
-    "deadline": "",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Finance & Deal Desk",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — AWS Partner Central now supports AWS Marketplace disbursement settings",
-     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — AWS Partner Central now supports AWS Marketplace disbursement settings",
-     "url": "/updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the AWS update from 2026-12-17 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: AWS Marketplace — AWS, AWS Marketplace Management Portal (AMMP) — AWS, AWS Partner Network (APN) — AWS.",
-     "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
-      "name": "AWS Partner Central now supports AWS Marketplace disbursement settings",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "aws-marketplace-—-aws",
-      "name": "AWS Marketplace — AWS",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "aws-marketplace-management-portal-ammp-—-aws",
-      "name": "AWS Marketplace Management Portal (AMMP) — AWS",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "aws-partner-network-apn-—-aws",
-      "name": "AWS Partner Network (APN) — AWS",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "partner-revenue-measurement-prm-—-aws",
-      "name": "Partner Revenue Measurement (PRM) — AWS",
-      "is_update": false,
-      "grounded": false
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "aws-marketplace-—-aws",
-      "term_name": "AWS Marketplace — AWS"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "aws-marketplace-management-portal-ammp-—-aws",
-      "term_name": "AWS Marketplace Management Portal (AMMP) — AWS"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "aws-partner-network-apn-—-aws",
-      "term_name": "AWS Partner Network (APN) — AWS"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "aws-marketplace-—-aws",
-      "term_name": "AWS Marketplace — AWS"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-aws-partner-central-now-supports-aws-marketplace"
-  },
-  {
-   "run_id": "2026-12-27-create-offers-quickly-with-app-advisor",
-   "published_at": "2026-12-27T01:07:36+00:00",
-   "source_update": {
-    "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
-    "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
-    "title": "Create offers quickly with App Advisor",
-    "source_title": "Create offers quickly with App Advisor",
-    "platform": "Azure",
-    "date": "2026-12-18",
-    "type": "blog",
-    "impact": "high",
-    "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
-    "deadline": "",
-    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Sales Operations & Biz Tech",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "Create offers quickly with App Advisor",
-     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — Create offers quickly with App Advisor",
-     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — Create offers quickly with App Advisor",
-     "url": "/updates/2026-12-27-create-offers-quickly-with-app-advisor/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-create-offers-quickly-with-app-advisor/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the Azure update from 2026-12-18 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: Microsoft Marketplace — Azure, Partner Center — Azure, Partner Center Agent — Azure.",
-     "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
-      "name": "Create offers quickly with App Advisor",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "microsoft-marketplace-—-azure",
-      "name": "Microsoft Marketplace — Azure",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "partner-center-—-azure",
-      "name": "Partner Center — Azure",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "partner-center-agent-—-azure",
-      "name": "Partner Center Agent — Azure",
-      "is_update": false,
-      "grounded": false
-     },
-     {
-      "slug": "plan-—-azure",
-      "name": "Plan — Azure",
-      "is_update": false,
-      "grounded": false
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "microsoft-marketplace-—-azure",
-      "term_name": "Microsoft Marketplace — Azure"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "partner-center-—-azure",
-      "term_name": "Partner Center — Azure"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "partner-center-agent-—-azure",
-      "term_name": "Partner Center Agent — Azure"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "microsoft-marketplace-—-azure",
-      "term_name": "Microsoft Marketplace — Azure"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-create-offers-quickly-with-app-advisor"
-  },
-  {
-   "run_id": "2026-12-27-csp-program-guide-clarifications-take-effect-jan",
-   "published_at": "2026-12-27T01:07:36+00:00",
-   "source_update": {
-    "vault_id": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
-    "id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
-    "title": "CSP Program Guide clarifications take effect January 19, 2027",
-    "source_title": "CSP Program Guide clarifications take effect January 19, 2027",
-    "platform": "Azure",
-    "date": "2026-12-21",
-    "type": "pricing",
-    "impact": "medium",
-    "summary": "Review the updated guide to prepare for the changes.",
-    "deadline": "take effect January 19, 2027",
-    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "Action Required",
-    "persona": "Partnerships & Alliances",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "CSP Program Guide clarifications take effect January 19, 2027",
-     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — CSP Program Guide clarifications take effect January 19, 2027",
-     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — CSP Program Guide clarifications take effect January 19, 2027",
-     "url": "/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the Azure update from 2026-12-21 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
-     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
-      "name": "CSP Program Guide clarifications take effect January 19, 2027",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "csp-promotions-—-azure",
-      "name": "CSP Promotions — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "cloud-solution-provider-csp-—-azure",
-      "name": "Cloud Solution Provider (CSP) — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "csp-private-offer-—-azure",
-      "name": "CSP Private Offer — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "microsoft-marketplace-—-azure",
-      "name": "Microsoft Marketplace — Azure",
-      "is_update": false,
-      "grounded": false
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "csp-promotions-—-azure",
-      "term_name": "CSP Promotions — Azure"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "cloud-solution-provider-csp-—-azure",
-      "term_name": "Cloud Solution Provider (CSP) — Azure"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "csp-private-offer-—-azure",
-      "term_name": "CSP Private Offer — Azure"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "csp-promotions-—-azure",
-      "term_name": "CSP Promotions — Azure"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan"
-  },
-  {
-   "run_id": "2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n",
-   "published_at": "2026-12-27T01:07:35+00:00",
-   "source_update": {
-    "vault_id": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
-    "id": "azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
-    "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-    "source_title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-    "platform": "Azure",
-    "date": "2026-12-16",
-    "type": "blog",
-    "impact": "high",
-    "summary": "New and updated CSP offers are available for partners to drive Microsoft 365 upgrades and adoption of Copilot and usage-based Copilot experiences.",
-    "deadline": "",
-    "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Partnerships & Alliances",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-     "url": "/updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the Azure update from 2026-12-16 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
-     "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
-      "name": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "csp-promotions-—-azure",
-      "name": "CSP Promotions — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "cloud-solution-provider-csp-—-azure",
-      "name": "Cloud Solution Provider (CSP) — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "csp-private-offer-—-azure",
-      "name": "CSP Private Offer — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "saas-auto-activation-—-azure",
-      "name": "SaaS Auto Activation — Azure",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "csp-promotions-—-azure",
-      "term_name": "CSP Promotions — Azure"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "cloud-solution-provider-csp-—-azure",
-      "term_name": "Cloud Solution Provider (CSP) — Azure"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "csp-private-offer-—-azure",
-      "term_name": "CSP Private Offer — Azure"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "csp-promotions-—-azure",
-      "term_name": "CSP Promotions — Azure"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n"
-  },
-  {
-   "run_id": "2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
-   "published_at": "2026-12-27T01:07:35+00:00",
-   "source_update": {
-    "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
-    "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
-    "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-    "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-    "platform": "AWS",
-    "date": "2026-12-15",
-    "type": "feature",
-    "impact": "high",
-    "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
-    "deadline": "",
-    "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/"
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-     "title": "Suger Intelligence — Writing Guide",
-     "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-    },
-    "ux_outline": {
-     "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-     "title": "UX Outline — CS Newsletter",
-     "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-    }
-   },
-   "writing_plan": {
-    "content_type": "What's New",
-    "persona": "Finance & Deal Desk",
-    "ux_audience": "Tracker",
-    "guides": {
-     "writing_guide": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
-      "title": "Suger Intelligence — Writing Guide",
-      "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
-     },
-     "ux_outline": {
-      "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
-      "title": "UX Outline — CS Newsletter",
-      "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — AWS Marketplace now supports seller tax management in AWS Partner Central",
-     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — AWS Marketplace now supports seller tax management in AWS Partner Central",
-     "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": {
-     "slug": "marketplace-tax-compliance",
-     "title": "Marketplace Tax & Compliance",
-     "url": "/glossary/paths/marketplace-tax-compliance/",
-     "category": "billing",
-     "description": "How tax collection and remittance works across AWS, Azure, and GCP — who's responsible for what, and how ISVs manage tax settings on each platform."
-    },
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
-    },
-    "objectives": [
-     "Describe what changed in the AWS update from 2026-12-15 in one or two sentences.",
-     "Identify 3 key concepts connected to the update: Tax Details Dashboard — AWS, Marketplace Tax Management — GCP, Marketplace Tax Management — Azure.",
-     "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
-    ],
-    "path_terms": [
-     {
-      "slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
-      "name": "AWS Marketplace now supports seller tax management in AWS Partner Central",
-      "is_update": true,
-      "grounded": true
-     },
-     {
-      "slug": "tax-details-dashboard-—-aws",
-      "name": "Tax Details Dashboard — AWS",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "marketplace-tax-management-—-gcp",
-      "name": "Marketplace Tax Management — GCP",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "marketplace-tax-management-—-azure",
-      "name": "Marketplace Tax Management — Azure",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "seller-of-record",
-      "name": "Seller of Record",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
-      "term_name": "Source update"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "tax-details-dashboard-—-aws",
-      "term_name": "Tax Details Dashboard — AWS"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "marketplace-tax-management-—-gcp",
-      "term_name": "Marketplace Tax Management — GCP"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "marketplace-tax-management-—-azure",
-      "term_name": "Marketplace Tax Management — Azure"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "tax-details-dashboard-—-aws",
-      "term_name": "Tax Details Dashboard — AWS"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme"
   }
  ]
 }

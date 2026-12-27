@@ -1,7 +1,7 @@
 # Context API, Zustand, or Redux — which one actually deserves a spot in your app?
 
 **Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Frontend developer
-**Reviewed:** 2026-09-30 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk)
+**Reviewed:** 2026-09-30 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk)
 
 ## What you'll be able to do
 

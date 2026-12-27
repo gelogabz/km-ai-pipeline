@@ -1,7 +1,7 @@
 # Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.
 
 **Category:** AI Agents · **Type:** Explainer · **Audience:** Public · **Persona:** AI engineer
-**Reviewed:** 2026-10-01 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source post](https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc)
+**Reviewed:** 2026-10-01 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc)
 
 ## What you'll be able to do
 

@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 7,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” post argues and who it is for.",
   "Identify 3 key concepts: AI Agents, AI Governance, Observability.",

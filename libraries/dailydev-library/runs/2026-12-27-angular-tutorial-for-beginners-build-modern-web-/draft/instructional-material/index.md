@@ -1,7 +1,7 @@
 # Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web
 
 **Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Web developer
-**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4)
+**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4)
 
 ## What you'll be able to do
 

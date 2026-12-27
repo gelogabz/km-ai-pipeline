@@ -1,7 +1,7 @@
 # CSP Program Guide clarifications take effect January 19, 2027
 
 **Domain:** Azure · **Type:** Action Required · **Audience:** Tracker · **Persona:** Partnerships & Alliances
-**Published:** 2026-12-21 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027)
+**Published:** 2026-12-21 · **Status:** UPDATED · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027)
 **Deadline:** take effect January 19, 2027
 
 ## What you'll be able to do

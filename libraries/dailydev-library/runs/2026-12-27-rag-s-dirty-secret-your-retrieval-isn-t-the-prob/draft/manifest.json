@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” post argues and who it is for.",
   "Identify 3 key concepts: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering.",

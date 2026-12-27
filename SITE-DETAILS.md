@@ -13,6 +13,7 @@ km-ai-pipeline-proj/
   PLAN.md                    current direction and next steps
   contexts/
     features.md              feature state and change log
+    review-log.md            internal admin review log and source provenance
   main/
     generate.py              library generator CLI
     boilerplate/             standalone library template
@@ -73,16 +74,18 @@ Gate commands:
 ```sh
 ./run.sh discover ...
 ./run.sh report approve|reject <run-id> [--note "..."]
-./run.sh products approve|reject <run-id> [--note "..."]
+./run.sh products approve|reject <run-id> [--note "..."] [--reviewer "Name"]
 ```
 
 Gate 1 reports the trigger, score breakdown, alternatives, related concepts, writing plan, and proposed products. Gate 2 reports draft samples, objectives, practice task, alignment, evaluation notes, and a review checklist covering source metadata, objectives, persona action, practice, path structure, local glossary links, quiz mix, feedback, evaluation, and Markdown parsing.
+
+Gate 2 approvals append a row to `contexts/review-log.md` when that file exists and the library is not ignored by root `.gitignore`. Pass `--reviewer "Name"` to record the approver; omitted values appear as `not recorded`. Published runs are sorted newest-first by source date (then publish time), and the library hub paginates at 10 entries per page.
 
 ## Generated products
 
 Every published run produces three Markdown pages under `content/updates/<run-id>/`:
 
-1. **Instructional material** — metadata grid, measurable objectives, guide/update summary, at-a-glance or role context, key concepts, practice task, next steps, sources.
+1. **Instructional material** — metadata grid (category, type, audience, persona, source date, status, source link; no relevancy dots), measurable objectives, guide/update summary, at-a-glance or role context, key concepts, practice task, next steps, sources.
 2. **Learning path** — custom lesson sequence: outcome, objectives, short orientation, numbered steps with a check after each step, preparation step when the guide provides one, application task, and links to the other products. It is generated per topic; existing LMS courses are not reused.
 3. **Quiz** — five questions mixing single-choice and ordering items, with answers and explanatory feedback. Quiz pages are excluded from the bot retrieval index.
 
@@ -194,7 +197,7 @@ All libraries share one visual system.
 
 - Headings: **Outfit**. All other text: **Lato**.
 - Layout: editorial newsletter masthead and hub cards, plus an LMS-style reading sheet with product tabs, sticky outline, and reading progress.
-- Hub: lead card, category filters, three product tracks per topic.
+- Hub: newest-first by source date, lead card for the newest entry, category filters, 10 entries per page with pagination, three product tracks per topic.
 - Docs: section callouts for objectives, role action, practice, key concepts; numbered learning-path timeline; radio-style quiz options with collapsible answers.
 - Accessibility: native semantics, skip link, visible focus, 44px minimum chat controls, keyboard-operable controls, reduced-motion support, print styles, no horizontal overflow from 320px to 1440px.
 
@@ -205,7 +208,8 @@ All libraries share one visual system.
 | Ingest | `./run.sh ingest` |
 | Discover | `./run.sh discover --guide ...` (bettergov, dailydev) / `--query ...` (generated libraries) / `--default` |
 | Gate 1 | `./run.sh report approve\|reject <run-id>` |
-| Gate 2 | `./run.sh products approve\|reject <run-id>` |
+| Gate 2 | `./run.sh products approve\|reject <run-id> [--reviewer "Name"]` |
+| Review log | `contexts/review-log.md` (internal admin log, not linked from library sites) |
 | Build site only | `python3 sitegen/build.py` |
 | Tests | `uv run python -m unittest discover -s tests -v` |
 | Refresh bettergov snapshot | `cd libraries/bettergov-library && python3 scripts/refresh.py` |
@@ -231,4 +235,4 @@ Both published libraries are independent fan projects, unaffiliated with their s
 - The local glossary only covers concepts used by published runs.
 - BetterGov snapshot is a point in time; confirm fees, requirements, and appointments on the official site.
 - The generator consumes a normalized spec. Raw source parsers (the internal glossary export, BetterGov snapshot) are still library-specific and should move behind source adapters.
-- No authentication, multi-tenant support, review UI, or scheduled runs.
+- No authentication, multi-tenant support, or review UI; the internal review log is Markdown under `contexts/`.

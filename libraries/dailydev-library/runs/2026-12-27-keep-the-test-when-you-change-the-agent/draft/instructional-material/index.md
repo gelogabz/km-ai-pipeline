@@ -1,7 +1,7 @@
 # Keep the Test When You Change the Agent
 
 **Category:** AI Agents · **Type:** Explainer · **Audience:** Public · **Persona:** AI engineer
-**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a)
+**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a)
 
 ## What you'll be able to do
 

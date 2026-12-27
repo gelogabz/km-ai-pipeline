@@ -45,11 +45,6 @@
   }
  },
  "status_label": "UPDATED",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what changed in the Fours update from 2026-12-15 in one or two sentences.",
   "Identify 3 key concepts connected to the update: MCP Integration — Fours, Fours MCP Server, Cortex Agents and MCP Servers — Snowflake.",

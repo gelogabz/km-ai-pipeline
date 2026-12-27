@@ -1,7 +1,7 @@
 # React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration
 
 **Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Frontend developer
-**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source post](https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl)
+**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl)
 
 ## What you'll be able to do
 

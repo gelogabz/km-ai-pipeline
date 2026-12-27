@@ -45,11 +45,6 @@
   }
  },
  "status_label": "UPDATED",
- "relevancy": {
-  "score": 7,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what changed in the Azure update from 2026-12-16 in one or two sentences.",
   "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",

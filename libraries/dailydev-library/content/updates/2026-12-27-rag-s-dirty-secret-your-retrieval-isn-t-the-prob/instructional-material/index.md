@@ -1,7 +1,7 @@
 # RAG's dirty secret: your retrieval isn't the problem, your prompt is.
 
 **Category:** AI Agents · **Type:** Explainer · **Audience:** Public · **Persona:** AI engineer
-**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw)
+**Reviewed:** 2026-09-29 · **Status:** CURRENT · **Source:** [Source post](https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw)
 
 ## What you'll be able to do
 

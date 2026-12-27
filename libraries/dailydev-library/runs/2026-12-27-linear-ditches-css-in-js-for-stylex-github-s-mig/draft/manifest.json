@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” post argues and who it is for.",
   "Identify 3 key concepts: CSS, Next.js, SvelteKit.",

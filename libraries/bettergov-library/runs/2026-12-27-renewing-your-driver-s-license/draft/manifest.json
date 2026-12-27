@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
   "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",

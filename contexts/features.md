@@ -9,7 +9,7 @@ State as of 2026-12-27.
   - `dailydev-library`: 10 posts across Web Development and AI Agents, 63 Markdown files, 63 site pages, 31 glossary concept pages. Vault: 98 units (10 posts, 57 guide sections, 31 concepts).
 - `main/` generates new libraries from a normalized `source.json` spec using a standalone boilerplate.
 - Each library runs the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
-- Tests: 11 per library, 3 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, and published data so a test run leaves library state unchanged.
+- Tests: 11 per library, 4 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, published data, and the root review log so a test run leaves library state unchanged.
 - Running server: root `./serve.sh` serves the bookshelf and all local libraries.
 
 ## Features
@@ -19,8 +19,8 @@ State as of 2026-12-27.
 - `./run.sh ingest` builds `data/vault.jsonl` from the library's source.
 - `./run.sh discover --guide ...` (bettergov, dailydev) or `--query ...` (generated libraries), or `--default`, creates a Gate 1 report and run state.
 - Gate 1 approve generates drafts and the Gate 2 draft report. Gate 1 reject stops before drafting.
-- Gate 2 approve publishes Markdown, rebuilds the local glossary and site, and updates the bot index. Gate 2 reject keeps drafts and leaves the library unchanged.
-- Gate 2 checklist checks source metadata, objectives, persona action, practice, path generation, step checks, local glossary links, quiz mix, feedback, evaluation, and Markdown parsing.
+- Gate 2 approve publishes Markdown, rebuilds the local glossary and site, updates the bot index, and appends a row to `contexts/review-log.md` when the library is not gitignored. Gate 2 accepts `--reviewer` to record who approved. Gate 2 reject keeps drafts and leaves the library unchanged.
+- Gate 2 checklist checks source metadata, objectives, persona action, practice, path generation, step checks, local glossary links, quiz mix, feedback, evaluation, and Markdown parsing. Learner-facing metadata carries source date, status, and source link; relevancy dots were removed.
 
 ### Products per published run
 
@@ -31,9 +31,9 @@ State as of 2026-12-27.
 ### Site and chat
 
 - Shared editorial/LMS design: forest and khaki palette from `gelobaring-intro`, Outfit headings, Lato body.
-- Hub: lead card, category/platform filters, product track cards.
+- Hub: newest-first by source date, lead card for the newest entry, category/platform filters, 10 entries per page with pagination, product track cards.
 - Docs: product tabs, sticky outline rail, reading progress, objectives/action/practice callouts, numbered path timeline, selectable quiz options, collapsible answers.
-- Structured metadata grid on every product page.
+- Structured metadata grid on every product page; no relevancy dots.
 - Local glossary under `/glossary/`; glossary links in content resolve locally.
 - Floating local Ollama chat widget with streaming replies, source list, model selector, responsive layout, reduced-motion and print support.
 - Bot CLI supports offline retrieval, OpenRouter, Ollama, and Gemini through the shared provider layer.
@@ -50,10 +50,11 @@ State as of 2026-12-27.
 - Library sites use relative links, so they work from any subpath.
 - `bettergov-library/scripts/refresh.py` pulls the services index and renders guides with Playwright.
 - Every library site footer carries a config-driven `disclaimer` (from `workspace.json` `copy`): both published libraries are marked as independent fan projects, unaffiliated with their source. The shelf page repeats the note in its colophon.
-- `dailydev-library/scripts/refresh.py` pulls daily.dev public sitemap/markdown posts filtered to web development and AI agents.
+- `dailydev-library/scripts/refresh.py` pulls daily.dev public sitemap/markdown posts filtered to web development and AI agents, and keeps `workspace.json` topic-concept mapping in step with `source.json`.
 - `.github/workflows/refresh-libraries.yml` refreshes, ingests, and commits snapshots for bettergov-library and dailydev-library daily and on manual dispatch.
 - Root `serve.py` / `serve.sh` serves the bookshelf, all library sites, and per-library chat APIs under `/api/<library>/...`; `chat.js` detects the library from the page URL.
 - New libraries generated from `main/` get their own `scripts/refresh.py` hook and `.github/workflows/refresh-<name>-library.yml` cron workflow automatically.
+- `contexts/review-log.md` is the internal admin review log: sources per library plus published changes and reviewer. Not linked from library sites.
 
 ### Generator
 
@@ -83,6 +84,7 @@ State as of 2026-12-27.
 - **2026-12-27 — Chat providers and generated refresh jobs.** Web chat now falls back between local Ollama and OpenRouter, with model labels and provider-prefixed values. Libraries carry gitignored local `.env` keys; generated libraries inherit the key and get a refresh script plus cron workflow automatically.
 - **2026-12-27 — Root server and chat path fix.** Added `serve.py`/`serve.sh` to serve the shelf, all libraries, and per-library chat APIs from port 8000; `chat.js` now calls `/api/<library>/...` when served under `/libraries/<library>/site/`, so chat is active from the root server.
 - **2026-12-27 — Docs.** Added root README, `SITE-DETAILS.md`, this change log, and refreshed `PLAN.md`.
+- **2026-12-27 — Library presentation and review provenance.** Removed relevancy dots from generated and existing product metadata; sorted published runs newest-first by source date; added 10-per-page hub pagination; added internal `contexts/review-log.md` with automatic publish append and optional `--reviewer`; refreshed Daily.dev topic-concept mapping on refresh.
 
 ## Deliberate limits
 

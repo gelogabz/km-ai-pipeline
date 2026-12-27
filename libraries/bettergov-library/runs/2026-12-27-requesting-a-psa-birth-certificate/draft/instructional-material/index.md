@@ -1,7 +1,7 @@
 # Requesting a PSA Birth Certificate
 
 **Category:** Civil Registry · **Type:** How-to guide · **Audience:** Public · **Persona:** Record requester
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/psa)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/psa)
 
 ## What you'll be able to do
 

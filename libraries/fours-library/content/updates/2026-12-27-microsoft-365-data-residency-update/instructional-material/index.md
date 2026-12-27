@@ -1,7 +1,7 @@
 # Microsoft 365 data residency update
 
 **Domain:** Azure · **Type:** Policy Update · **Audience:** Tracker · **Persona:** Sales Operations & Biz Tech
-**Published:** 2026-12-08 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update)
+**Published:** 2026-12-08 · **Status:** UPDATED · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update)
 
 ## What you'll be able to do
 

@@ -84,6 +84,16 @@
       return { title, platform, date, run, source, products };
     });
 
+    updates.forEach((update, order) => {
+      update._order = order;
+    });
+    updates.sort((a, b) => {
+      const dateA = String(a.date || "");
+      const dateB = String(b.date || "");
+      if (dateA !== dateB) return dateA < dateB ? 1 : -1;
+      return a._order - b._order;
+    });
+
     const platforms = [...new Set(updates.map((item) => item.platform))];
 
     const hero = make("header", "hub-hero");
@@ -103,7 +113,7 @@
     const bar = make("div", "catalog-bar");
     const barCopy = make("div", "catalog-bar__copy");
     barCopy.append(make("h2", "", COPY.latest_label));
-    const count = make("p", "catalog-count", `Showing all ${updates.length} ${COPY.items}`);
+    const count = make("p", "catalog-count", "");
     count.setAttribute("aria-live", "polite");
     barCopy.append(count);
 
@@ -122,9 +132,14 @@
     }
     bar.append(barCopy, filterWrap);
 
+    const PAGE_SIZE = 10;
+    let activePlatform = "all";
+    let currentPage = 1;
+
     const grid = make("div", "update-grid");
-    updates.forEach((update, index) => {
-      const card = make("article", `update-card${index === 0 ? " update-card--lead" : ""}`);
+    const cards = [];
+    updates.forEach((update) => {
+      const card = make("article", "update-card");
       card.dataset.platform = update.platform;
       if (update.run) card.dataset.run = update.run;
 
@@ -163,22 +178,79 @@
       });
       card.append(cardBody, tracks);
       grid.append(card);
+      cards.push({ update, card });
     });
 
-    function applyFilter(value) {
-      let visible = 0;
-      grid.querySelectorAll(".update-card").forEach((card) => {
-        const show = value === "all" || card.dataset.platform === value;
+    const pagination = make("nav", "pagination");
+    pagination.setAttribute("aria-label", "Pagination");
+    pagination.hidden = true;
+
+    function applyView() {
+      const visible = updates.filter(
+        (update) => activePlatform === "all" || update.platform === activePlatform
+      );
+      const pageCount = Math.max(1, Math.ceil(visible.length / PAGE_SIZE));
+      if (currentPage > pageCount) currentPage = pageCount;
+      const start = (currentPage - 1) * PAGE_SIZE;
+      const end = Math.min(start + PAGE_SIZE, visible.length);
+      const pageItems = new Set(visible.slice(start, end));
+      const lead = currentPage === 1 ? visible[start] : null;
+
+      cards.forEach(({ update, card }) => {
+        const show = pageItems.has(update);
         card.hidden = !show;
-        if (show) visible += 1;
+        card.classList.toggle("update-card--lead", show && update === lead);
       });
-      count.textContent =
-        value === "all"
-          ? `Showing all ${updates.length} ${COPY.items}`
-          : `Showing ${visible} ${visible === 1 ? COPY.item : COPY.items} for ${value}`;
+
+      if (!visible.length) {
+        count.textContent = `No ${COPY.items} found`;
+      } else {
+        const noun = visible.length === 1 ? COPY.item : COPY.items;
+        const suffix = activePlatform === "all" ? "" : ` for ${activePlatform}`;
+        count.textContent = `Showing ${start + 1}–${end} of ${visible.length} ${noun}${suffix}`;
+      }
+
+      pagination.replaceChildren();
+      pagination.hidden = pageCount <= 1;
+      if (pageCount <= 1) return;
+
+      const addButton = (label, page, options = {}) => {
+        const button = make("button", "page-button", label);
+        button.type = "button";
+        if (options.ariaLabel) button.setAttribute("aria-label", options.ariaLabel);
+        if (options.current) button.setAttribute("aria-current", "page");
+        button.disabled = Boolean(options.disabled);
+        button.addEventListener("click", () => {
+          if (button.disabled || currentPage === page) return;
+          currentPage = page;
+          applyView();
+        });
+        pagination.append(button);
+      };
+
+      addButton("Previous", currentPage - 1, {
+        disabled: currentPage === 1,
+        ariaLabel: "Previous page",
+      });
+      for (let page = 1; page <= pageCount; page += 1) {
+        addButton(String(page), page, {
+          current: page === currentPage,
+          ariaLabel: `Page ${page}`,
+        });
+      }
+      addButton("Next", currentPage + 1, {
+        disabled: currentPage === pageCount,
+        ariaLabel: "Next page",
+      });
+    }
+
+    function applyFilter(value) {
+      activePlatform = value;
+      currentPage = 1;
       buttons.forEach((button) => {
         button.setAttribute("aria-pressed", String(button.dataset.platform === value));
       });
+      applyView();
     }
 
     filterWrap.addEventListener("click", (event) => {
@@ -187,7 +259,8 @@
       applyFilter(button.dataset.platform);
     });
 
-    container.replaceChildren(hero, bar, grid);
+    container.replaceChildren(hero, bar, grid, pagination);
+    applyView();
   }
 
   function roleFor(title) {

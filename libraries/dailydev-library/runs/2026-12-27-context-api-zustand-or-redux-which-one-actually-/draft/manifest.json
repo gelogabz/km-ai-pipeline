@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” post argues and who it is for.",
   "Identify 3 key concepts: React, Redux, Zustand.",

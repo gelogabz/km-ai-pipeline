@@ -1,7 +1,7 @@
 # AWS Partner Central now supports AWS Marketplace disbursement settings
 
 **Domain:** AWS · **Type:** What's New · **Audience:** Tracker · **Persona:** Finance & Deal Desk
-**Published:** 2026-12-17 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/)
+**Published:** 2026-12-17 · **Status:** UPDATED · **Source:** [AWS What's New](https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/)
 
 ## What you'll be able to do
 

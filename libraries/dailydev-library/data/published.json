@@ -2,22 +2,22 @@
  "updated_at": "2026-12-27T03:12:49+00:00",
  "runs": [
   {
-   "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
+   "run_id": "2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for",
    "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
-    "id": "guide:dashboard-maps-without-the-api-key-headache",
-    "slug": "dashboard-maps-without-the-api-key-headache",
-    "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
-    "summary": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
-    "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
-    "platform": "Web Development",
-    "category": "Web Development",
+    "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+    "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+    "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+    "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+    "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+    "platform": "AI Agents",
+    "category": "AI Agents",
     "agency": "daily.dev",
-    "date": "2026-09-28",
+    "date": "2026-10-02",
     "type": "Explainer",
     "impact": "reference",
-    "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
-    "read_minutes": 1,
+    "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+    "read_minutes": 5,
     "steps_count": 6
    },
    "guides": {
@@ -34,7 +34,7 @@
    },
    "writing_plan": {
     "content_type": "Explainer",
-    "persona": "Frontend developer",
+    "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
@@ -51,58 +51,58 @@
    },
    "products": {
     "instructional-material": {
-     "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
-     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/",
+     "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/",
      "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/index.md"
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/index.md"
     },
     "learning-path": {
-     "title": "Learning path — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
-     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/",
+     "title": "Learning path — Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/",
      "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/index.md"
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/index.md"
     },
     "quiz": {
-     "title": "Knowledge check — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
-     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/",
+     "title": "Knowledge check — Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/",
      "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/index.md"
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/index.md"
     }
    },
    "alignment": {
     "glossary_path": null,
     "learning_path": {
      "kind": "custom-lesson-sequence",
-     "steps": 6,
-     "estimated_minutes": 18
+     "steps": 7,
+     "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.",
-     "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
-     "Apply the post to a task for a frontend developer by naming one idea to try next."
+     "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” post argues and who it is for.",
+     "Identify 3 key concepts: AI Agents, AI Governance, Observability.",
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
-      "slug": "vuejs",
-      "name": "Vue.js",
+      "slug": "ai-agents",
+      "name": "AI Agents",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "nuxt",
-      "name": "Nuxt",
+      "slug": "ai-governance",
+      "name": "AI Governance",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "shadcn",
-      "name": "shadcn/ui",
+      "slug": "observability",
+      "name": "Observability",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "webdev",
-      "name": "Web Development",
+      "slug": "human-in-the-loop",
+      "name": "Human in the Loop",
       "is_update": false,
       "grounded": true
      }
@@ -112,40 +112,40 @@
       "question": "q1",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
-      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
       "term_name": "Source post"
      },
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
-      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
       "term_name": "Source post"
      },
      {
       "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
-      "term_slug": "vuejs",
-      "term_name": "Vue.js"
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
      },
      {
       "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
-      "term_slug": "nuxt",
-      "term_name": "Nuxt"
+      "term_slug": "ai-governance",
+      "term_name": "AI Governance"
      },
      {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
       "term_name": "Source post"
      }
     ]
    },
-   "content_dir": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s"
+   "content_dir": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for"
   },
   {
    "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
@@ -292,6 +292,298 @@
     ]
    },
    "content_dir": "updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig"
+  },
+  {
+   "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
+   "published_at": "2026-12-27T03:12:49+00:00",
+   "source_update": {
+    "id": "guide:building-an-ai-agent-is-easy",
+    "slug": "building-an-ai-agent-is-easy",
+    "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+    "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+    "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-10-01",
+    "type": "Explainer",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+    "read_minutes": 4,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Explainer",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
+     "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
+    ],
+    "path_terms": [
+     {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "agentic-ai",
+      "name": "Agentic AI",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "observability",
+      "name": "Observability",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "llm",
+      "name": "Large Language Models (LLMs)",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "agentic-ai",
+      "term_name": "Agentic AI"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source post"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher"
+  },
+  {
+   "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
+   "published_at": "2026-12-27T03:12:49+00:00",
+   "source_update": {
+    "id": "guide:context-api-zustand-or-redux",
+    "slug": "context-api-zustand-or-redux",
+    "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+    "summary": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+    "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-09-30",
+    "type": "Explainer",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
+    "read_minutes": 2,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Explainer",
+    "persona": "Frontend developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” post argues and who it is for.",
+     "Identify 3 key concepts: React, Redux, Zustand.",
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
+    ],
+    "path_terms": [
+     {
+      "slug": "react",
+      "name": "React",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "redux",
+      "name": "Redux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "zustand",
+      "name": "Zustand",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "state-management",
+      "name": "State Management",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "react",
+      "term_name": "React"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "redux",
+      "term_name": "Redux"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source post"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-"
   },
   {
    "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
@@ -586,152 +878,6 @@
    "content_dir": "updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-"
   },
   {
-   "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
-   "published_at": "2026-12-27T03:12:49+00:00",
-   "source_update": {
-    "id": "guide:context-api-zustand-or-redux",
-    "slug": "context-api-zustand-or-redux",
-    "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
-    "summary": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
-    "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
-    "platform": "Web Development",
-    "category": "Web Development",
-    "agency": "daily.dev",
-    "date": "2026-09-30",
-    "type": "Explainer",
-    "impact": "reference",
-    "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
-    "read_minutes": 2,
-    "steps_count": 6
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
-     "title": "Writing guide",
-     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
-    },
-    "ux_outline": {
-     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
-     "title": "UX outline",
-     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
-    }
-   },
-   "writing_plan": {
-    "content_type": "Explainer",
-    "persona": "Frontend developer",
-    "ux_audience": "Public",
-    "guides": {
-     "writing_guide": {
-      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
-      "title": "Writing guide",
-      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
-     },
-     "ux_outline": {
-      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
-      "title": "UX outline",
-      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
-     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
-     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
-     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 7,
-     "estimated_minutes": 21
-    },
-    "objectives": [
-     "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” post argues and who it is for.",
-     "Identify 3 key concepts: React, Redux, Zustand.",
-     "Apply the post to a task for a frontend developer by naming one idea to try next."
-    ],
-    "path_terms": [
-     {
-      "slug": "react",
-      "name": "React",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "redux",
-      "name": "Redux",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "zustand",
-      "name": "Zustand",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "state-management",
-      "name": "State Management",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "guide:context-api-zustand-or-redux",
-      "term_name": "Source post"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "guide:context-api-zustand-or-redux",
-      "term_name": "Source post"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "react",
-      "term_name": "React"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "redux",
-      "term_name": "Redux"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "guide:context-api-zustand-or-redux",
-      "term_name": "Source post"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-"
-  },
-  {
    "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
    "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
@@ -1024,22 +1170,22 @@
    "content_dir": "updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob"
   },
   {
-   "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
+   "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
    "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
-    "id": "guide:building-an-ai-agent-is-easy",
-    "slug": "building-an-ai-agent-is-easy",
-    "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
-    "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
-    "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
-    "platform": "AI Agents",
-    "category": "AI Agents",
+    "id": "guide:dashboard-maps-without-the-api-key-headache",
+    "slug": "dashboard-maps-without-the-api-key-headache",
+    "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+    "summary": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+    "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+    "platform": "Web Development",
+    "category": "Web Development",
     "agency": "daily.dev",
-    "date": "2026-10-01",
+    "date": "2026-09-28",
     "type": "Explainer",
     "impact": "reference",
-    "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
-    "read_minutes": 4,
+    "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
+    "read_minutes": 1,
     "steps_count": 6
    },
    "guides": {
@@ -1056,7 +1202,7 @@
    },
    "writing_plan": {
     "content_type": "Explainer",
-    "persona": "AI engineer",
+    "persona": "Frontend developer",
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
@@ -1073,58 +1219,58 @@
    },
    "products": {
     "instructional-material": {
-     "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
-     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/",
+     "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/",
      "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/index.md"
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/index.md"
     },
     "learning-path": {
-     "title": "Learning path — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
-     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/",
+     "title": "Learning path — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/",
      "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/index.md"
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/index.md"
     },
     "quiz": {
-     "title": "Knowledge check — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
-     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/",
+     "title": "Knowledge check — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/",
      "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/index.md"
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/index.md"
     }
    },
    "alignment": {
     "glossary_path": null,
     "learning_path": {
      "kind": "custom-lesson-sequence",
-     "steps": 7,
-     "estimated_minutes": 21
+     "steps": 6,
+     "estimated_minutes": 18
     },
     "objectives": [
-     "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
-     "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-     "Apply the post to a task for an AI engineer by naming one idea to try next."
+     "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.",
+     "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
     ],
     "path_terms": [
      {
-      "slug": "ai-agents",
-      "name": "AI Agents",
+      "slug": "vuejs",
+      "name": "Vue.js",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "agentic-ai",
-      "name": "Agentic AI",
+      "slug": "nuxt",
+      "name": "Nuxt",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "observability",
-      "name": "Observability",
+      "slug": "shadcn",
+      "name": "shadcn/ui",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "llm",
-      "name": "Large Language Models (LLMs)",
+      "slug": "webdev",
+      "name": "Web Development",
       "is_update": false,
       "grounded": true
      }
@@ -1134,186 +1280,40 @@
       "question": "q1",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
-      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
       "term_name": "Source post"
      },
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
-      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
       "term_name": "Source post"
      },
      {
       "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
-      "term_slug": "ai-agents",
-      "term_name": "AI Agents"
+      "term_slug": "vuejs",
+      "term_name": "Vue.js"
      },
      {
       "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
-      "term_slug": "agentic-ai",
-      "term_name": "Agentic AI"
+      "term_slug": "nuxt",
+      "term_name": "Nuxt"
      },
      {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
       "term_name": "Source post"
      }
     ]
    },
-   "content_dir": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher"
-  },
-  {
-   "run_id": "2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for",
-   "published_at": "2026-12-27T03:12:49+00:00",
-   "source_update": {
-    "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
-    "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
-    "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
-    "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
-    "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
-    "platform": "AI Agents",
-    "category": "AI Agents",
-    "agency": "daily.dev",
-    "date": "2026-10-02",
-    "type": "Explainer",
-    "impact": "reference",
-    "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
-    "read_minutes": 5,
-    "steps_count": 6
-   },
-   "guides": {
-    "writing_guide": {
-     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
-     "title": "Writing guide",
-     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
-    },
-    "ux_outline": {
-     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
-     "title": "UX outline",
-     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
-    }
-   },
-   "writing_plan": {
-    "content_type": "Explainer",
-    "persona": "AI engineer",
-    "ux_audience": "Public",
-    "guides": {
-     "writing_guide": {
-      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
-      "title": "Writing guide",
-      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
-     },
-     "ux_outline": {
-      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
-      "title": "UX outline",
-      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
-     }
-    }
-   },
-   "products": {
-    "instructional-material": {
-     "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
-     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/",
-     "draft_file": "draft/instructional-material/index.md",
-     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/index.md"
-    },
-    "learning-path": {
-     "title": "Learning path — Your AI Agent Works. But Is It Actually Ready for Production?",
-     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/",
-     "draft_file": "draft/learning-path/index.md",
-     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/index.md"
-    },
-    "quiz": {
-     "title": "Knowledge check — Your AI Agent Works. But Is It Actually Ready for Production?",
-     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/",
-     "draft_file": "draft/quiz/index.md",
-     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/index.md"
-    }
-   },
-   "alignment": {
-    "glossary_path": null,
-    "learning_path": {
-     "kind": "custom-lesson-sequence",
-     "steps": 7,
-     "estimated_minutes": 21
-    },
-    "objectives": [
-     "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” post argues and who it is for.",
-     "Identify 3 key concepts: AI Agents, AI Governance, Observability.",
-     "Apply the post to a task for an AI engineer by naming one idea to try next."
-    ],
-    "path_terms": [
-     {
-      "slug": "ai-agents",
-      "name": "AI Agents",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "ai-governance",
-      "name": "AI Governance",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "observability",
-      "name": "Observability",
-      "is_update": false,
-      "grounded": true
-     },
-     {
-      "slug": "human-in-the-loop",
-      "name": "Human in the Loop",
-      "is_update": false,
-      "grounded": true
-     }
-    ],
-    "quiz_traces": [
-     {
-      "question": "q1",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
-      "term_name": "Source post"
-     },
-     {
-      "question": "q2",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj1",
-      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
-      "term_name": "Source post"
-     },
-     {
-      "question": "q3",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "ai-agents",
-      "term_name": "AI Agents"
-     },
-     {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "ai-governance",
-      "term_name": "AI Governance"
-     },
-     {
-      "question": "q5",
-      "type": "ORDERING",
-      "objective_id": "obj2",
-      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
-      "term_name": "Source post"
-     }
-    ]
-   },
-   "content_dir": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for"
+   "content_dir": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s"
   },
   {
    "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",

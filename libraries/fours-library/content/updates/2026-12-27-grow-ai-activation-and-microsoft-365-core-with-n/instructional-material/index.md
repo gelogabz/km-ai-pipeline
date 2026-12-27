@@ -1,7 +1,7 @@
 # Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers
 
 **Domain:** Azure · **Type:** What's New · **Audience:** Tracker · **Persona:** Partnerships & Alliances
-**Published:** 2026-12-16 · **Status:** UPDATED · **Relevancy:** ●●●●○ · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers)
+**Published:** 2026-12-16 · **Status:** UPDATED · **Source:** [Azure What's New](https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers)
 
 ## What you'll be able to do
 

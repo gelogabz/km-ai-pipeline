@@ -48,11 +48,6 @@
   }
  },
  "status_label": "CURRENT",
- "relevancy": {
-  "score": 5,
-  "max": 8,
-  "dots": "●●●○○"
- },
  "objectives": [
   "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.",
   "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",

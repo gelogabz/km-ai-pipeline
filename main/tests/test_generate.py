@@ -12,6 +12,9 @@ sys.path.insert(0, str(MAIN_ROOT))
 
 from generate import generate_library  # noqa: E402
 
+sys.path.insert(0, str(MAIN_ROOT / "boilerplate" / "pipeline"))
+import sourcegen  # noqa: E402
+
 
 class TestGenerateLibrary(unittest.TestCase):
     def test_generates_and_runs_a_library(self):
@@ -64,6 +67,35 @@ class TestGenerateLibrary(unittest.TestCase):
             self.assertTrue(
                 (target / "content" / "updates" / run_id / "learning-path" / "index.md").exists()
             )
+            material = (target / "content" / "updates" / run_id / "instructional-material" / "index.md").read_text(encoding="utf-8")
+            self.assertNotIn("Relevancy", material)
+            self.assertNotIn("●", material)
+            site_js = (target / "sitegen" / "static" / "site.js").read_text(encoding="utf-8")
+            self.assertIn("PAGE_SIZE = 10", site_js)
+
+    def test_published_sorting_and_review_log_helpers(self):
+        runs = [
+            {"run_id": "old", "published_at": "2026-12-27T01:00:00+00:00", "source_update": {"date": "2026-09-28"}},
+            {"run_id": "new", "published_at": "2026-12-27T02:00:00+00:00", "source_update": {"date": "2026-10-02"}},
+            {"run_id": "same-day-later", "published_at": "2026-12-27T03:00:00+00:00", "source_update": {"date": "2026-09-28"}},
+        ]
+        ordered = sourcegen.sort_published_runs(runs)
+        self.assertEqual([item["run_id"] for item in ordered], ["new", "same-day-later", "old"])
+        with tempfile.TemporaryDirectory() as tmp:
+            log = Path(tmp) / "review-log.md"
+            log.write_text("# Review log\n\n| Date | Library | Run | Source | Source date | Changed | Reviewer |\n|---|---|---|---|---|---|---|\n", encoding="utf-8")
+            entry = {
+                "run_id": "2026-12-27-sample",
+                "published_at": "2026-12-27T03:12:50+00:00",
+                "source_update": {"title": "Sample | Topic", "url": "https://example.org/sample", "date": "2026-10-09"},
+                "products": {"instructional-material": {}, "learning-path": {}, "quiz": {}},
+            }
+            self.assertTrue(sourcegen.append_review_log(log, entry, "sample-library", "Gelo Baring"))
+            text = log.read_text(encoding="utf-8")
+            self.assertIn("sample-library", text)
+            self.assertIn("Sample \\| Topic", text)
+            self.assertIn("https://example.org/sample", text)
+            self.assertIn("Gelo Baring", text)
 
     def test_refuses_existing_library(self):
         spec = MAIN_ROOT / "examples" / "sample-source.json"

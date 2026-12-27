@@ -1,7 +1,7 @@
 # You can now create reseller private offer plans
 
 **Domain:** GCP · **Type:** What's New · **Audience:** Tracker · **Persona:** Sales AEs
-**Published:** 2026-11-08 · **Status:** NEW · **Relevancy:** ●●○○○ · **Source:** [GCP What's New](https://cloud.google.com/marketplace/docs/partners/release-notes)
+**Published:** 2026-11-08 · **Status:** NEW · **Source:** [GCP What's New](https://cloud.google.com/marketplace/docs/partners/release-notes)
 
 ## What you'll be able to do
 

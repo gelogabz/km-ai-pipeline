@@ -45,11 +45,6 @@
   }
  },
  "status_label": "UPDATED",
- "relevancy": {
-  "score": 6,
-  "max": 8,
-  "dots": "●●●●○"
- },
  "objectives": [
   "Describe what changed in the AWS update from 2026-12-17 in one or two sentences.",
   "Identify 3 key concepts connected to the update: AWS Marketplace — AWS, AWS Marketplace Management Portal (AMMP) — AWS, AWS Partner Network (APN) — AWS.",

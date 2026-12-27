@@ -1,7 +1,7 @@
 # PhilHealth Member Registration
 
 **Category:** Health · **Type:** How-to guide · **Audience:** Public · **Persona:** PhilHealth member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/philhealth)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Source:** [Source guide](https://bettergov.ph/guides/philhealth)
 
 ## What you'll be able to do
 

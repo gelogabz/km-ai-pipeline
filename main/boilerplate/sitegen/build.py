@@ -35,6 +35,7 @@ DEFAULT_COPY = {
     "path_desc": "A custom lesson sequence built for this guide.",
     "filter_aria": "Filter guides by category",
     "categories": "categories",
+    "disclaimer": "",
 }
 
 
@@ -48,6 +49,7 @@ def workspace_context():
         "tagline": workspace.get("tagline") or "Reviewed guides for the library",
         "copy": json.dumps(copy, ensure_ascii=False).replace("</", "<\\/"),
         "all_items": f"All {copy['items']}",
+        "disclaimer": html.escape(copy.get("disclaimer", "")),
     }
 
 
@@ -152,6 +154,7 @@ def generate_page(from_path, template_path, dest_path, basepath, content_root, s
         .replace("{{ LibraryTagline }}", html.escape(context["tagline"]))
         .replace("{{ LibraryCopy }}", context["copy"])
         .replace("{{ AllItems }}", html.escape(context["all_items"]))
+        .replace("{{ LibraryDisclaimer }}", context["disclaimer"])
         .replace("{{ Content }}", markdown_to_html_node(markdown).to_html())
         .replace('href="/"', f'href="{root_href}"')
         .replace('href="/', f'href="{prefix}')

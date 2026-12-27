@@ -43,7 +43,8 @@
     "glossary_heading": "Concepts",
     "used_in_label": "Posts",
     "glossary_source_label": "Reference page",
-    "path_desc": "A custom lesson sequence built for this post."
+    "path_desc": "A custom lesson sequence built for this post.",
+    "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
     "mcp-crash-course": [

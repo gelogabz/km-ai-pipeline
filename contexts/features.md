@@ -49,6 +49,7 @@ State as of 2026-12-27.
 - Root `index.html` is a bookshelf page linking all library sites for GitHub Pages.
 - Library sites use relative links, so they work from any subpath.
 - `bettergov-library/scripts/refresh.py` pulls the services index and renders guides with Playwright.
+- Every library site footer carries a config-driven `disclaimer` (from `workspace.json` `copy`): both published libraries are marked as independent fan projects, unaffiliated with their source. The shelf page repeats the note in its colophon.
 - `dailydev-library/scripts/refresh.py` pulls daily.dev public sitemap/markdown posts filtered to web development and AI agents.
 - `.github/workflows/refresh-libraries.yml` refreshes, ingests, and commits snapshots for bettergov-library and dailydev-library daily and on manual dispatch.
 - Root `serve.py` / `serve.sh` serves the bookshelf, all library sites, and per-library chat APIs under `/api/<library>/...`; `chat.js` detects the library from the page URL.

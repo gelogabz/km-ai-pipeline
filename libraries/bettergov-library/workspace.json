@@ -103,7 +103,8 @@
     "glossary_heading": "Services and agencies",
     "used_in_label": "Guides",
     "glossary_source_label": "Official page",
-    "path_desc": "A custom lesson sequence built for this guide."
+    "path_desc": "A custom lesson sequence built for this guide.",
+    "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by BetterGov.ph. Always confirm details on the official guide."
   },
   "chat_port": 8001,
   "hub_title": "BetterGov.ph — Published Library",

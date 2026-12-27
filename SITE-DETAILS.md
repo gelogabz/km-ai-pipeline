@@ -221,6 +221,8 @@ Publishing stages the site build in `.site-next/` and swaps it into `site/` only
 
 `index.html` at the repo root is a standalone bookshelf page linking the published libraries (`bettergov-library` and `dailydev-library` in the public snapshot).
 
+Both published libraries are independent fan projects, unaffiliated with their sources. Each library site footer renders a `disclaimer` string from `workspace.json` `copy`, and the shelf page repeats the note in its colophon.
+
 `.github/workflows/refresh-libraries.yml` runs daily at 06:00 UTC and on manual dispatch. It refreshes each library snapshot, rebuilds the vault, and commits changed data. BetterGov installs Playwright for client-rendered guides; daily.dev uses the public sitemap and markdown endpoints.
 
 ## Limits and open work

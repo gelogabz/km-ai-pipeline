@@ -1275,7 +1275,7 @@ a:hover {
   display: flex;
   justify-content: space-between;
   gap: 1rem;
-  padding: 1.1rem 0 2.2rem;
+  padding: 1.1rem 0 0.65rem;
   color: var(--muted);
   font-size: 0.78rem;
 }
@@ -1299,6 +1299,15 @@ a:hover {
 
 .footer-links a {
   font-weight: 700;
+}
+
+.footer-note {
+  width: min(68ch, calc(100% - 2 * var(--gutter)));
+  margin: 0 0 0 max(var(--gutter), calc((100% - var(--wrap)) / 2));
+  padding: 0 0 2.2rem;
+  color: var(--muted);
+  font-size: 0.72rem;
+  line-height: 1.5;
 }
 
 /* Responsive ------------------------------------------------------------- */

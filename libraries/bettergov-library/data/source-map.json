@@ -1,0 +1,25 @@
+{
+ "generated_at": "2026-12-27T02:33:56+00:00",
+ "vault_units": 1158,
+ "counts_by_kind": {
+  "agency": 490,
+  "guide": 19,
+  "guide-section": 139,
+  "office": 320,
+  "service": 190
+ },
+ "sources": [
+  {
+   "path": "/Users/gelo/web-projects/km-ai-pipeline-proj/libraries/bettergov-library/data/snapshots/services.json",
+   "type": "bettergov.ph search index snapshot (services, offices, agencies)",
+   "sha256": "1459523c5aa2285a4f86b147e437ebca7c073e843022d26dcc2058f632fab10b",
+   "records": 1000
+  },
+  {
+   "path": "/Users/gelo/web-projects/km-ai-pipeline-proj/libraries/bettergov-library/data/snapshots/guides.json",
+   "type": "bettergov.ph rendered guides snapshot",
+   "sha256": "0d4c754731a2d58aa3c9c0a3c084fd2c0c98a3574a7e7569e7b554c01aaa1bdd",
+   "guides": 19
+  }
+ ]
+}

@@ -1,0 +1,238 @@
+{
+ "id": "draft-report-2026-12-27-renewing-your-driver-s-license",
+ "run_id": "2026-12-27-renewing-your-driver-s-license",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T01:16:32+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:drivers",
+  "slug": "drivers",
+  "title": "Renewing your driver's license",
+  "summary": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+  "description": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+  "platform": "Travel & ID",
+  "category": "Travel & ID",
+  "agency": "LTO",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/drivers",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
+   "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+   "Apply the guide to a Licensed driver scenario by naming the right next step."
+  ],
+  "instructional_material_lead": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+  "practice_task": "You are helping a Licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "learning_path_steps": [
+   "Renew Your Driver's License",
+   "Get A Driver's License",
+   "Foreign Driver's License Conversion",
+   "Check If One Has Committed A Traffic Violation"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Licensed driver asks what the “Renewing your driver's license” guide covers. Which summary matches the source guide?",
+   "options": [
+    "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+    "The MySSS Card replaces new UMID applications.",
+    "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+    "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment."
+   ],
+   "answer": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+   "explanation": "The source guide says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
+   "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+   "Apply the guide to a Licensed driver scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "renew-your-drivers-license",
+    "name": "Renew Your Driver's License",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "get-a-drivers-license",
+    "name": "Get A Driver's License",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "foreign-license-conversion-philippines",
+    "name": "Foreign Driver's License Conversion",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "check-if-one-has-committed-a-traffic-violation",
+    "name": "Check If One Has Committed A Traffic Violation",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:drivers",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "renew-your-drivers-license",
+    "term_name": "Renew Your Driver's License"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "get-a-drivers-license",
+    "term_name": "Get A Driver's License"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "foreign-license-conversion-philippines",
+    "term_name": "Foreign Driver's License Conversion"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "renew-your-drivers-license",
+    "term_name": "Renew Your Driver's License"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-renewing-your-driver-s-license/instructional-material/index.md",
+  "content/updates/2026-12-27-renewing-your-driver-s-license/learning-path/index.md",
+  "content/updates/2026-12-27-renewing-your-driver-s-license/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:32+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

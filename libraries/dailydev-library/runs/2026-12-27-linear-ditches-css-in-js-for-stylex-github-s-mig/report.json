@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
+ "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T02:19:05+00:00",
+ "trigger": {
+  "id": "guide:linear-ditches-css-in-js",
+  "slug": "linear-ditches-css-in-js",
+  "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+  "summary": "CSS-in-JS is having a rough day.",
+  "description": "CSS-in-JS is having a rough day.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-10-01",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "pipeline": [
+  "Discovery: read the source snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against the concept vault.",
+  "Mediation: scored guide depth, step coverage, concept coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 5,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 1,
+    "max": 2,
+    "reason": "Guide lists 6 steps across its routes."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related concepts support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-01."
+   }
+  ]
+ },
+ "rationale": "Selected “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” (Web Development). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Frontend developer",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "css",
+   "id": "concept:css",
+   "name": "CSS",
+   "def": "Cascading Style Sheets: the language used to style and lay out web pages.",
+   "url": "/glossary/css/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "nextjs",
+   "id": "concept:nextjs",
+   "name": "Next.js",
+   "def": "A React framework for server rendering, routing, and building production web applications.",
+   "url": "/glossary/nextjs/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "sveltekit",
+   "id": "concept:sveltekit",
+   "name": "SvelteKit",
+   "def": "A framework for building web applications with Svelte, including routing and server rendering.",
+   "url": "/glossary/sveltekit/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "webdev",
+   "id": "concept:webdev",
+   "name": "Web Development",
+   "def": "The practice and craft of building websites and web applications.",
+   "url": "/glossary/webdev/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded concepts",
+   "terms": [
+    "CSS",
+    "Next.js",
+    "SvelteKit",
+    "Web Development"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+   "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+   "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+   "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+   "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-10-02",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+   "read_minutes": 5,
+   "steps_count": 6,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:mcp-crash-course",
+   "slug": "mcp-crash-course",
+   "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+   "summary": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+   "description": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-09-28",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
+   "read_minutes": 6,
+   "steps_count": 6,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:building-an-ai-agent-is-easy",
+   "slug": "building-an-ai-agent-is-easy",
+   "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+   "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+   "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-10-01",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+   "read_minutes": 4,
+   "steps_count": 6,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:react-and-vue-s-compilers-converge",
+   "slug": "react-and-vue-s-compilers-converge",
+   "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+   "summary": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+   "description": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+   "platform": "Web Development",
+   "category": "Web Development",
+   "agency": "daily.dev",
+   "date": "2026-09-29",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
+   "read_minutes": 4,
+   "steps_count": 6,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

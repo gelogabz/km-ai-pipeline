@@ -1,0 +1,300 @@
+{
+ "run_id": "2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
+ "generated_at": "2026-12-27T01:07:35+00:00",
+ "status": "published",
+ "source_update": {
+  "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "platform": "AWS",
+  "date": "2026-12-15",
+  "type": "feature",
+  "impact": "high",
+  "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+  "deadline": "",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/"
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+   "title": "Suger Intelligence — Writing Guide",
+   "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+  },
+  "ux_outline": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+   "title": "UX Outline — CS Newsletter",
+   "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+  }
+ },
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Finance & Deal Desk",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "status_label": "NEW",
+ "relevancy": {
+  "score": 8,
+  "max": 8,
+  "dots": "●●●●●"
+ },
+ "objectives": [
+  "Describe what changed in the AWS update from 2026-12-15 in one or two sentences.",
+  "Identify 3 key concepts connected to the update: Tax Details Dashboard — AWS, Marketplace Tax Management — GCP, Marketplace Tax Management — Azure.",
+  "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
+ ],
+ "persona_action": "Check the finance steps, bookmarks, or month-end tasks that still point to the old AWS workflow for “AWS Marketplace now supports seller tax management in AWS Partner Central”. Confirm the change against the source before the next close.",
+ "deadline": null,
+ "practice_task": "You are supporting a Finance & Deal Desk teammate on AWS. They forward the 2026-12-15 update and ask what changed and what your team should check first. Answer in your own words, then compare with “What changed for you” and confirm details in the source update.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 30-day follow-up: ask the learner what changed in their workflow."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "url": "/updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-aws-marketplace-now-supports-seller-tax-manageme/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": {
+   "slug": "marketplace-tax-compliance",
+   "title": "Marketplace Tax & Compliance",
+   "url": "/glossary/paths/marketplace-tax-compliance/",
+   "category": "billing",
+   "description": "How tax collection and remittance works across AWS, Azure, and GCP — who's responsible for what, and how ISVs manage tax settings on each platform."
+  },
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 6,
+   "estimated_minutes": 18
+  },
+  "objectives": [
+   "Describe what changed in the AWS update from 2026-12-15 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: Tax Details Dashboard — AWS, Marketplace Tax Management — GCP, Marketplace Tax Management — Azure.",
+   "Apply the update to a Finance & Deal Desk scenario by choosing the right concept and next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+    "name": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+    "is_update": true,
+    "grounded": true
+   },
+   {
+    "slug": "tax-details-dashboard-—-aws",
+    "name": "Tax Details Dashboard — AWS",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "marketplace-tax-management-—-gcp",
+    "name": "Marketplace Tax Management — GCP",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "marketplace-tax-management-—-azure",
+    "name": "Marketplace Tax Management — Azure",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "seller-of-record",
+    "name": "Seller of Record",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+    "term_name": "Source update"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "tax-details-dashboard-—-aws",
+    "term_name": "Tax Details Dashboard — AWS"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "marketplace-tax-management-—-gcp",
+    "term_name": "Marketplace Tax Management — GCP"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "marketplace-tax-management-—-azure",
+    "term_name": "Marketplace Tax Management — Azure"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "tax-details-dashboard-—-aws",
+    "term_name": "Tax Details Dashboard — AWS"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central.",
+   "answer_index": 3,
+   "explanation": "The source update says: “On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Tax Details Dashboard — AWS",
+   "answer_index": 2,
+   "explanation": "Tax Details Dashboard — AWS: A self-service portal in AWS Partner Central that lets marketplace sellers view, search, filter, and download tax invoices. Covers two invoice types: listing fee invoices (AWS charges to sellers for listing fees) and customer invoices (tax invoices generated on behalf of sellers to buyers). Bulk downloads are supported, and programmatic access is available via the ListInvoiceSummaries and GetInvoicePDF APIs. Customer invoice downloads are currently available to India-based sellers only. [Glossary reference](/glossary/tax-details-dashboard-aws/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Marketplace Tax Management — GCP",
+   "answer_index": 0,
+   "explanation": "Marketplace Tax Management — GCP: Google Cloud Marketplace's Agency Transaction model for tax, defined in the Marketplace Vendor Agreement. Where both the vendor's and buyer's countries qualify as Agency Jurisdictions, Google collects applicable taxes from buyers and remits them to tax authorities on the vendor's behalf. Vendors are required to notify Google if they have independent tax collection obligations in any jurisdiction. Google may withhold taxes and provide withholding certificates where local law requires. [Glossary reference](/glossary/marketplace-tax-management-gcp/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "Marketplace Tax Management — Azure",
+   "answer_index": 0,
+   "explanation": "Marketplace Tax Management — Azure: Microsoft's framework governing tax obligations on Azure Marketplace transactions. Countries and regions are split into three categories: Microsoft-managed (Microsoft calculates, collects, and remits transaction taxes on the publisher's behalf), publisher-managed (the publisher is solely responsible for tax compliance, collection, and remittance), and reseller jurisdictions (currently Brazil only, where Microsoft acts as the reseller and handles all transaction tax). Publishers must determine which model applies in each target market to maintain compliance. [Glossary reference](/glossary/marketplace-tax-management-azure/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "Tax Details Dashboard — AWS",
+    "Marketplace Tax Management — GCP",
+    "Marketplace Tax Management — Azure",
+    "Seller of Record"
+   ],
+   "answer_index": null,
+   "explanation": "The learning path orders concepts as: Tax Details Dashboard — AWS → Marketplace Tax Management — GCP → Marketplace Tax Management — Azure → Seller of Record.",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "UX card metadata present (domain, type, status, timestamp, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path terms grounded in the update",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated per update, not reused from existing LMS lessons",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T01:07:35+00:00"
+}

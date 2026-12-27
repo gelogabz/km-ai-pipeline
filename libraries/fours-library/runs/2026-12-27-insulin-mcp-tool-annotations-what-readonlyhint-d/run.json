@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d",
+ "created_at": "2026-12-27T01:07:37+00:00",
+ "updated_at": "2026-12-27T01:07:38+00:00",
+ "status": "published",
+ "trigger_update_id": "suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+ "source": {
+  "vault_id": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+  "id": "suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+  "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+  "source_title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+  "platform": "Fours",
+  "date": "2026-12-15",
+  "type": "blog",
+  "impact": "low",
+  "summary": "MCP tool annotations decide which of a server’s tools an agent keeps once you narrow its access. A server that sends none leaves it nothing below Full.",
+  "deadline": "",
+  "url": "https://www.insulin.dev/blog/mcp-tool-annotations/"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

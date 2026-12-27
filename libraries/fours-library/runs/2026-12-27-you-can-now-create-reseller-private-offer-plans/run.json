@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-you-can-now-create-reseller-private-offer-plans",
+ "created_at": "2026-12-27T01:07:38+00:00",
+ "updated_at": "2026-12-27T01:07:38+00:00",
+ "status": "published",
+ "trigger_update_id": "gcp-2026-11-08-feature-you-can-now-create-reseller-private-offer-",
+ "source": {
+  "vault_id": "update:gcp-2026-11-08-feature-you-can-now-create-reseller-private-offer-",
+  "id": "gcp-2026-11-08-feature-you-can-now-create-reseller-private-offer-",
+  "title": "You can now create reseller private offer plans",
+  "source_title": "Feature You can now create reseller private offer plans to amend existing public orders and existing private offers crea",
+  "platform": "GCP",
+  "date": "2026-11-08",
+  "type": "feature",
+  "impact": "low",
+  "summary": "Feature You can now create reseller private offer plans to amend existing public orders and existing private offers created through the private offer flow. For more information, see reseller private offer plans.",
+  "deadline": "",
+  "url": "https://cloud.google.com/marketplace/docs/partners/release-notes"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

@@ -1,0 +1,213 @@
+{
+ "id": "report-2026-12-27-create-offers-quickly-with-app-advisor",
+ "run_id": "2026-12-27-create-offers-quickly-with-app-advisor",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:36+00:00",
+ "trigger": {
+  "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+  "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+  "title": "Create offers quickly with App Advisor",
+  "source_title": "Create offers quickly with App Advisor",
+  "platform": "Azure",
+  "date": "2026-12-18",
+  "type": "blog",
+  "impact": "high",
+  "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+  "deadline": "",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 7,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 3,
+    "max": 3,
+    "reason": "Source impact is high."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 3 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 0,
+    "max": 1,
+    "reason": "No same-platform glossary path matched."
+   }
+  ]
+ },
+ "rationale": "Selected “Create offers quickly with App Advisor” (Azure, 2026-12-18). Its score is 7/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Sales Operations & Biz Tech",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "dynamics-365-app",
+   "id": "term:dynamics-365-app",
+   "name": "Dynamics 365 App",
+   "def": "Fours' managed Dynamics 365 Sales application (in preview, not yet listed on AppSource) that lets sales teams manage AWS Marketplace deals directly from an opportunity record, beyond the standard Microsoft Dynamics 365 Integration's CRM data sync. A Fours button on the opportunity page opens a side pane to view co-sells, offers, and agreements; create AWS private offers (SaaS, Container, AMI, Professional Services, Machine Learning) or save them as drafts; create resale authorizations and CPPOs for channel partners; build offer sets of 2-7 products; amend, cancel, extend, or clone active agreements; and share an opportunity to AWS as a co-sell using an AI-assisted fill. Requires the org-level Microsoft Dynamics 365 Integration to already be connected, and each user needs an assigned Fours security role in Dynamics 365 to use it. AWS is the only supported marketplace; Azure and GCP aren't yet available.",
+   "url": "/glossary/dynamics-365-app/",
+   "match_score": 25.46,
+   "title_overlap": false
+  },
+  {
+   "slug": "product-ingestion-api-—-azure",
+   "id": "term:product-ingestion-api-—-azure",
+   "name": "Product Ingestion API — Azure",
+   "def": "Microsoft's unified REST API for programmatic offer management in Partner Center, replacing the legacy Cloud Partner Portal (CPP) API. Uses a declarative, desired-state submission pattern rather than step-by-step calls. Supports all transactable offer types — SaaS, Azure VM, Container, Azure Application, Professional Service, the three Dynamics 365 offer variants (Business Central, Dataverse/Power Apps, Operations), Power BI app and visual, Microsoft 365 and Copilot apps/agents, Office Add-ins, SharePoint Solutions, and private offers. As of October 20, 2026, the SaaS and virtual machine ingestion APIs reached General Availability, and the API now covers every Microsoft Marketplace product — publishers can choose agent-assisted publishing via the Marketplace Ingestion MCP, direct API integration, or the GA REST APIs, with existing preview integrations continuing to work during migration. The Azure equivalent of the AWS Marketplace Catalog API.",
+   "url": "/glossary/product-ingestion-api-azure/",
+   "match_score": 24.29,
+   "title_overlap": false
+  },
+  {
+   "slug": "marketplace-ingestion-mcp-—-azure",
+   "id": "term:marketplace-ingestion-mcp-—-azure",
+   "name": "Marketplace Ingestion MCP — Azure",
+   "def": "A Microsoft-provided Model Context Protocol (MCP) server, announced October 5, 2026 and expanded October 20, 2026, that connects MCP-compatible AI agent tools — such as Visual Studio Code and GitHub Copilot CLI — to Partner Center's Product Ingestion API. Publishers describe a marketplace offer in natural language and the agent drafts, validates, and moves it through certification and publishing, with a human reviewing and approving each change. It's one of three supported publishing paths alongside direct API integration and the GA REST ingestion APIs — existing preview integrations continue working during migration.",
+   "url": "/glossary/marketplace-ingestion-mcp-azure/",
+   "match_score": 22.43,
+   "title_overlap": false
+  },
+  {
+   "slug": "test-purchase",
+   "id": "term:test-purchase",
+   "name": "Test Purchase",
+   "def": "Subscribing to or purchasing your own marketplace listing before it goes live, to verify the buyer experience end to end. On AWS Marketplace, a listing stays in 'Limited' status pre-publication — its product detail page visible only to the seller's own account — making a self-subscription safe to run; AWS doesn't support self-service cancellation of a test order, so unwinding one typically requires an AWS Support request. On Microsoft Marketplace, publishers test via a separate DEV offer or a private test plan on the production offer, then use the publisher-sign-off preview link to subscribe through the Azure portal; completing a real end-to-end purchase first requires notifying Microsoft via a support ticket so no charge is processed. On GCP Marketplace, publishers preview and test a SaaS product in the Producer Portal using a Test Billing Account, which discounts usage by 100% so a test purchase incurs no real cost.",
+   "url": "/glossary/test-purchase/",
+   "match_score": 21.59,
+   "title_overlap": false
+  },
+  {
+   "slug": "listing-access-history-—-snowflake",
+   "id": "term:listing-access-history-—-snowflake",
+   "name": "Listing Access History — Snowflake",
+   "def": "A Snowflake provider-side analytics view (`LISTING_ACCESS_HISTORY`) that shows how consumers query a provider's shared Marketplace listings. As of a general-availability update on October 12, 2026, the view gained predicate-level detail and query-type information, giving providers substantially more visibility into consumer usage patterns than the prior version offered.",
+   "url": "/glossary/listing-access-history-snowflake/",
+   "match_score": 21.16,
+   "title_overlap": false
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Create offers quickly with App Advisor: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Create offers quickly with App Advisor",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "Dynamics 365 App",
+    "Product Ingestion API — Azure",
+    "Marketplace Ingestion MCP — Azure",
+    "Test Purchase",
+    "Listing Access History — Snowflake"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Create offers quickly with App Advisor",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Tied on score; lost the date/id tie-break."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Tied on score; lost the date/id tie-break."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-new-resources-to-drive-copilot-usage-and-adoption",
+   "id": "azure-2026-12-18-new-resources-to-drive-copilot-usage-and-adoption",
+   "title": "New resources to drive Copilot usage and adoption",
+   "source_title": "New resources to drive Copilot usage and adoption",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Explore seven new resources and tools you can use to manage AI costs, understand Copilot usage-based billing, and accelerate customer adoption.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#new-resources-to-drive-copilot-usage-and-adoption",
+   "score": 7,
+   "reason": "Tied on score; lost the date/id tie-break."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:36+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

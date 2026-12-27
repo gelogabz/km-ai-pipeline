@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-microsoft-365-data-residency-update",
+ "created_at": "2026-12-27T01:07:39+00:00",
+ "updated_at": "2026-12-27T01:07:39+00:00",
+ "status": "published",
+ "trigger_update_id": "azure-2026-12-08-microsoft-365-data-residency-update",
+ "source": {
+  "vault_id": "update:azure-2026-12-08-microsoft-365-data-residency-update",
+  "id": "azure-2026-12-08-microsoft-365-data-residency-update",
+  "title": "Microsoft 365 data residency update",
+  "source_title": "Microsoft 365 data residency update",
+  "platform": "Azure",
+  "date": "2026-12-08",
+  "type": "pricing",
+  "impact": "high",
+  "summary": "Eligible customers in India, Japan, Canada, the UK, and five European countries (Education only) can choose where data is stored.",
+  "deadline": "",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#microsoft-365-data-residency-update"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:39+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:39+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:39+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:39+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:39+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:39+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:39+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "draft-report-2026-12-27-angular-tutorial-for-beginners-build-modern-web-",
+ "run_id": "2026-12-27-angular-tutorial-for-beginners-build-modern-web-",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T02:19:05+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:angular-tutorial-for-beginners",
+  "slug": "angular-tutorial-for-beginners",
+  "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+  "summary": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+  "description": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-29",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.",
+   "Apply the guide to a Web developer scenario by naming the right next step."
+  ],
+  "instructional_material_lead": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+  "practice_task": "You are helping a Web developer prepare for “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "learning_path_steps": [
+   "Angular",
+   "TypeScript",
+   "Tailwind CSS",
+   "Web Development"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Web developer asks what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers. Which summary matches the source guide?",
+   "options": [
+    "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…",
+    "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+    "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…",
+    "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…"
+   ],
+   "answer": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…",
+   "explanation": "The source guide says: “A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.",
+   "Apply the guide to a Web developer scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "angular",
+    "name": "Angular",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "typescript",
+    "name": "TypeScript",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "tailwind-css",
+    "name": "Tailwind CSS",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "web-development",
+    "name": "Web Development",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:angular-tutorial-for-beginners",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "angular",
+    "term_name": "Angular"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "typescript",
+    "term_name": "TypeScript"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "tailwind-css",
+    "term_name": "Tailwind CSS"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "angular",
+    "term_name": "Angular"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "manual"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/instructional-material/index.md",
+  "content/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/learning-path/index.md",
+  "content/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

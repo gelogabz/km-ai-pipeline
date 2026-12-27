@@ -1,0 +1,70 @@
+name: Refresh Libraries
+
+on:
+  schedule:
+    # Daily at 6:00 AM UTC
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - library: bettergov-library
+            needs_node: true
+            paths: >-
+              libraries/bettergov-library/data/snapshots/services.json
+              libraries/bettergov-library/data/snapshots/guides.json
+              libraries/bettergov-library/data/vault.jsonl
+              libraries/bettergov-library/data/guides.json
+              libraries/bettergov-library/data/source-map.json
+          - library: dailydev-library
+            needs_node: false
+            paths: >-
+              libraries/dailydev-library/source.json
+              libraries/dailydev-library/data/vault.jsonl
+              libraries/dailydev-library/data/guides.json
+              libraries/dailydev-library/data/source-map.json
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Setup Node.js
+        if: matrix.needs_node
+        uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - name: Install Playwright for guide rendering
+        if: matrix.needs_node
+        working-directory: libraries/${{ matrix.library }}/scripts
+        run: |
+          npm install --no-package-lock
+          npx playwright install --with-deps chromium
+
+      - name: Refresh snapshot
+        working-directory: libraries/${{ matrix.library }}
+        run: python3 scripts/refresh.py
+
+      - name: Rebuild vault
+        working-directory: libraries/${{ matrix.library }}
+        run: ./run.sh ingest
+
+      - name: Commit and push if data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add ${{ matrix.paths }}
+          git diff --staged --quiet || \
+            (git commit -m "chore: refresh ${{ matrix.library }} snapshot [skip ci]" && git push)

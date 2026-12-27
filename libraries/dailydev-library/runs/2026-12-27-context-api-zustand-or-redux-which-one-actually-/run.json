@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
+ "created_at": "2026-12-27T02:19:04+00:00",
+ "updated_at": "2026-12-27T02:19:05+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:context-api-zustand-or-redux",
+  "slug": "context-api-zustand-or-redux",
+  "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+  "summary": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+  "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-30",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
+  "read_minutes": 2,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

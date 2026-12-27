@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
+ "created_at": "2026-12-27T02:19:06+00:00",
+ "updated_at": "2026-12-27T02:19:06+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:dashboard-maps-without-the-api-key-headache",
+  "slug": "dashboard-maps-without-the-api-key-headache",
+  "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+  "summary": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+  "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-28",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
+  "read_minutes": 1,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:06+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:06+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:06+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:06+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:06+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:06+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:06+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

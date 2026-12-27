@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-pag-ibig-fund-membership",
+ "created_at": "2026-12-27T01:16:33+00:00",
+ "updated_at": "2026-12-27T01:16:33+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:pagibig",
+  "slug": "pagibig",
+  "title": "Pag-IBIG Fund Membership",
+  "summary": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+  "description": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+  "platform": "Benefits",
+  "category": "Benefits",
+  "agency": "PAG-IBIG",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/pagibig",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

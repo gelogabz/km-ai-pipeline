@@ -1,0 +1,1465 @@
+{
+ "updated_at": "2026-12-27T02:19:06+00:00",
+ "runs": [
+  {
+   "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
+   "published_at": "2026-12-27T02:19:06+00:00",
+   "source_update": {
+    "id": "guide:dashboard-maps-without-the-api-key-headache",
+    "slug": "dashboard-maps-without-the-api-key-headache",
+    "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+    "summary": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+    "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-09-28",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
+    "read_minutes": 1,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Frontend developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+     "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
+     "Apply the guide to a Frontend developer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "vuejs",
+      "name": "Vue.js",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "nuxt",
+      "name": "Nuxt",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "shadcn",
+      "name": "shadcn/ui",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "webdev",
+      "name": "Web Development",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "vuejs",
+      "term_name": "Vue.js"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "nuxt",
+      "term_name": "Nuxt"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "shadcn",
+      "term_name": "shadcn/ui"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "vuejs",
+      "term_name": "Vue.js"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s"
+  },
+  {
+   "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
+   "published_at": "2026-12-27T02:19:05+00:00",
+   "source_update": {
+    "id": "guide:linear-ditches-css-in-js",
+    "slug": "linear-ditches-css-in-js",
+    "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+    "summary": "CSS-in-JS is having a rough day.",
+    "description": "CSS-in-JS is having a rough day.",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-10-01",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
+    "read_minutes": 3,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Frontend developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+     "url": "/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+     "url": "/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+     "url": "/updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: CSS, Next.js, SvelteKit.",
+     "Apply the guide to a Frontend developer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "css",
+      "name": "CSS",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "nextjs",
+      "name": "Next.js",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "sveltekit",
+      "name": "SvelteKit",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "webdev",
+      "name": "Web Development",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:linear-ditches-css-in-js",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "css",
+      "term_name": "CSS"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "nextjs",
+      "term_name": "Next.js"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "sveltekit",
+      "term_name": "SvelteKit"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "css",
+      "term_name": "CSS"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig"
+  },
+  {
+   "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
+   "published_at": "2026-12-27T02:19:05+00:00",
+   "source_update": {
+    "id": "guide:react-and-vue-s-compilers-converge",
+    "slug": "react-and-vue-s-compilers-converge",
+    "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+    "summary": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+    "description": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-09-29",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
+    "read_minutes": 4,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Frontend developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+     "url": "/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+     "url": "/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+     "url": "/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: React, Vue.js, CSS.",
+     "Apply the guide to a Frontend developer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "react",
+      "name": "React",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "vuejs",
+      "name": "Vue.js",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "css",
+      "name": "CSS",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "web-performance",
+      "name": "Web Performance",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:react-and-vue-s-compilers-converge",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "react",
+      "term_name": "React"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "vuejs",
+      "term_name": "Vue.js"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "css",
+      "term_name": "CSS"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "react",
+      "term_name": "React"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish"
+  },
+  {
+   "run_id": "2026-12-27-angular-tutorial-for-beginners-build-modern-web-",
+   "published_at": "2026-12-27T02:19:05+00:00",
+   "source_update": {
+    "id": "guide:angular-tutorial-for-beginners",
+    "slug": "angular-tutorial-for-beginners",
+    "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+    "summary": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+    "description": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-09-29",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4",
+    "read_minutes": 3,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Web developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+     "url": "/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+     "url": "/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+     "url": "/updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.",
+     "Apply the guide to a Web developer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "angular",
+      "name": "Angular",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "typescript",
+      "name": "TypeScript",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "tailwind-css",
+      "name": "Tailwind CSS",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "web-development",
+      "name": "Web Development",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:angular-tutorial-for-beginners",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "angular",
+      "term_name": "Angular"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "typescript",
+      "term_name": "TypeScript"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "tailwind-css",
+      "term_name": "Tailwind CSS"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "angular",
+      "term_name": "Angular"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-angular-tutorial-for-beginners-build-modern-web-"
+  },
+  {
+   "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
+   "published_at": "2026-12-27T02:19:05+00:00",
+   "source_update": {
+    "id": "guide:context-api-zustand-or-redux",
+    "slug": "context-api-zustand-or-redux",
+    "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+    "summary": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+    "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+    "platform": "Web Development",
+    "category": "Web Development",
+    "agency": "daily.dev",
+    "date": "2026-09-30",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
+    "read_minutes": 2,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Frontend developer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+     "url": "/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: React, Redux, Zustand.",
+     "Apply the guide to a Frontend developer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "react",
+      "name": "React",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "redux",
+      "name": "Redux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "zustand",
+      "name": "Zustand",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "state-management",
+      "name": "State Management",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "react",
+      "term_name": "React"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "redux",
+      "term_name": "Redux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "zustand",
+      "term_name": "Zustand"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "react",
+      "term_name": "React"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-"
+  },
+  {
+   "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
+   "published_at": "2026-12-27T02:19:04+00:00",
+   "source_update": {
+    "id": "guide:keep-the-test-when-you-change-the-agent",
+    "slug": "keep-the-test-when-you-change-the-agent",
+    "title": "Keep the Test When You Change the Agent",
+    "summary": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+    "description": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-09-29",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
+    "read_minutes": 3,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Keep the Test When You Change the Agent",
+     "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Keep the Test When You Change the Agent",
+     "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Keep the Test When You Change the Agent",
+     "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
+     "Apply the guide to a AI engineer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "testing",
+      "name": "Software Testing",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "evals",
+      "name": "AI Evals",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "developer-tools",
+      "name": "Developer Tools",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "testing",
+      "term_name": "Software Testing"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "evals",
+      "term_name": "AI Evals"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-keep-the-test-when-you-change-the-agent"
+  },
+  {
+   "run_id": "2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob",
+   "published_at": "2026-12-27T02:19:04+00:00",
+   "source_update": {
+    "id": "guide:rag-s-dirty-secret",
+    "slug": "rag-s-dirty-secret",
+    "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+    "summary": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
+    "description": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-09-29",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
+    "read_minutes": 1,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+     "url": "/updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+     "url": "/updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+     "url": "/updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering.",
+     "Apply the guide to a AI engineer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "rag",
+      "name": "Retrieval-Augmented Generation (RAG)",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "llm",
+      "name": "Large Language Models (LLMs)",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "prompt-engineering",
+      "name": "Prompt Engineering",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "retrieval",
+      "name": "Retrieval",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:rag-s-dirty-secret",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "rag",
+      "term_name": "Retrieval-Augmented Generation (RAG)"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "llm",
+      "term_name": "Large Language Models (LLMs)"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "prompt-engineering",
+      "term_name": "Prompt Engineering"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "rag",
+      "term_name": "Retrieval-Augmented Generation (RAG)"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob"
+  },
+  {
+   "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
+   "published_at": "2026-12-27T02:19:04+00:00",
+   "source_update": {
+    "id": "guide:building-an-ai-agent-is-easy",
+    "slug": "building-an-ai-agent-is-easy",
+    "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+    "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+    "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-10-01",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+    "read_minutes": 4,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+     "url": "/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
+     "Apply the guide to a AI engineer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "agentic-ai",
+      "name": "Agentic AI",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "observability",
+      "name": "Observability",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "llm",
+      "name": "Large Language Models (LLMs)",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "agentic-ai",
+      "term_name": "Agentic AI"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "observability",
+      "term_name": "Observability"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher"
+  },
+  {
+   "run_id": "2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for",
+   "published_at": "2026-12-27T02:19:04+00:00",
+   "source_update": {
+    "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+    "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+    "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+    "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+    "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-10-02",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+    "read_minutes": 5,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Your AI Agent Works. But Is It Actually Ready for Production?",
+     "url": "/updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: AI Agents, AI Governance, Observability.",
+     "Apply the guide to a AI engineer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "ai-governance",
+      "name": "AI Governance",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "observability",
+      "name": "Observability",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "human-in-the-loop",
+      "name": "Human in the Loop",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-governance",
+      "term_name": "AI Governance"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "observability",
+      "term_name": "Observability"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for"
+  },
+  {
+   "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",
+   "published_at": "2026-12-27T02:19:03+00:00",
+   "source_update": {
+    "id": "guide:mcp-crash-course",
+    "slug": "mcp-crash-course",
+    "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+    "summary": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+    "description": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+    "platform": "AI Agents",
+    "category": "AI Agents",
+    "agency": "daily.dev",
+    "date": "2026-09-28",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
+    "read_minutes": 6,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "AI engineer",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+     "url": "/updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — MCP Crash Course: Model Context Protocol Explained (Simply)",
+     "url": "/updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — MCP Crash Course: Model Context Protocol Explained (Simply)",
+     "url": "/updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.",
+     "Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.",
+     "Apply the guide to a AI engineer scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "mcp",
+      "name": "Model Context Protocol (MCP)",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "ai-agents",
+      "name": "AI Agents",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "claude",
+      "name": "Claude",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "python",
+      "name": "Python",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:mcp-crash-course",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "mcp",
+      "term_name": "Model Context Protocol (MCP)"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ai-agents",
+      "term_name": "AI Agents"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "claude",
+      "term_name": "Claude"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "mcp",
+      "term_name": "Model Context Protocol (MCP)"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine"
+  }
+ ]
+}

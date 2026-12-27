@@ -1,0 +1,62 @@
+# Glossary
+
+Short references for the 51 concepts used by the published updates and their optional reading sequences.
+
+## Terms
+
+- [AWS Marketplace Management Portal (AMMP) — AWS](/glossary/aws-marketplace-management-portal-ammp-aws/)
+- [AWS Marketplace MCP Server — AWS](/glossary/aws-marketplace-mcp-server-aws/)
+- [AWS Marketplace — AWS](/glossary/aws-marketplace-aws/)
+- [AWS Partner Network (APN) — AWS](/glossary/aws-partner-network-apn-aws/)
+- [Cloud Solution Provider (CSP) — Azure](/glossary/cloud-solution-provider-csp-azure/)
+- [Commission Plan — Fours](/glossary/commission-plan-fours/)
+- [Commission Tracking — Fours](/glossary/commission-tracking-fours/)
+- [Cortex Agents and MCP Servers — Snowflake](/glossary/cortex-agents-and-mcp-servers-snowflake/)
+- [CRM Enrichment](/glossary/crm-enrichment/)
+- [CSP Private Offer — Azure](/glossary/csp-private-offer-azure/)
+- [CSP Promotions — Azure](/glossary/csp-promotions-azure/)
+- [Deal Registration — Fours](/glossary/deal-registration-fours/)
+- [Disbursed Amount](/glossary/disbursed-amount/)
+- [Disbursement](/glossary/disbursement/)
+- [Disbursement Date](/glossary/disbursement-date/)
+- [DSOR (Distribution Sell-Out Reseller Reporting)](/glossary/dsor-distribution-sell-out-reseller-reporting/)
+- [Fours MCP Server](/glossary/fours-mcp-server/)
+- [Global System Integrator (GSI)](/glossary/global-system-integrator-gsi/)
+- [Integration Partner](/glossary/integration-partner/)
+- [Invoice](/glossary/invoice/)
+- [Learning Management System (LMS) — Fours](/glossary/learning-management-system-lms-fours/)
+- [Limited Trial Listing — Snowflake](/glossary/limited-trial-listing-snowflake/)
+- [Marketplace Capacity Drawdown (MCD) — Snowflake](/glossary/marketplace-capacity-drawdown-mcd-snowflake/)
+- [Marketplace Channel Private Offer (MCPO) — GCP](/glossary/marketplace-channel-private-offer-mcpo-gcp/)
+- [Marketplace Fee / Transaction Fee](/glossary/marketplace-fee-transaction-fee/)
+- [Marketplace Tax Management — Azure](/glossary/marketplace-tax-management-azure/)
+- [Marketplace Tax Management — GCP](/glossary/marketplace-tax-management-gcp/)
+- [MCP Integration — Fours](/glossary/mcp-integration-fours/)
+- [Microsoft Marketplace — Azure](/glossary/microsoft-marketplace-azure/)
+- [Partner Center Agent — Azure](/glossary/partner-center-agent-azure/)
+- [Partner Center — Azure](/glossary/partner-center-azure/)
+- [Partner Portal — Fours](/glossary/partner-portal-fours/)
+- [Partner Relationship Management (PRM) System](/glossary/partner-relationship-management-prm-system/)
+- [Partner Relationship Management (PRM) — Fours](/glossary/partner-relationship-management-prm-fours/)
+- [Partner Revenue Measurement (PRM) — AWS](/glossary/partner-revenue-measurement-prm-aws/)
+- [Partner Tiering — Fours](/glossary/partner-tiering-fours/)
+- [Plan — Azure](/glossary/plan-azure/)
+- [Private Offer — AWS](/glossary/private-offer-aws/)
+- [PRM Journeys — Fours](/glossary/prm-journeys-fours/)
+- [PRM Partner Events — Fours](/glossary/prm-partner-events-fours/)
+- [Referral](/glossary/referral/)
+- [Reseller Private Offer Plan (RPOP) — GCP](/glossary/reseller-private-offer-plan-rpop-gcp/)
+- [Reseller Program — GCP](/glossary/reseller-program-gcp/)
+- [Revenue](/glossary/revenue/)
+- [SaaS Auto Activation — Azure](/glossary/saas-auto-activation-azure/)
+- [SCORM](/glossary/scorm/)
+- [Seller of Record](/glossary/seller-of-record/)
+- [Snowflake Marketplace — Snowflake](/glossary/snowflake-marketplace-snowflake/)
+- [SPIFF — Fours](/glossary/spiff-fours/)
+- [Tax Details Dashboard — AWS](/glossary/tax-details-dashboard-aws/)
+- [Value Added Reseller (VAR)](/glossary/value-added-reseller-var/)
+
+## Reading sequences
+
+- [Marketplace Tax & Compliance](/glossary/paths/marketplace-tax-compliance/) — How tax collection and remittance works across AWS, Azure, and GCP — who's responsible for what, and how ISVs manage tax settings on each platform.
+- [Partner Relationship Management (Fours PRM)](/glossary/paths/partner-relationship-management/) — How to run a channel partner program using Fours PRM — from portal setup and partner tiering to deal registration, commission plans, incentive programs, and multi-tier DSOR reporting. Built around Fours' native PRM capabilities at fours.com/prm.

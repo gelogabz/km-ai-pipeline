@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-requesting-a-psa-birth-certificate",
+ "run_id": "2026-12-27-requesting-a-psa-birth-certificate",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:16:32+00:00",
+ "trigger": {
+  "id": "guide:psa",
+  "slug": "psa",
+  "title": "Requesting a PSA Birth Certificate",
+  "summary": "Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.",
+  "description": "Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.",
+  "platform": "Civil Registry",
+  "category": "Civil Registry",
+  "agency": "PSA",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/psa",
+  "read_minutes": 3,
+  "steps_count": 10
+ },
+ "pipeline": [
+  "Discovery: read the bettergov.ph guides snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against bettergov.ph services, offices, and agency records.",
+  "Mediation: scored guide depth, step coverage, service coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 6,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Guide lists 10 steps across its routes."
+   },
+   {
+    "factor": "Service coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related services or agencies support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-09."
+   }
+  ]
+ },
+ "rationale": "Selected “Requesting a PSA Birth Certificate” (Civil Registry, bettergov.ph). Its score is 6/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Taxpayer or business owner",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "request-a-birth-certificate-via-psa-serbilis",
+   "id": "service:request-a-birth-certificate-via-psa-serbilis",
+   "name": "Request A Birth Certificate Via PSA Serbilis",
+   "def": "Request A Birth Certificate Via PSA Serbilis is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-birth-certificate-via-psa-serbilis/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "request-a-birth-certificate-via-psahelplineph",
+   "id": "service:request-a-birth-certificate-via-psahelplineph",
+   "name": "Request A Birth Certificate Via Psahelpline.ph",
+   "def": "Request A Birth Certificate Via Psahelpline.ph is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-birth-certificate-via-psahelplineph/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
+   "id": "service:request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
+   "name": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis",
+   "def": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "request-a-marriage-certificate-via-psahelplineph",
+   "id": "service:request-a-marriage-certificate-via-psahelplineph",
+   "name": "Request A Marriage Certificate Via Psahelpline.ph",
+   "def": "Request A Marriage Certificate Via Psahelpline.ph is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-marriage-certificate-via-psahelplineph/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Requesting a PSA Birth Certificate: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Requesting a PSA Birth Certificate",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "terms": [
+    "Request A Birth Certificate Via PSA Serbilis",
+    "Request A Birth Certificate Via Psahelpline.ph",
+    "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis",
+    "Request A Marriage Certificate Via Psahelpline.ph"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Requesting a PSA Birth Certificate",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:passport",
+   "slug": "passport",
+   "title": "Getting a Philippine passport",
+   "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "platform": "Travel & ID",
+   "category": "Travel & ID",
+   "agency": "DFA",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/passport",
+   "read_minutes": 5,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:tin",
+   "slug": "tin",
+   "title": "Getting your TIN for the first time",
+   "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/tin",
+   "read_minutes": 5,
+   "steps_count": 16,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:title-transfer",
+   "slug": "title-transfer",
+   "title": "Transferring a land title",
+   "summary": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "description": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "platform": "Property",
+   "category": "Property",
+   "agency": "LRA · BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/title-transfer",
+   "read_minutes": 6,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:itr",
+   "slug": "itr",
+   "title": "Filing your Annual ITR (BIR Form 1700)",
+   "summary": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "description": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/itr",
+   "read_minutes": 5,
+   "steps_count": 8,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:32+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

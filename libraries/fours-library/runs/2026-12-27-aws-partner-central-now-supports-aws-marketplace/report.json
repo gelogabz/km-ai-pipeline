@@ -1,0 +1,213 @@
+{
+ "id": "report-2026-12-27-aws-partner-central-now-supports-aws-marketplace",
+ "run_id": "2026-12-27-aws-partner-central-now-supports-aws-marketplace",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:36+00:00",
+ "trigger": {
+  "vault_id": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+  "id": "aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+  "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "source_title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "platform": "AWS",
+  "date": "2026-12-17",
+  "type": "release",
+  "impact": "medium",
+  "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).",
+  "deadline": "",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 6,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 2,
+    "max": 3,
+    "reason": "Source impact is medium."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 4 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 0,
+    "max": 1,
+    "reason": "No same-platform glossary path matched."
+   }
+  ]
+ },
+ "rationale": "Selected “AWS Partner Central now supports AWS Marketplace disbursement settings” (AWS, 2026-12-17). Its score is 6/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Finance & Deal Desk",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "isv-workload-migration-program-wmp-—-aws",
+   "id": "term:isv-workload-migration-program-wmp-—-aws",
+   "name": "ISV Workload Migration Program (WMP) — AWS",
+   "def": "An AWS program providing promotional credits and go-to-market support to ISVs that help migrate customer workloads from on-premises to a SaaS model on AWS. As of 2026, WMP now offers direct credit disbursement to end customers for eligible migrations. Requires: Foundational Technical Review completion, Validated stage status, a SaaS solution on AWS, and a qualified migration use case.",
+   "url": "/glossary/isv-workload-migration-program-wmp-aws/",
+   "match_score": 35.98,
+   "title_overlap": false
+  },
+  {
+   "slug": "subsidiary-account-connection-—-aws",
+   "id": "term:subsidiary-account-connection-—-aws",
+   "name": "Subsidiary Account Connection — AWS",
+   "def": "An AWS Partner Central feature allowing partners with multiple AWS Marketplace accounts to link them all under a single primary account. Required for partners managing multiple marketplace storefronts who want unified PRM tracking and APN program management. Connected accounts can now share qualifications — specializations, certifications, and program enrollments — across the group, with a consolidated public profile and scorecard, and tier recalculation based on combined metrics.",
+   "url": "/glossary/subsidiary-account-connection-aws/",
+   "match_score": 35.94,
+   "title_overlap": false
+  },
+  {
+   "slug": "aws-marketplace-management-portal-ammp-—-aws",
+   "id": "term:aws-marketplace-management-portal-ammp-—-aws",
+   "name": "AWS Marketplace Management Portal (AMMP) — AWS",
+   "def": "The web-based portal where AWS Marketplace sellers create and manage listings, private offers, agreements, and reports. Also known as Seller Central for marketplace. Accessible at aws.amazon.com/marketplace/management .",
+   "url": "/glossary/aws-marketplace-management-portal-ammp-aws/",
+   "match_score": 33.5,
+   "title_overlap": false
+  },
+  {
+   "slug": "aws-marketplace-agreements-api-—-aws",
+   "id": "term:aws-marketplace-agreements-api-—-aws",
+   "name": "AWS Marketplace Agreements API — AWS",
+   "def": "A programmatic API for querying and managing the full lifecycle of AWS Marketplace purchase agreements, available to both buyers and sellers. Launched May 2026, key operations include SearchAgreements, DescribeAgreement, GetAgreementTerms, GetAgreementEntitlements, ListAgreementCharges, UpdatePurchaseOrders, and SendAgreementPaymentRequest. Before this API, agreement status, terms, entitlements, and payment history could only be accessed through the AWS Marketplace Management Portal UI; the API makes these operations auditable and automatable at scale, enabling integration with procurement systems, ERP tools, and billing pipelines.",
+   "url": "/glossary/aws-marketplace-agreements-api-aws/",
+   "match_score": 30.62,
+   "title_overlap": false
+  },
+  {
+   "slug": "concurrent-agreements-—-aws",
+   "id": "term:concurrent-agreements-—-aws",
+   "name": "Concurrent Agreements — AWS",
+   "def": "An AWS Marketplace capability (required for all new SaaS products from June 1, 2026) that allows a single AWS account to hold multiple active agreements for the same product simultaneously. Before this feature, a buyer could only have one active agreement per product per account. Sellers must migrate from Amazon SNS to Amazon EventBridge for subscription notifications before concurrent agreements support is activated, and must update their SaaS integration to use LicenseArn as the primary key (replacing CustomerIdentifier) in ResolveCustomer, GetEntitlements, and BatchMeterUsage API calls. Each concurrent agreement carries a unique LicenseArn, which is now the authoritative identifier for routing metering records and provisioning decisions. Event routing follows the Manufacturer/Proposer role model: License Deprovisioned events go to the Manufacturer account, while Agreement Cancellation events go to the Proposer.",
+   "url": "/glossary/concurrent-agreements-aws/",
+   "match_score": 30.36,
+   "title_overlap": false
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "AWS Partner Central now supports AWS Marketplace disbursement settings: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — AWS Partner Central now supports AWS Marketplace disbursement settings",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "ISV Workload Migration Program (WMP) — AWS",
+    "Subsidiary Account Connection — AWS",
+    "AWS Marketplace Management Portal (AMMP) — AWS",
+    "AWS Marketplace Agreements API — AWS",
+    "Concurrent Agreements — AWS"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — AWS Partner Central now supports AWS Marketplace disbursement settings",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

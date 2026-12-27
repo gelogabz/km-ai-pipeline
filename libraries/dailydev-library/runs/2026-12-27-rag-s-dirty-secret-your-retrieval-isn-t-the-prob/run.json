@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob",
+ "created_at": "2026-12-27T02:19:04+00:00",
+ "updated_at": "2026-12-27T02:19:04+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:rag-s-dirty-secret",
+  "slug": "rag-s-dirty-secret",
+  "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+  "summary": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
+  "description": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-09-29",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
+  "read_minutes": 1,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
+ "run_id": "2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:37+00:00",
+ "trigger": {
+  "vault_id": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "title": "PRM Fours PRM in 2026: The Year in Review",
+  "source_title": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs",
+  "platform": "Fours",
+  "date": "2026-12-17",
+  "type": "blog",
+  "impact": "low",
+  "summary": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.",
+  "deadline": "",
+  "url": "https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 6,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 1,
+    "max": 3,
+    "reason": "Source impact is low."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 4 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 1,
+    "max": 1,
+    "reason": "A same-platform glossary path supports the custom learning path."
+   }
+  ]
+ },
+ "rationale": "Selected “PRM Fours PRM in 2026: The Year in Review” (Fours, 2026-12-17). Its score is 6/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Partnerships & Alliances",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "prm-partner-events-—-fours",
+   "id": "term:prm-partner-events-—-fours",
+   "name": "PRM Partner Events — Fours",
+   "def": "A Fours PRM feature that lets partner managers publish webinars, certification/training sessions, in-person field events, and general calendar events to their partner network and track RSVP responses. Managers with Admin or Editor roles publish an event immediately (there is no draft stage) to all partners, specific partners, or partners within a given tier, optionally capping attendance with an RSVP limit that stops accepting responses once reached. Partners see only events shared with them and respond Attending or Decline from a read-only view in their portal; declines release any reserved capacity without appearing on the attendance roster.",
+   "url": "/glossary/prm-partner-events-fours/",
+   "match_score": 64.54,
+   "title_overlap": true
+  },
+  {
+   "slug": "partner-relationship-management-prm-system",
+   "id": "term:partner-relationship-management-prm-system",
+   "name": "Partner Relationship Management (PRM) System",
+   "def": "A platform that helps companies recruit, onboard, enable, and manage partners, while supporting collaboration, deal tracking, commission and payout automation, and partner performance analytics across the partner lifecycle. A PRM system typically centers on deal registration (partners submit deals without needing full portal access), a branded partner portal, and built-in training/certification tools, distinguishing it from a general-purpose CRM.",
+   "url": "/glossary/partner-relationship-management-prm-system/",
+   "match_score": 63.22,
+   "title_overlap": true
+  },
+  {
+   "slug": "prm-journeys-—-fours",
+   "id": "term:prm-journeys-—-fours",
+   "name": "PRM Journeys — Fours",
+   "def": "A Fours PRM feature that sequences partners through a structured lifecycle — onboarding, certification, content refreshers, and tier progression from Gold to Platinum — with automated tracking of training completion, certification status, and engagement. Partners get self-service visibility into their own progress, while partner managers get a single view of where every partner sits in the journey without manually chasing status updates. Journeys sit on top of the existing Partner Portal and LMS, turning static tier structures into an actively managed progression path.",
+   "url": "/glossary/prm-journeys-fours/",
+   "match_score": 56.69,
+   "title_overlap": true
+  },
+  {
+   "slug": "partner-relationship-management-prm-—-fours",
+   "id": "term:partner-relationship-management-prm-—-fours",
+   "name": "Partner Relationship Management (PRM) — Fours",
+   "def": "Fours' Partner Relationship Management product that unifies cloud marketplace co-sell workflows, channel partner management, commission automation, and partner enablement in one platform — eliminating the need for separate CRM plugins, spreadsheets, and standalone LMS tools. Core capabilities include deal registration via public forms that auto-sync to Salesforce or HubSpot, automated commission calculation and SPIFF programs triggered at deal closure, a white-label branded partner portal deployable in five days, and a built-in LMS for partner certification tracking. Unlike generic PRM systems, Fours PRM is purpose-built for organizations running both cloud marketplace co-sell motions and traditional channel reseller programs — giving partner managers a single interface for hyperscaler-driven and direct channel pipeline.",
+   "url": "/glossary/partner-relationship-management-prm-fours/",
+   "match_score": 52.01,
+   "title_overlap": true
+  },
+  {
+   "slug": "partner-revenue-measurement-prm-—-aws",
+   "id": "term:partner-revenue-measurement-prm-—-aws",
+   "name": "Partner Revenue Measurement (PRM) — AWS",
+   "def": "An AWS Partner Network capability that measures and quantifies the revenue impact an ISV's product has on AWS service consumption — across both partner-managed and customer-managed accounts. Launched in January 2026. Partners implement PRM via resource tagging to demonstrate their AWS contribution, unlock APN funding benefits, and gain consumption insights. Minimum compliance requires three things: a public or limited AWS Marketplace listing, a primary AWS account linked to Partner Central, and at least one eligible resource tagged with the partner's product code — AWS Cost Explorer must also be enabled on any account where resources are tagged, since PRM uses it to track consumption. Compliance deadline is July 31, 2026 (May 31, 2026 for AI Competency holders); PRM becomes the required foundation for co-sell funding eligibility starting January 2027. Supported in all Commercial AWS Regions only — European Sovereign Cloud and US GovCloud / Amazon Dedicated Cloud are not supported, though GovCloud-only partners may be eligible for an exception via their AWS partner team.",
+   "url": "/glossary/partner-revenue-measurement-prm-aws/",
+   "match_score": 49.16,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": {
+  "slug": "partner-relationship-management",
+  "title": "Partner Relationship Management (Fours PRM)",
+  "url": "/glossary/paths/partner-relationship-management/",
+  "category": "operations",
+  "description": "How to run a channel partner program using Fours PRM — from portal setup and partner tiering to deal registration, commission plans, incentive programs, and multi-tier DSOR reporting. Built around Fours' native PRM capabilities at fours.com/prm."
+ },
+ "proposed_products": {
+  "instructional_material": {
+   "title": "PRM Fours PRM in 2026: The Year in Review: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — PRM Fours PRM in 2026: The Year in Review",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "PRM Partner Events — Fours",
+    "Partner Relationship Management (PRM) System",
+    "PRM Journeys — Fours",
+    "Partner Relationship Management (PRM) — Fours",
+    "Partner Revenue Measurement (PRM) — AWS"
+   ],
+   "glossary_path": "Partner Relationship Management (Fours PRM)"
+  },
+  "quiz": {
+   "title": "Knowledge check — PRM Fours PRM in 2026: The Year in Review",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

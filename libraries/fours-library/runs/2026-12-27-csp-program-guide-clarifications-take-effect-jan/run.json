@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+ "created_at": "2026-12-27T01:07:36+00:00",
+ "updated_at": "2026-12-27T01:07:36+00:00",
+ "status": "published",
+ "trigger_update_id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+ "source": {
+  "vault_id": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "source_title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "platform": "Azure",
+  "date": "2026-12-21",
+  "type": "pricing",
+  "impact": "medium",
+  "summary": "Review the updated guide to prepare for the changes.",
+  "deadline": "take effect January 19, 2027",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:36+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:36+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

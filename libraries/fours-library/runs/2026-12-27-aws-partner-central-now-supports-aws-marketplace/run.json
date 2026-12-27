@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-aws-partner-central-now-supports-aws-marketplace",
+ "created_at": "2026-12-27T01:07:36+00:00",
+ "updated_at": "2026-12-27T01:07:37+00:00",
+ "status": "published",
+ "trigger_update_id": "aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+ "source": {
+  "vault_id": "update:aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+  "id": "aws-2026-12-17-aws-partner-central-now-supports-aws-marketplace-d",
+  "title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "source_title": "AWS Partner Central now supports AWS Marketplace disbursement settings",
+  "platform": "AWS",
+  "date": "2026-12-17",
+  "type": "release",
+  "impact": "medium",
+  "summary": "AWS Marketplace sellers can now manage bank accounts and disbursement methods on the new Disbursements page in AWS Partner Central. Until now, sellers could manage these settings only in the AWS Marketplace Management Portal (AMMP).",
+  "deadline": "",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/12/partner-central-disbursement-settings/"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:36+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

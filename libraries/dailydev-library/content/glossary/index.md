@@ -1,0 +1,37 @@
+# Glossary
+
+Short references for the 31 concepts used by the published guides.
+
+## Concepts
+
+- [Agentic AI](/glossary/agentic-ai/)
+- [AI Agents](/glossary/ai-agents/)
+- [AI Evals](/glossary/evals/)
+- [AI Governance](/glossary/ai-governance/)
+- [Angular](/glossary/angular/)
+- [Claude](/glossary/claude/)
+- [CSS](/glossary/css/)
+- [Developer Tools](/glossary/developer-tools/)
+- [Human in the Loop](/glossary/human-in-the-loop/)
+- [Large Language Models (LLMs)](/glossary/llm/)
+- [Model Context Protocol (MCP)](/glossary/mcp/)
+- [Next.js](/glossary/nextjs/)
+- [Nuxt](/glossary/nuxt/)
+- [Observability](/glossary/observability/)
+- [Prompt Engineering](/glossary/prompt-engineering/)
+- [Python](/glossary/python/)
+- [React](/glossary/react/)
+- [Redux](/glossary/redux/)
+- [Retrieval](/glossary/retrieval/)
+- [Retrieval-Augmented Generation (RAG)](/glossary/rag/)
+- [shadcn/ui](/glossary/shadcn/)
+- [Software Testing](/glossary/testing/)
+- [State Management](/glossary/state-management/)
+- [SvelteKit](/glossary/sveltekit/)
+- [Tailwind CSS](/glossary/tailwind-css/)
+- [TypeScript](/glossary/typescript/)
+- [Vue.js](/glossary/vuejs/)
+- [Web Development](/glossary/webdev/)
+- [Web Development](/glossary/web-development/)
+- [Web Performance](/glossary/web-performance/)
+- [Zustand](/glossary/zustand/)

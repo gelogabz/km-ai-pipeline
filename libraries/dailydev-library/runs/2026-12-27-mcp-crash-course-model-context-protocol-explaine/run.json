@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",
+ "created_at": "2026-12-27T02:19:03+00:00",
+ "updated_at": "2026-12-27T02:19:03+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:mcp-crash-course",
+  "slug": "mcp-crash-course",
+  "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+  "summary": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+  "description": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-09-28",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
+  "read_minutes": 6,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:03+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:03+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

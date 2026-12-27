@@ -1,0 +1,242 @@
+{
+ "id": "draft-report-2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+ "run_id": "2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T01:07:36+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout/card metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+   "title": "Suger Intelligence — Writing Guide",
+   "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+  },
+  "ux_outline": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+   "title": "UX Outline — CS Newsletter",
+   "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+  }
+ },
+ "trigger": {
+  "vault_id": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "source_title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "platform": "Azure",
+  "date": "2026-12-21",
+  "type": "pricing",
+  "impact": "medium",
+  "summary": "Review the updated guide to prepare for the changes.",
+  "deadline": "take effect January 19, 2027",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027"
+ },
+ "samples": {
+  "objectives": [
+   "Describe what changed in the Azure update from 2026-12-21 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
+   "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+  ],
+  "instructional_material_lead": "This update matters to Partnerships & Alliances teams working in Azure. Review the updated guide to prepare for the changes.",
+  "practice_task": "You are supporting a Partnerships & Alliances teammate on Azure. They forward the 2026-12-21 update and ask what changed and what your team should check first. Answer in your own words, then compare with “What changed for you” and confirm details in the source update.",
+  "learning_path_steps": [
+   "CSP Program Guide clarifications take effect January 19, 2027",
+   "CSP Promotions — Azure",
+   "Cloud Solution Provider (CSP) — Azure",
+   "CSP Private Offer — Azure",
+   "Microsoft Marketplace — Azure"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Partnerships & Alliances teammate asks what changed in the Azure update from 2026-12-21. Which summary matches the source update?",
+   "options": [
+    "The Guide to the Online Services and Software Channel Authorization (MPA Program Guide) was recently updated.",
+    "Two new CSP bundles pair Microsoft Dynamics 365 Business Central with Microsoft 365 Copilot Business, available from January 1, 2027.",
+    "Review the updated guide to prepare for the changes.",
+    "Five Microsoft 365 A1 CSP legacy offers will no longer appear in monthly Partner Center legacy price lists beginning January 2027."
+   ],
+   "answer": "Review the updated guide to prepare for the changes.",
+   "explanation": "The source update says: “Review the updated guide to prepare for the changes.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "30-day follow-up: did the team update the Azure workflow before the take effect January 19, 2027 deadline?"
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 6,
+   "estimated_minutes": 18
+  },
+  "objectives": [
+   "Describe what changed in the Azure update from 2026-12-21 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: CSP Promotions — Azure, Cloud Solution Provider (CSP) — Azure, CSP Private Offer — Azure.",
+   "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+    "name": "CSP Program Guide clarifications take effect January 19, 2027",
+    "is_update": true,
+    "grounded": true
+   },
+   {
+    "slug": "csp-promotions-—-azure",
+    "name": "CSP Promotions — Azure",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "cloud-solution-provider-csp-—-azure",
+    "name": "Cloud Solution Provider (CSP) — Azure",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "csp-private-offer-—-azure",
+    "name": "CSP Private Offer — Azure",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "microsoft-marketplace-—-azure",
+    "name": "Microsoft Marketplace — Azure",
+    "is_update": false,
+    "grounded": false
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+    "term_name": "Source update"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "csp-promotions-—-azure",
+    "term_name": "CSP Promotions — Azure"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "cloud-solution-provider-csp-—-azure",
+    "term_name": "Cloud Solution Provider (CSP) — Azure"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "csp-private-offer-—-azure",
+    "term_name": "CSP Private Offer — Azure"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "csp-promotions-—-azure",
+    "term_name": "CSP Promotions — Azure"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "UX card metadata present (domain, type, status, timestamp, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path terms grounded in the update",
+   "status": "manual"
+  },
+  {
+   "item": "Learning path is generated per update, not reused from existing LMS lessons",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/instructional-material/index.md",
+  "content/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/learning-path/index.md",
+  "content/updates/2026-12-27-csp-program-guide-clarifications-take-effect-jan/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material, learning path, and quiz sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:36+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

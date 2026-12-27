@@ -1,0 +1,300 @@
+{
+ "run_id": "2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
+ "generated_at": "2026-12-27T01:07:37+00:00",
+ "status": "published",
+ "source_update": {
+  "vault_id": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "title": "PRM Fours PRM in 2026: The Year in Review",
+  "source_title": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs",
+  "platform": "Fours",
+  "date": "2026-12-17",
+  "type": "blog",
+  "impact": "low",
+  "summary": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.",
+  "deadline": "",
+  "url": "https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/"
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+   "title": "Suger Intelligence — Writing Guide",
+   "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+  },
+  "ux_outline": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+   "title": "UX Outline — CS Newsletter",
+   "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+  }
+ },
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Partnerships & Alliances",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "status_label": "UPDATED",
+ "relevancy": {
+  "score": 6,
+  "max": 8,
+  "dots": "●●●●○"
+ },
+ "objectives": [
+  "Describe what changed in the Fours update from 2026-12-17 in one or two sentences.",
+  "Identify 3 key concepts connected to the update: PRM Partner Events — Fours, Partner Relationship Management (PRM) System, PRM Journeys — Fours.",
+  "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+ ],
+ "persona_action": "Review the partner programs, tiers, or enablement material that mention “PRM Fours PRM in 2026: The Year in Review”. Tell partner managers what changed and where to find the source.",
+ "deadline": null,
+ "practice_task": "You are supporting a Partnerships & Alliances teammate on Fours. They forward the 2026-12-17 update and ask what changed and what your team should check first. Answer in your own words, then compare with “What changed for you” and confirm details in the source update.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 30-day follow-up: ask the learner what changed in their workflow."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "PRM Fours PRM in 2026: The Year in Review",
+   "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — PRM Fours PRM in 2026: The Year in Review",
+   "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — PRM Fours PRM in 2026: The Year in Review",
+   "url": "/updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-prm-fours-prm-in-2026-the-year-in-review/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": {
+   "slug": "partner-relationship-management",
+   "title": "Partner Relationship Management (Fours PRM)",
+   "url": "/glossary/paths/partner-relationship-management/",
+   "category": "operations",
+   "description": "How to run a channel partner program using Fours PRM — from portal setup and partner tiering to deal registration, commission plans, incentive programs, and multi-tier DSOR reporting. Built around Fours' native PRM capabilities at fours.com/prm."
+  },
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 6,
+   "estimated_minutes": 18
+  },
+  "objectives": [
+   "Describe what changed in the Fours update from 2026-12-17 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: PRM Partner Events — Fours, Partner Relationship Management (PRM) System, PRM Journeys — Fours.",
+   "Apply the update to a Partnerships & Alliances scenario by choosing the right concept and next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+    "name": "PRM Fours PRM in 2026: The Year in Review",
+    "is_update": true,
+    "grounded": true
+   },
+   {
+    "slug": "prm-partner-events-—-fours",
+    "name": "PRM Partner Events — Fours",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "partner-relationship-management-prm-system",
+    "name": "Partner Relationship Management (PRM) System",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "prm-journeys-—-fours",
+    "name": "PRM Journeys — Fours",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "partner-relationship-management-prm-—-fours",
+    "name": "Partner Relationship Management (PRM) — Fours",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+    "term_name": "Source update"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "prm-partner-events-—-fours",
+    "term_name": "PRM Partner Events — Fours"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "partner-relationship-management-prm-system",
+    "term_name": "Partner Relationship Management (PRM) System"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "prm-journeys-—-fours",
+    "term_name": "PRM Journeys — Fours"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "prm-partner-events-—-fours",
+    "term_name": "PRM Partner Events — Fours"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December.",
+   "answer_index": 3,
+   "explanation": "The source update says: “PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "PRM Partner Events — Fours",
+   "answer_index": 1,
+   "explanation": "PRM Partner Events — Fours: A Fours PRM feature that lets partner managers publish webinars, certification/training sessions, in-person field events, and general calendar events to their partner network and track RSVP responses. Managers with Admin or Editor roles publish an event immediately (there is no draft stage) to all partners, specific partners, or partners within a given tier, optionally capping attendance with an RSVP limit that stops accepting responses once reached. Partners see only events shared with them and respond Attending or Decline from a read-only view in their portal; declines release any reserved capacity without appearing on the attendance roster. [Glossary reference](/glossary/prm-partner-events-fours/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Partner Relationship Management (PRM) System",
+   "answer_index": 0,
+   "explanation": "Partner Relationship Management (PRM) System: A platform that helps companies recruit, onboard, enable, and manage partners, while supporting collaboration, deal tracking, commission and payout automation, and partner performance analytics across the partner lifecycle. A PRM system typically centers on deal registration (partners submit deals without needing full portal access), a branded partner portal, and built-in training/certification tools, distinguishing it from a general-purpose CRM. [Glossary reference](/glossary/partner-relationship-management-prm-system/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "PRM Journeys — Fours",
+   "answer_index": 0,
+   "explanation": "PRM Journeys — Fours: A Fours PRM feature that sequences partners through a structured lifecycle — onboarding, certification, content refreshers, and tier progression from Gold to Platinum — with automated tracking of training completion, certification status, and engagement. Partners get self-service visibility into their own progress, while partner managers get a single view of where every partner sits in the journey without manually chasing status updates. Journeys sit on top of the existing Partner Portal and LMS, turning static tier structures into an actively managed progression path. [Glossary reference](/glossary/prm-journeys-fours/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "PRM Partner Events — Fours",
+    "Partner Relationship Management (PRM) System",
+    "PRM Journeys — Fours",
+    "Partner Relationship Management (PRM) — Fours"
+   ],
+   "answer_index": null,
+   "explanation": "The learning path orders concepts as: PRM Partner Events — Fours → Partner Relationship Management (PRM) System → PRM Journeys — Fours → Partner Relationship Management (PRM) — Fours.",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "UX card metadata present (domain, type, status, timestamp, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path terms grounded in the update",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated per update, not reused from existing LMS lessons",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T01:07:37+00:00"
+}

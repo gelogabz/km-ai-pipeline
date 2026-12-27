@@ -1,0 +1,351 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>KM AI Pipeline — Libraries</title>
+    <meta name="theme-color" content="#00493a" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&family=Outfit:wght@500;600;700;800&display=swap"
+    />
+    <style>
+      :root {
+        --forest: #00493a;
+        --teal: #00614f;
+        --ink: #001f17;
+        --muted: #47564f;
+        --khaki: #e7e8e6;
+        --khaki-2: #dcdedb;
+        --khaki-3: #d0d3d0;
+        --lint: #ccd6d2;
+        --surface: #ffffff;
+        --rule: rgba(0, 31, 23, 0.16);
+        --display: "Outfit", ui-sans-serif, system-ui, sans-serif;
+        --body: "Lato", ui-sans-serif, system-ui, sans-serif;
+      }
+      * { box-sizing: border-box; }
+      html { background: var(--khaki-3); }
+      body {
+        margin: 0;
+        background: var(--khaki-3);
+        color: var(--ink);
+        font-family: var(--body);
+        font-size: 17px;
+        line-height: 1.6;
+      }
+      h1, h2, h3 {
+        margin: 0;
+        font-family: var(--display);
+        line-height: 1.05;
+        letter-spacing: -0.03em;
+      }
+      a { color: inherit; }
+      :focus-visible { outline: 2px solid var(--teal); outline-offset: 3px; }
+
+      .topbar {
+        background: var(--forest);
+        color: #eef0ef;
+      }
+      .topbar-inner {
+        width: min(1120px, calc(100% - 2.5rem));
+        margin-inline: auto;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 1rem;
+        padding: 1rem 0;
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.7rem;
+        color: inherit;
+        text-decoration: none;
+      }
+      .brand-mark {
+        display: grid;
+        grid-template-columns: 8px 8px;
+        gap: 3px;
+        width: 24px;
+        height: 32px;
+        padding: 5px;
+        border: 1px solid #eef0ef;
+      }
+      .brand-mark span { background: #eef0ef; }
+      .brand-mark span:last-child { background: var(--lint); height: calc(100% - 6px); transform: translateY(6px); }
+      .brand-name { font-family: var(--display); font-size: 1.2rem; font-weight: 700; line-height: 1; }
+      .brand-tag { display: block; color: var(--lint); font-size: 0.72rem; font-weight: 700; }
+      .topbar-note { margin: 0; color: var(--lint); font-size: 0.8rem; }
+
+      main {
+        width: min(1120px, calc(100% - 2.5rem));
+        margin-inline: auto;
+        padding: clamp(2rem, 5vw, 4rem) 0 3rem;
+      }
+      .intro {
+        display: grid;
+        grid-template-columns: minmax(0, 1.4fr) minmax(240px, 0.6fr);
+        gap: clamp(1.25rem, 4vw, 3rem);
+        align-items: end;
+        padding-bottom: 1.6rem;
+        border-bottom: 1px solid var(--rule);
+      }
+      .intro h1 {
+        font-size: clamp(2.8rem, 6.5vw, 5.4rem);
+        letter-spacing: -0.05em;
+      }
+      .intro p { margin: 0; color: var(--muted); font-size: 1rem; }
+      .shelf-label {
+        display: flex;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 1rem;
+        margin: 2rem 0 1rem;
+      }
+      .shelf-label h2 { font-size: clamp(1.4rem, 2.4vw, 1.9rem); }
+      .shelf-label span { color: var(--muted); font-size: 0.8rem; font-weight: 700; }
+
+      .bookcase {
+        position: relative;
+        padding: clamp(1rem, 2.5vw, 1.8rem) clamp(1rem, 2.5vw, 1.8rem) 0;
+        background: var(--forest);
+        border: 1px solid var(--ink);
+        box-shadow: 0 18px 40px -26px rgba(0, 31, 23, 0.55);
+      }
+      .bookcase::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background-image: repeating-linear-gradient(
+          90deg,
+          rgba(238, 240, 239, 0.05) 0 1px,
+          transparent 1px 12px
+        );
+        pointer-events: none;
+      }
+      .shelf {
+        position: relative;
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: clamp(1rem, 2.5vw, 1.8rem);
+        align-items: end;
+        padding: 0.5rem 0.5rem 1.5rem;
+      }
+      .shelf::after {
+        content: "";
+        position: absolute;
+        left: -1.8rem;
+        right: -1.8rem;
+        bottom: 0;
+        height: 14px;
+        background: var(--khaki-2);
+        border-top: 3px solid var(--ink);
+        box-shadow: 0 8px 0 rgba(0, 31, 23, 0.28);
+      }
+
+      .book {
+        position: relative;
+        display: flex;
+        flex-direction: column;
+        min-height: 330px;
+        padding: 1.25rem 1.25rem 1.15rem 1.7rem;
+        border: 1px solid var(--ink);
+        background: var(--surface);
+        color: var(--ink);
+        text-decoration: none;
+        box-shadow: 5px 5px 0 rgba(0, 31, 23, 0.5);
+        transition: transform 160ms ease, box-shadow 160ms ease;
+      }
+      .book::before {
+        content: "";
+        position: absolute;
+        inset: 0 auto 0 0;
+        width: 12px;
+        background: var(--book-accent, var(--teal));
+        border-right: 1px solid var(--ink);
+      }
+      .book::after {
+        content: "";
+        position: absolute;
+        top: 0.75rem;
+        right: 0.75rem;
+        width: 28px;
+        height: 28px;
+        border-top: 2px solid var(--book-accent, var(--teal));
+        border-right: 2px solid var(--book-accent, var(--teal));
+      }
+      .book:hover {
+        transform: translateY(-4px);
+        box-shadow: 5px 9px 0 rgba(0, 31, 23, 0.5);
+      }
+      .book:focus-visible { z-index: 1; }
+      .book-kicker {
+        margin: 0 0 0.65rem;
+        color: var(--book-accent, var(--teal));
+        font-size: 0.72rem;
+        font-weight: 900;
+      }
+      .book h2 {
+        margin-bottom: 0.65rem;
+        font-size: clamp(1.35rem, 2.2vw, 1.75rem);
+        line-height: 1.05;
+      }
+      .book p { margin: 0 0 1.1rem; color: var(--muted); font-size: 0.93rem; line-height: 1.55; }
+      .book-stats {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.25rem 0.55rem;
+        margin-top: auto;
+        padding-top: 0.8rem;
+        border-top: 1px solid var(--rule);
+        color: var(--ink);
+        font-size: 0.76rem;
+        font-weight: 700;
+      }
+      .book-cta {
+        display: inline-flex;
+        align-items: center;
+        gap: 0.4rem;
+        margin-top: 0.85rem;
+        color: var(--forest);
+        font-size: 0.82rem;
+        font-weight: 900;
+      }
+      .book-cta svg { width: 15px; height: 15px; }
+
+      .book--fours { --book-accent: #00614f; }
+      .book--bettergov { --book-accent: #00493a; }
+      .book--dailydev { --book-accent: #1d3a30; }
+
+      .case-base {
+        height: 18px;
+        margin: 0 -1.8rem;
+        background: #001f17;
+      }
+      .colophon {
+        display: flex;
+        justify-content: space-between;
+        gap: 1rem;
+        flex-wrap: wrap;
+        margin-top: 1.5rem;
+        color: var(--muted);
+        font-size: 0.78rem;
+      }
+      .colophon p { margin: 0; }
+      .colophon a { color: var(--teal); font-weight: 700; }
+
+      @media (max-width: 860px) {
+        .intro { grid-template-columns: 1fr; }
+        .shelf { grid-template-columns: 1fr; padding-bottom: 1.2rem; }
+        .book { min-height: 0; }
+        .topbar-note { display: none; }
+      }
+      @media (max-width: 480px) {
+        main, .topbar-inner { width: calc(100% - 1.5rem); }
+        .bookcase { padding: 0.75rem 0.75rem 0; }
+        .shelf::after { left: -0.75rem; right: -0.75rem; }
+        .case-base { margin: 0 -0.75rem; }
+      }
+      @media (prefers-reduced-motion: reduce) {
+        .book { transition: none; }
+        .book:hover { transform: none; }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a class="brand" href="./">
+          <span class="brand-mark" aria-hidden="true"><span></span><span></span></span>
+          <span>
+            <span class="brand-name">KM AI Pipeline</span>
+            <span class="brand-tag">Libraries</span>
+          </span>
+        </a>
+        <p class="topbar-note">Source-grounded libraries with review gates, Markdown, sites, and chat</p>
+      </div>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>The library shelf</h1>
+        <p>
+          Each library is a standalone folder with reviewed Markdown lessons, custom learning paths,
+          quizzes, a static site, a local glossary, and a local chat assistant.
+        </p>
+      </section>
+
+      <div class="shelf-label">
+        <h2>Published libraries</h2>
+        <span>3 libraries · 30 published topics</span>
+      </div>
+
+      <section class="bookcase" aria-label="Published libraries">
+        <div class="shelf">
+          <a class="book book--fours" href="libraries/fours-library/site/">
+            <p class="book-kicker">Fours / Suger marketplace</p>
+            <h2>Fours Library</h2>
+            <p>
+              Marketplace updates turned into lessons, learning paths, and knowledge checks. Local
+              glossary for the concepts each update uses.
+            </p>
+            <div class="book-stats">
+              <span>10 updates</span>
+              <span>85 pages</span>
+              <span>51 glossary terms</span>
+            </div>
+            <span class="book-cta">
+              Open library
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+
+          <a class="book book--bettergov" href="libraries/bettergov-library/site/">
+            <p class="book-kicker">BetterGov.ph</p>
+            <h2>BetterGov Library</h2>
+            <p>
+              Philippine public-service guides filtered into lessons, custom paths, and quizzes.
+              Local glossary for the services and agencies involved.
+            </p>
+            <div class="book-stats">
+              <span>10 guides</span>
+              <span>67 pages</span>
+              <span>35 glossary terms</span>
+            </div>
+            <span class="book-cta">
+              Open library
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+
+          <a class="book book--dailydev" href="libraries/dailydev-library/site/">
+            <p class="book-kicker">daily.dev</p>
+            <h2>Daily.dev Library</h2>
+            <p>
+              Web development and AI agent posts filtered from daily.dev, shaped into lessons,
+              custom paths, and quizzes.
+            </p>
+            <div class="book-stats">
+              <span>10 posts</span>
+              <span>63 pages</span>
+              <span>31 glossary terms</span>
+            </div>
+            <span class="book-cta">
+              Open library
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
+            </span>
+          </a>
+        </div>
+        <div class="case-base" aria-hidden="true"></div>
+      </section>
+
+      <footer class="colophon">
+        <p>Built from approved Markdown products. Each library folder deploys on its own.</p>
+        <p><a href="SITE-DETAILS.md">Site details</a> · <a href="contexts/features.md">Change log</a></p>
+      </footer>
+    </main>
+  </body>
+</html>

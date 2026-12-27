@@ -1,0 +1,213 @@
+{
+ "id": "report-2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d",
+ "run_id": "2026-12-27-insulin-mcp-tool-annotations-what-readonlyhint-d",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:37+00:00",
+ "trigger": {
+  "vault_id": "update:suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+  "id": "suger-2026-12-15-insulin-mcp-tool-annotations-what-readonlyhint-dec",
+  "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+  "source_title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+  "platform": "Fours",
+  "date": "2026-12-15",
+  "type": "blog",
+  "impact": "low",
+  "summary": "MCP tool annotations decide which of a server’s tools an agent keeps once you narrow its access. A server that sends none leaves it nothing below Full.",
+  "deadline": "",
+  "url": "https://www.insulin.dev/blog/mcp-tool-annotations/"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 5,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 1,
+    "max": 3,
+    "reason": "Source impact is low."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 6 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 0,
+    "max": 1,
+    "reason": "No same-platform glossary path matched."
+   }
+  ]
+ },
+ "rationale": "Selected “Insulin: MCP Tool Annotations: What readOnlyHint Decides” (Fours, 2026-12-15). Its score is 5/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Sales Operations & Biz Tech",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "mcp-integration-—-fours",
+   "id": "term:mcp-integration-—-fours",
+   "name": "MCP Integration — Fours",
+   "def": "A Fours integration type that connects any external Model Context Protocol (MCP)-compatible server to Fours AI, allowing Fours' Insulin agents to discover and use all tools exposed by that server. Supports OAuth (PKCE), client credentials, and API key authentication methods. Fours provides a catalog of 77 pre-configured MCP servers spanning payments, project management, and productivity tools, plus the ability to connect custom MCP servers by URL. The MCP Integration is directionally opposite to the Fours MCP Server — where the MCP Server exposes Fours' own data to external AI tools, the MCP Integration brings external tool capabilities into Fours' AI layer.",
+   "url": "/glossary/mcp-integration-fours/",
+   "match_score": 52.06,
+   "title_overlap": true
+  },
+  {
+   "slug": "fours-mcp-server",
+   "id": "term:fours-mcp-server",
+   "name": "Fours MCP Server",
+   "def": "A production-available server built on the Model Context Protocol (MCP) standard that lets AI assistants and agents interact with Fours' marketplace management platform through natural language. It exposes 120+ tools spanning the full Fours API surface across nine categories: Products & Offers, Buyers & Contacts, Entitlements, Metering & Usage, Billing & Revenue, Support, Operations & Auditing, Co-Sell, and Knowledge Search. An AI client connected to the Fours MCP Server can create offers, manage entitlements, report usage, pull revenue reports, and manage buyer relationships without navigating the Fours Console directly.",
+   "url": "/glossary/fours-mcp-server/",
+   "match_score": 38.17,
+   "title_overlap": true
+  },
+  {
+   "slug": "cortex-agents-and-mcp-servers-—-snowflake",
+   "id": "term:cortex-agents-and-mcp-servers-—-snowflake",
+   "name": "Cortex Agents and MCP Servers — Snowflake",
+   "def": "A Snowflake Native App Framework capability, generally available August 7, 2026, that lets providers embed a Cortex Agent — a conversational interface over the app's shared data and functions — and a Snowflake-managed or Snowpark Container Services-hosted MCP server directly into a monetizable Snowflake Marketplace listing. The MCP server exposes app objects such as Cortex Search services, semantic views, procedures, and UDFs as MCP tools, and apps can call another app's agent or MCP server via inter-app communication, with each provider controlling what it exposes.",
+   "url": "/glossary/cortex-agents-and-mcp-servers-snowflake/",
+   "match_score": 37.64,
+   "title_overlap": true
+  },
+  {
+   "slug": "aws-marketplace-mcp-server-—-aws",
+   "id": "term:aws-marketplace-mcp-server-—-aws",
+   "name": "AWS Marketplace MCP Server — AWS",
+   "def": "An AWS-provided Model Context Protocol (MCP) server (GA May 2026) that enables AI assistants and agents to programmatically discover, evaluate, and transact AWS Marketplace products using natural language queries. Capabilities include finding products by business need, generating AI-written vendor comparison reports, and producing purchase proposals tailored to buyer requirements. Available without coding via the AWS Marketplace connector for Claude, where tool discovery and invocation happen automatically. Distinct from Fours' MCP Integration, which connects Fours platform workflows to AI models — this MCP server is buyer-facing and focused on product discovery and procurement.",
+   "url": "/glossary/aws-marketplace-mcp-server-aws/",
+   "match_score": 37.09,
+   "title_overlap": true
+  },
+  {
+   "slug": "marketplace-ingestion-mcp-—-azure",
+   "id": "term:marketplace-ingestion-mcp-—-azure",
+   "name": "Marketplace Ingestion MCP — Azure",
+   "def": "A Microsoft-provided Model Context Protocol (MCP) server, announced October 5, 2026 and expanded October 20, 2026, that connects MCP-compatible AI agent tools — such as Visual Studio Code and GitHub Copilot CLI — to Partner Center's Product Ingestion API. Publishers describe a marketplace offer in natural language and the agent drafts, validates, and moves it through certification and publishing, with a human reviewing and approving each change. It's one of three supported publishing paths alongside direct API integration and the GA REST ingestion APIs — existing preview integrations continue working during migration.",
+   "url": "/glossary/marketplace-ingestion-mcp-azure/",
+   "match_score": 34.59,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Insulin: MCP Tool Annotations: What readOnlyHint Decides: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "MCP Integration — Fours",
+    "Fours MCP Server",
+    "Cortex Agents and MCP Servers — Snowflake",
+    "AWS Marketplace MCP Server — AWS",
+    "Marketplace Ingestion MCP — Azure"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Insulin: MCP Tool Annotations: What readOnlyHint Decides",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-registering-a-sole-proprietorship-dti",
+ "created_at": "2026-12-27T01:16:33+00:00",
+ "updated_at": "2026-12-27T01:16:33+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:dti",
+  "slug": "dti",
+  "title": "Registering a sole proprietorship (DTI)",
+  "summary": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+  "description": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+  "platform": "Business",
+  "category": "Business",
+  "agency": "DTI",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/dti",
+  "read_minutes": 3,
+  "steps_count": 9
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:33+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

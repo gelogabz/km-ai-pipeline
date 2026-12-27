@@ -1,0 +1,139 @@
+{
+  "name": "sample",
+  "title": "Sample Library",
+  "tag": "Sample library",
+  "tagline": "Synthetic sample data for testing the generator",
+  "description": "A small synthetic library used to test the generator.",
+  "source_name": "sample source",
+  "topics": [
+    {
+      "slug": "barangay-clearance",
+      "title": "Getting a Barangay Clearance",
+      "url": "https://example.org/guides/barangay-clearance",
+      "category": "Certificates and IDs",
+      "agency": "Barangay Hall",
+      "description": "Steps, requirements, and fees for a barangay clearance.",
+      "date": "2026-10-09",
+      "read_minutes": 4,
+      "steps_count": 6,
+      "concepts": [
+        "barangay-hall",
+        "barangay-clearance",
+        "valid-id",
+        "proof-of-residence"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Residents who need a barangay clearance for work, school, or a business permit. What it costs: ₱50 to ₱100 depending on the barangay. How long it takes: Same day in most barangays."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Bring a valid ID and proof of residence. Prepare the fee and ask the barangay hall for the current form."
+        },
+        {
+          "heading": "Steps",
+          "text": "Go to your barangay hall, present your ID and proof of residence, pay the fee, and claim the clearance."
+        }
+      ],
+      "persona": "Resident"
+    },
+    {
+      "slug": "senior-citizen-id",
+      "title": "Applying for a Senior Citizen ID",
+      "url": "https://example.org/guides/senior-citizen-id",
+      "category": "Certificates and IDs",
+      "agency": "Office of Senior Citizens Affairs",
+      "description": "How to apply for a senior citizen ID and which documents to bring.",
+      "date": "2026-10-09",
+      "read_minutes": 4,
+      "steps_count": 6,
+      "concepts": [
+        "office-of-senior-citizens-affairs",
+        "senior-citizen-id",
+        "birth-certificate",
+        "barangay-clearance"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Residents aged 60 and older applying for a senior citizen ID. What it costs: Free. How long it takes: Same day in most offices."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Bring a birth certificate or a valid ID showing your age and residence. Ask the office for the current application form."
+        },
+        {
+          "heading": "Steps",
+          "text": "Visit the Office of Senior Citizens Affairs, submit the form and documents, have your photo taken, and claim the ID."
+        }
+      ],
+      "persona": "Senior citizen applicant"
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "barangay-hall",
+      "title": "Barangay Hall",
+      "type": "Office",
+      "category": "Local Government",
+      "subcategory": "Barangay",
+      "definition": "The local barangay office that issues clearances and receives resident requests.",
+      "url": "https://example.org/concepts/barangay-hall"
+    },
+    {
+      "slug": "barangay-clearance",
+      "title": "Barangay Clearance",
+      "type": "Document",
+      "category": "Certificates and IDs",
+      "subcategory": "Local Clearance",
+      "definition": "A document issued by a barangay confirming that a resident lives in the area and has no known pending record at the barangay level.",
+      "url": "https://example.org/concepts/barangay-clearance"
+    },
+    {
+      "slug": "valid-id",
+      "title": "Valid ID",
+      "type": "Document",
+      "category": "Certificates and IDs",
+      "subcategory": "Identity",
+      "definition": "An accepted identity document that shows the holder's name, photo, and basic details.",
+      "url": "https://example.org/concepts/valid-id"
+    },
+    {
+      "slug": "proof-of-residence",
+      "title": "Proof of Residence",
+      "type": "Document",
+      "category": "Certificates and IDs",
+      "subcategory": "Address",
+      "definition": "A document or record that shows where the applicant currently lives.",
+      "url": "https://example.org/concepts/proof-of-residence"
+    },
+    {
+      "slug": "office-of-senior-citizens-affairs",
+      "title": "Office of Senior Citizens Affairs",
+      "type": "Office",
+      "category": "Local Government",
+      "subcategory": "Senior citizens",
+      "definition": "The local office that issues senior citizen IDs and coordinates senior citizen benefits.",
+      "url": "https://example.org/concepts/office-of-senior-citizens-affairs"
+    },
+    {
+      "slug": "senior-citizen-id",
+      "title": "Senior Citizen ID",
+      "type": "Document",
+      "category": "Certificates and IDs",
+      "subcategory": "Senior citizens",
+      "definition": "An identification card issued to residents aged 60 and older so they can claim senior citizen benefits.",
+      "url": "https://example.org/concepts/senior-citizen-id"
+    },
+    {
+      "slug": "birth-certificate",
+      "title": "Birth Certificate",
+      "type": "Document",
+      "category": "Certificates and IDs",
+      "subcategory": "Civil registry",
+      "definition": "A civil registry document that records a person's name, date of birth, and parents.",
+      "url": "https://example.org/concepts/birth-certificate"
+    }
+  ]
+}

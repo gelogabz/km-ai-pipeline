@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-grow-ai-activation-and-microsoft-365-core-with-n",
+ "created_at": "2026-12-27T01:07:35+00:00",
+ "updated_at": "2026-12-27T01:07:35+00:00",
+ "status": "published",
+ "trigger_update_id": "azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+ "source": {
+  "vault_id": "update:azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+  "id": "azure-2026-12-16-grow-ai-activation-and-microsoft-365-core-with-new",
+  "title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+  "source_title": "Grow AI activation and Microsoft 365 core with new and extended Cloud Solution Provider (CSP) offers",
+  "platform": "Azure",
+  "date": "2026-12-16",
+  "type": "blog",
+  "impact": "high",
+  "summary": "New and updated CSP offers are available for partners to drive Microsoft 365 upgrades and adoption of Copilot and usage-based Copilot experiences.",
+  "deadline": "",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#grow-ai-activation-and-microsoft-365-core-with-new-and-extended-cloud-solution-provider-csp-offers"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:35+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:35+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

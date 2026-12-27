@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
+ "run_id": "2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:35+00:00",
+ "trigger": {
+  "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "platform": "AWS",
+  "date": "2026-12-15",
+  "type": "feature",
+  "impact": "high",
+  "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+  "deadline": "",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 8,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 3,
+    "max": 3,
+    "reason": "Source impact is high."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 6 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 1,
+    "max": 1,
+    "reason": "A same-platform glossary path supports the custom learning path."
+   }
+  ]
+ },
+ "rationale": "Selected “AWS Marketplace now supports seller tax management in AWS Partner Central” (AWS, 2026-12-15). Its score is 8/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Finance & Deal Desk",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "tax-details-dashboard-—-aws",
+   "id": "term:tax-details-dashboard-—-aws",
+   "name": "Tax Details Dashboard — AWS",
+   "def": "A self-service portal in AWS Partner Central that lets marketplace sellers view, search, filter, and download tax invoices. Covers two invoice types: listing fee invoices (AWS charges to sellers for listing fees) and customer invoices (tax invoices generated on behalf of sellers to buyers). Bulk downloads are supported, and programmatic access is available via the ListInvoiceSummaries and GetInvoicePDF APIs. Customer invoice downloads are currently available to India-based sellers only.",
+   "url": "/glossary/tax-details-dashboard-aws/",
+   "match_score": 69.54,
+   "title_overlap": true
+  },
+  {
+   "slug": "marketplace-tax-management-—-gcp",
+   "id": "term:marketplace-tax-management-—-gcp",
+   "name": "Marketplace Tax Management — GCP",
+   "def": "Google Cloud Marketplace's Agency Transaction model for tax, defined in the Marketplace Vendor Agreement. Where both the vendor's and buyer's countries qualify as Agency Jurisdictions, Google collects applicable taxes from buyers and remits them to tax authorities on the vendor's behalf. Vendors are required to notify Google if they have independent tax collection obligations in any jurisdiction. Google may withhold taxes and provide withholding certificates where local law requires.",
+   "url": "/glossary/marketplace-tax-management-gcp/",
+   "match_score": 46.68,
+   "title_overlap": true
+  },
+  {
+   "slug": "marketplace-tax-management-—-azure",
+   "id": "term:marketplace-tax-management-—-azure",
+   "name": "Marketplace Tax Management — Azure",
+   "def": "Microsoft's framework governing tax obligations on Azure Marketplace transactions. Countries and regions are split into three categories: Microsoft-managed (Microsoft calculates, collects, and remits transaction taxes on the publisher's behalf), publisher-managed (the publisher is solely responsible for tax compliance, collection, and remittance), and reseller jurisdictions (currently Brazil only, where Microsoft acts as the reseller and handles all transaction tax). Publishers must determine which model applies in each target market to maintain compliance.",
+   "url": "/glossary/marketplace-tax-management-azure/",
+   "match_score": 44.15,
+   "title_overlap": true
+  },
+  {
+   "slug": "seller-of-record",
+   "id": "term:seller-of-record",
+   "name": "Seller of Record",
+   "def": "The legal entity responsible for a marketplace transaction — who invoices and collects from the buyer. In CPPOs and CSP/MPO transactions, the channel partner is the seller of record, not the ISV.",
+   "url": "/glossary/seller-of-record/",
+   "match_score": 40.89,
+   "title_overlap": true
+  },
+  {
+   "slug": "aws-brazil-2p-distribution-program-—-aws",
+   "id": "term:aws-brazil-2p-distribution-program-—-aws",
+   "name": "AWS Brazil 2P Distribution Program — AWS",
+   "def": "A program letting non-Brazilian ISVs grant AWS Brazil distribution authorization — via AWS Partner Central or public APIs — to sell their SaaS licenses to Brazilian customers without the ISV needing a local Brazilian entity. AWS Brazil becomes the local seller of record: it creates private offers for Brazilian buyers, sets buyer-facing pricing, and auto-generates BRL invoices (the buyer sees a USD-priced private offer, invoiced in BRL at the invoice-date exchange rate) with tax included. The program automates distribution authorizations, seller disbursements, withholding tax calculation, invoicing, and seller reporting; ISVs track performance via the Seller Insights dashboard.",
+   "url": "/glossary/aws-brazil-2p-distribution-program-aws/",
+   "match_score": 46.77,
+   "title_overlap": false
+  }
+ ],
+ "glossary_path": {
+  "slug": "marketplace-tax-compliance",
+  "title": "Marketplace Tax & Compliance",
+  "url": "/glossary/paths/marketplace-tax-compliance/",
+  "category": "billing",
+  "description": "How tax collection and remittance works across AWS, Azure, and GCP — who's responsible for what, and how ISVs manage tax settings on each platform."
+ },
+ "proposed_products": {
+  "instructional_material": {
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "Tax Details Dashboard — AWS",
+    "Marketplace Tax Management — GCP",
+    "Marketplace Tax Management — Azure",
+    "Seller of Record",
+    "AWS Brazil 2P Distribution Program — AWS"
+   ],
+   "glossary_path": "Marketplace Tax & Compliance"
+  },
+  "quiz": {
+   "title": "Knowledge check — AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-new-resources-to-drive-copilot-usage-and-adoption",
+   "id": "azure-2026-12-18-new-resources-to-drive-copilot-usage-and-adoption",
+   "title": "New resources to drive Copilot usage and adoption",
+   "source_title": "New resources to drive Copilot usage and adoption",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Explore seven new resources and tools you can use to manage AI costs, understand Copilot usage-based billing, and accelerate customer adoption.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#new-resources-to-drive-copilot-usage-and-adoption",
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:35+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

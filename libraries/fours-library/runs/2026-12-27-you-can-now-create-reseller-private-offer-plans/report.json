@@ -1,0 +1,213 @@
+{
+ "id": "report-2026-12-27-you-can-now-create-reseller-private-offer-plans",
+ "run_id": "2026-12-27-you-can-now-create-reseller-private-offer-plans",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:38+00:00",
+ "trigger": {
+  "vault_id": "update:gcp-2026-11-08-feature-you-can-now-create-reseller-private-offer-",
+  "id": "gcp-2026-11-08-feature-you-can-now-create-reseller-private-offer-",
+  "title": "You can now create reseller private offer plans",
+  "source_title": "Feature You can now create reseller private offer plans to amend existing public orders and existing private offers crea",
+  "platform": "GCP",
+  "date": "2026-11-08",
+  "type": "feature",
+  "impact": "low",
+  "summary": "Feature You can now create reseller private offer plans to amend existing public orders and existing private offers created through the private offer flow. For more information, see reseller private offer plans.",
+  "deadline": "",
+  "url": "https://cloud.google.com/marketplace/docs/partners/release-notes"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 3,
+  "max": 8,
+  "route": "hold",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 1,
+    "max": 3,
+    "reason": "Source impact is low."
+   },
+   {
+    "factor": "Recency",
+    "points": 0,
+    "max": 2,
+    "reason": "The update is 43 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 0,
+    "max": 1,
+    "reason": "No same-platform glossary path matched."
+   }
+  ]
+ },
+ "rationale": "Selected “You can now create reseller private offer plans” (GCP, 2026-11-08). Its score is 3/8, routing it as hold. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "What's New",
+  "persona": "Sales AEs",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "reseller-program-—-gcp",
+   "id": "term:reseller-program-—-gcp",
+   "name": "Reseller Program — GCP",
+   "def": "Google Cloud Marketplace's channel program allowing authorized partners to resell ISV products via MCPO/RPOP, create private offers for customers, and leverage CUD committed spend. Partners manage orders via the Partner Sales Console.",
+   "url": "/glossary/reseller-program-gcp/",
+   "match_score": 65.75,
+   "title_overlap": true
+  },
+  {
+   "slug": "private-offer-—-aws",
+   "id": "term:private-offer-—-aws",
+   "name": "Private Offer — AWS",
+   "def": "A custom pricing and terms agreement sent directly to a specific AWS account through AWS Marketplace. ISVs use private offers to negotiate custom pricing, payment schedules — including, as of August 2026, explicit net payment terms of Net 30, 45, 60, or 90 days, with channel partners able to offer terms within ISV-defined maximums — contract durations, and EULA terms outside the public listing price. Private offers are accessed via a unique URL and must be accepted before the expiry date set by the seller. Variants include Express Private Offer (simplified flow), Agreement-Based Offer (ABO, for renewals on existing agreements), and Channel Partner Private Offer (CPPO, for reseller transactions). As of September 2026, sellers can also configure auto-renewal terms so active subscriptions continue without re-negotiation at term end — choosing no price change, a fixed price change, or a bounded price-change range, with buyers able to opt in or out at acceptance and later.",
+   "url": "/glossary/private-offer-aws/",
+   "match_score": 61.66,
+   "title_overlap": true
+  },
+  {
+   "slug": "reseller-private-offer-plan-rpop-—-gcp",
+   "id": "term:reseller-private-offer-plan-rpop-—-gcp",
+   "name": "Reseller Private Offer Plan (RPOP) — GCP",
+   "def": "GCP Marketplace's channel reseller mechanism — the equivalent of AWS's CPPO. An ISV creates a plan (single-use or multi-use) with a wholesale discount that an authorized reseller uses to create private offers for end customers. Fours manages the full RPOP lifecycle from the console and Salesforce.",
+   "url": "/glossary/reseller-private-offer-plan-rpop-gcp/",
+   "match_score": 60.53,
+   "title_overlap": true
+  },
+  {
+   "slug": "marketplace-channel-private-offer-mcpo-—-gcp",
+   "id": "term:marketplace-channel-private-offer-mcpo-—-gcp",
+   "name": "Marketplace Channel Private Offer (MCPO) — GCP",
+   "def": "GCP Marketplace's channel reseller program — the GCP equivalent of AWS's CPPO. An ISV creates a Reseller Private Offer Plan (RPOP) with a wholesale discount; the reseller uses it to create a private offer with markup for the end customer. MCPO purchases count 100% toward the buyer's CUD committed spend, capped at 25% of total commitment.",
+   "url": "/glossary/marketplace-channel-private-offer-mcpo-gcp/",
+   "match_score": 58.5,
+   "title_overlap": true
+  },
+  {
+   "slug": "private-offer-—-azure",
+   "id": "term:private-offer-—-azure",
+   "name": "Private Offer — Azure",
+   "def": "A direct ISV-to-customer custom-priced Microsoft Marketplace offer. The ISV creates a private offer in Partner Center for a specific customer, configuring a custom price, discount, or terms on top of an existing published plan. Distinct from Private Plan (a hidden plan within a published offer) and from Multiparty Private Offer (a tri-party ISV+partner+customer deal). Private Offer is the bilateral foundation on which MPO and Resale-Enabled Offers are built. As of July 6, 2026, SaaS and Professional Services private offers support custom contract lengths from 1–120 months (up to 10 years), including non-standard durations, raising the prior 5-year cap.",
+   "url": "/glossary/private-offer-azure/",
+   "match_score": 55.8,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "You can now create reseller private offer plans: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — You can now create reseller private offer plans",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "Reseller Program — GCP",
+    "Private Offer — AWS",
+    "Reseller Private Offer Plan (RPOP) — GCP",
+    "Marketplace Channel Private Offer (MCPO) — GCP",
+    "Private Offer — Azure"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — You can now create reseller private offer plans",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

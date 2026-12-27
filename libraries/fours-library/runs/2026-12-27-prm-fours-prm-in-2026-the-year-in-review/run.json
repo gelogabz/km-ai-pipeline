@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-prm-fours-prm-in-2026-the-year-in-review",
+ "created_at": "2026-12-27T01:07:37+00:00",
+ "updated_at": "2026-12-27T01:07:37+00:00",
+ "status": "published",
+ "trigger_update_id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+ "source": {
+  "vault_id": "update:suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "id": "suger-2026-12-17-prm-fours-prm-in-2026-the-year-in-review-fours-prm",
+  "title": "PRM Fours PRM in 2026: The Year in Review",
+  "source_title": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs",
+  "platform": "Fours",
+  "date": "2026-12-17",
+  "type": "blog",
+  "impact": "low",
+  "summary": "PRM Fours PRM in 2026: The Year in Review Fours PRM went from training and a sign-up form in June to a program that runs from application to commission by December. What shipped, month by month, and the one lesson that shaped most of it: meet partners where they already work.",
+  "deadline": "",
+  "url": "https://www.fours.com/resources/blog/fours-prm-2026-year-in-review/"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:37+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:37+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

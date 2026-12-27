@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-getting-your-tin-for-the-first-time",
+ "run_id": "2026-12-27-getting-your-tin-for-the-first-time",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:16:31+00:00",
+ "trigger": {
+  "id": "guide:tin",
+  "slug": "tin",
+  "title": "Getting your TIN for the first time",
+  "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+  "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+  "platform": "Taxes",
+  "category": "Taxes",
+  "agency": "BIR",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/tin",
+  "read_minutes": 5,
+  "steps_count": 16
+ },
+ "pipeline": [
+  "Discovery: read the bettergov.ph guides snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against bettergov.ph services, offices, and agency records.",
+  "Mediation: scored guide depth, step coverage, service coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 8,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 3,
+    "max": 3,
+    "reason": "Guide is 5 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Guide lists 16 steps across its routes."
+   },
+   {
+    "factor": "Service coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related services or agencies support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-09."
+   }
+  ]
+ },
+ "rationale": "Selected “Getting your TIN for the first time” (Taxes, bettergov.ph). Its score is 8/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Taxpayer or business owner",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "register-for-a-taxpayer-identification-number-tin",
+   "id": "service:register-for-a-taxpayer-identification-number-tin",
+   "name": "Register for A Taxpayer Identification Number (TIN)",
+   "def": "Register for A Taxpayer Identification Number (TIN) is a Tax service under Register listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/register-for-a-taxpayer-identification-number-tin/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "file-tax-returns-and-pay-taxes-online",
+   "id": "service:file-tax-returns-and-pay-taxes-online",
+   "name": "File Tax Returns and Pay Taxes Online",
+   "def": "File Tax Returns and Pay Taxes Online is a Tax service under Register listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/file-tax-returns-and-pay-taxes-online/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "apply-for-bir-tax-clearance-certificate",
+   "id": "service:apply-for-bir-tax-clearance-certificate",
+   "name": "Apply for BIR Tax Clearance Certificate",
+   "def": "Apply for BIR Tax Clearance Certificate is a Tax service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/apply-for-bir-tax-clearance-certificate/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "bureau-of-internal-revenue",
+   "id": "agency:bureau-of-internal-revenue",
+   "name": "Bureau of Internal Revenue",
+   "def": "Government agency: Bureau of Internal Revenue. Address: BIR National Office Building, BIR Road Diliman, Quezon City. Website: www.bir.gov.ph. Email: commissioner@bir.gov.ph. Contact: 8922-3293; 8981-7121; 8981-7124. Parent department: DEPARTMENT OF FINANCE.",
+   "url": "/glossary/bureau-of-internal-revenue/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Getting your TIN for the first time: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Getting your TIN for the first time",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "terms": [
+    "Register for A Taxpayer Identification Number (TIN)",
+    "File Tax Returns and Pay Taxes Online",
+    "Apply for BIR Tax Clearance Certificate",
+    "Bureau of Internal Revenue"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Getting your TIN for the first time",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:passport",
+   "slug": "passport",
+   "title": "Getting a Philippine passport",
+   "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "platform": "Travel & ID",
+   "category": "Travel & ID",
+   "agency": "DFA",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/passport",
+   "read_minutes": 5,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Tied on score; lost the date/id tie-break."
+  },
+  {
+   "id": "guide:title-transfer",
+   "slug": "title-transfer",
+   "title": "Transferring a land title",
+   "summary": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "description": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "platform": "Property",
+   "category": "Property",
+   "agency": "LRA · BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/title-transfer",
+   "read_minutes": 6,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Tied on score; lost the date/id tie-break."
+  },
+  {
+   "id": "guide:itr",
+   "slug": "itr",
+   "title": "Filing your Annual ITR (BIR Form 1700)",
+   "summary": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "description": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/itr",
+   "read_minutes": 5,
+   "steps_count": 8,
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  },
+  {
+   "id": "guide:marriage",
+   "slug": "marriage",
+   "title": "Getting married in the Philippines",
+   "summary": "Prepare for a marriage licence, the posting period, a civil or religious ceremony, and registration of the marriage.",
+   "description": "Prepare for a marriage licence, the posting period, a civil or religious ceremony, and registration of the marriage.",
+   "platform": "Civil Registry",
+   "category": "Civil Registry",
+   "agency": "PSA · LGU",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/marriage",
+   "read_minutes": 4,
+   "steps_count": 10,
+   "score": 7,
+   "reason": "Lower score (7 vs 8)."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:31+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

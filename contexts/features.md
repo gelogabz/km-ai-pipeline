@@ -1,0 +1,93 @@
+# km-ai-pipeline-proj — features
+
+State as of 2026-12-27.
+
+## Current state
+
+- Three published libraries under `libraries/`:
+  - `fours-library`: 10 updates, 85 Markdown files, 85 site pages, 51 glossary term pages, 2 glossary reading sequences. Vault: 2,932 units (507 terms, 21 paths, 231 walkthroughs, 2,130 updates, 43 links).
+  - `bettergov-library`: 10 guides, 67 Markdown files, 67 site pages, 35 glossary concept pages. Vault: 1,158 units (19 guides, 139 guide sections, 190 services, 320 offices, 490 agencies).
+  - `dailydev-library`: 10 posts across Web Development and AI Agents, 63 Markdown files, 63 site pages, 31 glossary concept pages. Vault: 98 units (10 posts, 57 guide sections, 31 concepts).
+- `main/` generates new libraries from a normalized `source.json` spec using a standalone boilerplate.
+- Both libraries run the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
+- Tests: 11 per library (33 total), 3 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, and published data so a test run leaves library state unchanged.
+- Running servers: `fours-library` on port `8000`, `bettergov-library` on port `8001`.
+
+## Features
+
+### Two-gate pipeline
+
+- `./run.sh ingest` builds `data/vault.jsonl` from the library's source.
+- `./run.sh discover --query ...` (or `--update-id` in fours, `--guide` in bettergov, `--default`) creates a Gate 1 report and run state.
+- Gate 1 approve generates drafts and the Gate 2 draft report. Gate 1 reject stops before drafting.
+- Gate 2 approve publishes Markdown, rebuilds the local glossary and site, and updates the bot index. Gate 2 reject keeps drafts and leaves the library unchanged.
+- Gate 2 checklist checks source metadata, objectives, persona action, practice, path generation, step checks, local glossary links, quiz mix, feedback, evaluation, and Markdown parsing.
+
+### Products per published run
+
+- Instructional material: metadata grid, objectives, topic summary, key concepts, practice task, next steps, sources.
+- Learning path: custom lesson sequence with outcome, objectives, numbered steps, pause-and-check prompts, preparation step, application task, and product links.
+- Quiz: 5 questions (4 single-choice, 1 ordering), answers and explanatory feedback, objective traceability. Quiz pages stay out of the bot retrieval index.
+
+### Site and chat
+
+- Shared editorial/LMS design: forest and khaki palette from `gelobaring-intro`, Outfit headings, Lato body.
+- Hub: lead card, category/platform filters, product track cards.
+- Docs: product tabs, sticky outline rail, reading progress, objectives/action/practice callouts, numbered path timeline, selectable quiz options, collapsible answers.
+- Structured metadata grid on every product page.
+- Local glossary under `/glossary/`; glossary links in content resolve locally.
+- Floating local Ollama chat widget with streaming replies, source list, model selector, responsive layout, reduced-motion and print support.
+- Bot CLI supports offline retrieval, OpenRouter, Ollama, and Gemini through the shared provider layer.
+
+### Chat providers
+
+- Widget uses local Ollama when available, OpenRouter through `OPENROUTER_API_KEY`, or both. Model values are prefixed by provider; config reports available providers and labels.
+- Existing local libraries have gitignored `.env` copied from `bootdev-projs/ai-bot/.env`; generated libraries get the same local `.env` when present. Keep `.env` out of commits and shared folders.
+- Chat ports live in `workspace.json` (`chat_port`): fours 8000, bettergov 8001, dailydev 8002, new libraries default 8000.
+
+### Landing page and refresh
+
+- Root `index.html` is a bookshelf page linking all library sites for GitHub Pages.
+- Library sites use relative links, so they work from any subpath.
+- `bettergov-library/scripts/refresh.py` pulls the services index and renders guides with Playwright.
+- `dailydev-library/scripts/refresh.py` pulls daily.dev public sitemap/markdown posts filtered to web development and AI agents.
+- `.github/workflows/refresh-libraries.yml` refreshes, ingests, and commits snapshots for bettergov-library and dailydev-library daily and on manual dispatch.
+- Root `serve.py` / `serve.sh` serves the bookshelf, all library sites, and per-library chat APIs under `/api/<library>/...`; `chat.js` detects the library from the page URL.
+- New libraries generated from `main/` get their own `scripts/refresh.py` hook and `.github/workflows/refresh-<name>-library.yml` cron workflow automatically.
+
+### Generator
+
+- `main/generate.py --spec <source.json>` creates `libraries/<name>-library/`, writes `source.json` and `workspace.json`, replaces template placeholders, and runs initial ingest.
+- Requires at least 4 concepts per topic.
+- Copies a self-contained library boilerplate: pipeline, bot, sitegen, style, tests, README.
+- Rejects an existing library folder instead of overwriting it.
+
+## Change log
+
+- **2026-12-27 — Initial POC flow.** Built the two-gate pipeline over Suger glossary data, Markdown products, Gate 1 and Gate 2 reports, static site, bot index, and local Ollama chat widget.
+- **2026-12-27 — Site design pass.** Replaced the placeholder reading sheet with the forest/khaki editorial layout, hub cards and filters, product tabs, document rail, reading progress, section callouts, path timeline, quiz cards, collapsible answers, and matching chat widget.
+- **2026-12-27 — Accessibility and polish.** Fixed chat toggle visibility, added 44px controls, focus states, reduced-motion rules, mobile layout fixes, print styles, and responsive checks from 320px to 1440px.
+- **2026-12-27 — Instructional design audit fixes.** Added visible objectives, persona actions, practice tasks, corrected content type/deadline logic, grounded path selection, mixed quiz types, explanatory feedback, L1/L2/L3 evaluation notes, expanded Gate 2 checklist, and excluded quiz pages from the bot index.
+- **2026-12-27 — Title cleanup.** Added `display_title()` to repair clipped source titles from the summary and shorten long titles at natural boundaries.
+- **2026-12-27 — Structured metadata.** Replaced inline dot-separated metadata lines with a responsive field grid on product pages.
+- **2026-12-27 — Custom learning paths.** Removed LMS course ingestion and reuse. Learning paths are generated per topic as custom lesson sequences; Gate 2 checks path generation and structure.
+- **2026-12-27 — Local glossary.** Publishing rebuilds a simplified glossary for published concepts only. Learner-facing glossary links point to local `/glossary/` pages; bot glossary links map to local pages; Gate 2 checks local links.
+- **2026-12-27 — Mermaid flow.** Replaced ASCII README flow with Mermaid and fixed a quote-escape syntax issue.
+- **2026-12-27 — BetterGov source.** Built the second proof of concept over the ai-bot bettergov.ph snapshot (`services.json`, `guides.json`), with 10 published guides, workspace topic-concept mapping, local glossary, and port 8001.
+- **2026-12-27 — Library rename and move.** Adopted "library" naming; moved to `libraries/fours-library/` and `libraries/bettergov-library/`; updated paths, test filenames, package names, and locks.
+- **2026-12-27 — Generator.** Added `main/generate.py`, `main/boilerplate/`, synthetic sample spec, generator tests, and generic library wording.
+- **2026-12-27 — Test isolation.** Library tests now snapshot and restore published state; running tests no longer leaves extra runs or changed site files behind.
+- **2026-12-27 — Audit fixes.** Added shared-file sync checker (`main/sync_shared.py` + test) while keeping libraries standalone; optional `persona` in source specs; workspace-driven site wording; staged site publish swapped in after a successful build; local snapshot and local style fallbacks so library folders run without source repos.
+- **2026-12-27 — Daily.dev library.** Added `libraries/dailydev-library/` with 10 published web development and AI agent posts, 31 concepts, local glossary, site, and chat; added `scripts/refresh.py` using daily.dev public sitemap/markdown endpoints.
+- **2026-12-27 — Refresh workflow and bookshelf.** Added BetterGov refresh scripts (services index + Playwright guide renderer), matrix GitHub Actions refresh workflow for bettergov-library and dailydev-library, root bookshelf `index.html`, and relative library site links for GitHub Pages.
+- **2026-12-27 — Chat providers and generated refresh jobs.** Web chat now falls back between local Ollama and OpenRouter, with model labels and provider-prefixed values. Libraries carry gitignored local `.env` keys; generated libraries inherit the key and get a refresh script plus cron workflow automatically.
+- **2026-12-27 — Root server and chat path fix.** Added `serve.py`/`serve.sh` to serve the shelf, all libraries, and per-library chat APIs from port 8000; `chat.js` now calls `/api/<library>/...` when served under `/libraries/<library>/site/`, so chat is active from the root server.
+- **2026-12-27 — Docs.** Added root README, `SITE-DETAILS.md`, this change log, and refreshed `PLAN.md`.
+
+## Deliberate limits
+
+- Drafts are deterministic and extractive.
+- Local glossary covers only published concepts.
+- Generator consumes a normalized spec; raw source parsing remains per-library for now.
+- Snapshot data is point-in-time; confirm live details at the official source.
+- No auth, database, admin UI, scheduler, or multi-tenant hosting.

@@ -1,0 +1,213 @@
+{
+ "id": "report-2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+ "run_id": "2026-12-27-csp-program-guide-clarifications-take-effect-jan",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:07:36+00:00",
+ "trigger": {
+  "vault_id": "update:azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "id": "azure-2026-12-21-csp-program-guide-clarifications-take-effect-janua",
+  "title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "source_title": "CSP Program Guide clarifications take effect January 19, 2027",
+  "platform": "Azure",
+  "date": "2026-12-21",
+  "type": "pricing",
+  "impact": "medium",
+  "summary": "Review the updated guide to prepare for the changes.",
+  "deadline": "take effect January 19, 2027",
+  "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#csp-program-guide-clarifications-take-effect-january-19-2027"
+ },
+ "pipeline": [
+  "Discovery: read the What's New snapshot and selected the trigger update.",
+  "Snap/diff: compared the update against vault glossary concepts and learning paths.",
+  "Mediation: scored impact, recency, concept coverage, and glossary path support.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 6,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Impact",
+    "points": 2,
+    "max": 3,
+    "reason": "Source impact is medium."
+   },
+   {
+    "factor": "Recency",
+    "points": 2,
+    "max": 2,
+    "reason": "The update is 0 days before the snapshot's latest update."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Glossary concepts sharing a meaningful title word: 5."
+   },
+   {
+    "factor": "Path support",
+    "points": 0,
+    "max": 1,
+    "reason": "No same-platform glossary path matched."
+   }
+  ]
+ },
+ "rationale": "Selected “CSP Program Guide clarifications take effect January 19, 2027” (Azure, 2026-12-21). Its score is 6/8, routing it as recommend. 5 glossary concepts support it, and the learning path will be generated for this update rather than reused from existing LMS courses. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "Action Required",
+  "persona": "Partnerships & Alliances",
+  "ux_audience": "Tracker",
+  "guides": {
+   "writing_guide": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+    "title": "Suger Intelligence — Writing Guide",
+    "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+   },
+   "ux_outline": {
+    "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+    "title": "UX Outline — CS Newsletter",
+    "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "csp-promotions-—-azure",
+   "id": "term:csp-promotions-—-azure",
+   "name": "CSP Promotions — Azure",
+   "def": "A Microsoft Cloud Solution Provider program mechanism, announced October 2026, that gives CSP partners a new margin and growth lever through targeted promotions — distinct from the standard CSP wholesale discount structure.",
+   "url": "/glossary/csp-promotions-azure/",
+   "match_score": 14.7,
+   "title_overlap": true
+  },
+  {
+   "slug": "cloud-solution-provider-csp-—-azure",
+   "id": "term:cloud-solution-provider-csp-—-azure",
+   "name": "Cloud Solution Provider (CSP) — Azure",
+   "def": "A Microsoft partner program that lets authorized partners resell Microsoft cloud services and ISV Marketplace solutions to end customers. ISVs can create margin-sharing private offers for CSP partners via Multiparty Private Offers. Starting August 1, 2026, CSP New Commerce trials become transactable for the first time — previously trial subscriptions weren't billable or trackable through this channel.",
+   "url": "/glossary/cloud-solution-provider-csp-azure/",
+   "match_score": 12.82,
+   "title_overlap": true
+  },
+  {
+   "slug": "csp-private-offer-—-azure",
+   "id": "term:csp-private-offer-—-azure",
+   "name": "CSP Private Offer — Azure",
+   "def": "A bilateral ISV-to-CSP-partner pricing agreement on Microsoft Marketplace. The ISV sets a wholesale price for a Cloud Solution Provider (CSP) to resell to end customers; the CSP adds their own margin on top. Distinct from the standard CSP channel (list-price resell with no ISV-set wholesale price) and from Multiparty Private Offer (a tri-party ISV+partner+customer deal). Managed through a separate Private Offers tab in Partner Center and visible to authorized CSP partners in Partner Center Marketplace.",
+   "url": "/glossary/csp-private-offer-azure/",
+   "match_score": 12.33,
+   "title_overlap": true
+  },
+  {
+   "slug": "partner-revenue-measurement-prm-—-aws",
+   "id": "term:partner-revenue-measurement-prm-—-aws",
+   "name": "Partner Revenue Measurement (PRM) — AWS",
+   "def": "An AWS Partner Network capability that measures and quantifies the revenue impact an ISV's product has on AWS service consumption — across both partner-managed and customer-managed accounts. Launched in January 2026. Partners implement PRM via resource tagging to demonstrate their AWS contribution, unlock APN funding benefits, and gain consumption insights. Minimum compliance requires three things: a public or limited AWS Marketplace listing, a primary AWS account linked to Partner Central, and at least one eligible resource tagged with the partner's product code — AWS Cost Explorer must also be enabled on any account where resources are tagged, since PRM uses it to track consumption. Compliance deadline is July 31, 2026 (May 31, 2026 for AI Competency holders); PRM becomes the required foundation for co-sell funding eligibility starting January 2027. Supported in all Commercial AWS Regions only — European Sovereign Cloud and US GovCloud / Amazon Dedicated Cloud are not supported, though GovCloud-only partners may be eligible for an exception via their AWS partner team.",
+   "url": "/glossary/partner-revenue-measurement-prm-aws/",
+   "match_score": 15.52,
+   "title_overlap": false
+  },
+  {
+   "slug": "microsoft-preferred-solutions-badge-—-azure",
+   "id": "term:microsoft-preferred-solutions-badge-—-azure",
+   "name": "Microsoft Preferred Solutions Badge — Azure",
+   "def": "A Microsoft Marketplace badge granted automatically to offers that achieve Azure IP co-sell eligible status (itself earned via co-sell-ready status plus offer-type-specific criteria), rather than through a separate nomination or annual review. The badge promotes an offer's quality, performance, and fit for a customer's industry or solution area, and appears on the offer's listing page in Microsoft Marketplace — it can take up to 30 days to display after eligibility is achieved. Because the badge rides on Azure IP co-sell eligibility, badge-holding offers also count toward customers' Microsoft Azure Consumption Commitment (MACC).",
+   "url": "/glossary/microsoft-preferred-solutions-badge-azure/",
+   "match_score": 15.45,
+   "title_overlap": false
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "CSP Program Guide clarifications take effect January 19, 2027: what changed and what to know",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — CSP Program Guide clarifications take effect January 19, 2027",
+   "format": "Custom lesson sequence generated for this update; no existing LMS lessons reused",
+   "terms": [
+    "CSP Promotions — Azure",
+    "Cloud Solution Provider (CSP) — Azure",
+    "CSP Private Offer — Azure",
+    "Partner Revenue Measurement (PRM) — AWS",
+    "Microsoft Preferred Solutions Badge — Azure"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — CSP Program Guide clarifications take effect January 19, 2027",
+   "questions": 5,
+   "traces_to": "aligned learning path terms"
+  }
+ },
+ "alternatives": [
+  {
+   "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+   "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+   "platform": "AWS",
+   "date": "2026-12-15",
+   "type": "feature",
+   "impact": "high",
+   "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+   "deadline": "",
+   "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/",
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "id": "azure-2026-12-21-help-customers-defend-against-artex-with-the-perce",
+   "title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "source_title": "Help customers defend against ARTEX with the Perception trial, now open to customers with ME5 or ME7",
+   "platform": "Azure",
+   "date": "2026-12-21",
+   "type": "pricing",
+   "impact": "high",
+   "summary": "Help customers defend against ARTEX AI cyberattacks with the expanded Perception trial, now available for customers with ME5 or ME7 license.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#help-customers-defend-against-artex-with-the-perception-trial-now-open-to-customers-with-me5-or-me7",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "id": "azure-2026-12-18-create-offers-quickly-with-app-advisor",
+   "title": "Create offers quickly with App Advisor",
+   "source_title": "Create offers quickly with App Advisor",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "blog",
+   "impact": "high",
+   "summary": "Use your product materials to pre-fill more than 20 fields, draft a Microsoft Marketplace listing, and preview it before publishing.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#create-offers-quickly-with-app-advisor",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "vault_id": "update:azure-2026-12-18-introducing-azure-catalyst",
+   "id": "azure-2026-12-18-introducing-azure-catalyst",
+   "title": "Introducing Azure Catalyst",
+   "source_title": "Introducing Azure Catalyst",
+   "platform": "Azure",
+   "date": "2026-12-18",
+   "type": "policy",
+   "impact": "high",
+   "summary": "Lead end-to-end modernization with one connected, agent-led experience across apps, data, and infrastructure.",
+   "deadline": "",
+   "url": "https://learn.microsoft.com/en-us/partner-center/announcements/2026-december#introducing-azure-catalyst",
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:36+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

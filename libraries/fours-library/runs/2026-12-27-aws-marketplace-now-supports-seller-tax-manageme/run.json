@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-aws-marketplace-now-supports-seller-tax-manageme",
+ "created_at": "2026-12-27T01:07:35+00:00",
+ "updated_at": "2026-12-27T01:07:35+00:00",
+ "status": "published",
+ "trigger_update_id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+ "source": {
+  "vault_id": "update:aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "id": "aws-2026-12-15-aws-marketplace-now-supports-seller-tax-management",
+  "title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "source_title": "AWS Marketplace now supports seller tax management in AWS Partner Central",
+  "platform": "AWS",
+  "date": "2026-12-15",
+  "type": "feature",
+  "impact": "high",
+  "summary": "On November 20, AWS Marketplace launched the ability for sellers to manage tax settings, tax documents, and invoices in AWS Partner Central. These items have moved from the AWS Marketplace Management Portal to Settings > Tax and invoices.",
+  "deadline": "",
+  "url": "https://aws.amazon.com/about-aws/whats-new/2026/11/marketplace-tax-mgmt-partner-central/"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:35+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:35+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:35+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-registering-a-sole-proprietorship-dti",
+ "run_id": "2026-12-27-registering-a-sole-proprietorship-dti",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:16:33+00:00",
+ "trigger": {
+  "id": "guide:dti",
+  "slug": "dti",
+  "title": "Registering a sole proprietorship (DTI)",
+  "summary": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+  "description": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+  "platform": "Business",
+  "category": "Business",
+  "agency": "DTI",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/dti",
+  "read_minutes": 3,
+  "steps_count": 9
+ },
+ "pipeline": [
+  "Discovery: read the bettergov.ph guides snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against bettergov.ph services, offices, and agency records.",
+  "Mediation: scored guide depth, step coverage, service coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 5,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 1,
+    "max": 2,
+    "reason": "Guide lists 9 steps across its routes."
+   },
+   {
+    "factor": "Service coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related services or agencies support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-09."
+   }
+  ]
+ },
+ "rationale": "Selected “Registering a sole proprietorship (DTI)” (Business, bettergov.ph). Its score is 5/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Business owner",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "register-a-sole-proprietorship-business",
+   "id": "service:register-a-sole-proprietorship-business",
+   "name": "Register A Sole Proprietorship Business",
+   "def": "Register A Sole Proprietorship Business is a Business and Trade service under Business Registration, Certificates and Compliance listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/register-a-sole-proprietorship-business/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "request-a-business-name-certificate",
+   "id": "service:request-a-business-name-certificate",
+   "name": "Request A Business Name Certificate",
+   "def": "Request A Business Name Certificate is a Business and Trade service under Business Registration, Certificates and Compliance listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-business-name-certificate/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "register-a-business-name",
+   "id": "service:register-a-business-name",
+   "name": "Register A Business Name",
+   "def": "Register A Business Name is a Business and Trade service under Business Registration, Certificates and Compliance listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/register-a-business-name/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "request-for-renewal-of-business-name",
+   "id": "service:request-for-renewal-of-business-name",
+   "name": "Request for Renewal of Business Name",
+   "def": "Request for Renewal of Business Name is a Business and Trade service under Business Registration, Certificates and Compliance listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-for-renewal-of-business-name/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Registering a sole proprietorship (DTI): what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Registering a sole proprietorship (DTI)",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "terms": [
+    "Register A Sole Proprietorship Business",
+    "Request A Business Name Certificate",
+    "Register A Business Name",
+    "Request for Renewal of Business Name"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Registering a sole proprietorship (DTI)",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:passport",
+   "slug": "passport",
+   "title": "Getting a Philippine passport",
+   "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "platform": "Travel & ID",
+   "category": "Travel & ID",
+   "agency": "DFA",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/passport",
+   "read_minutes": 5,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:tin",
+   "slug": "tin",
+   "title": "Getting your TIN for the first time",
+   "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/tin",
+   "read_minutes": 5,
+   "steps_count": 16,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:title-transfer",
+   "slug": "title-transfer",
+   "title": "Transferring a land title",
+   "summary": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "description": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "platform": "Property",
+   "category": "Property",
+   "agency": "LRA · BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/title-transfer",
+   "read_minutes": 6,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:itr",
+   "slug": "itr",
+   "title": "Filing your Annual ITR (BIR Form 1700)",
+   "summary": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "description": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/itr",
+   "read_minutes": 5,
+   "steps_count": 8,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

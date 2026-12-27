@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-keep-the-test-when-you-change-the-agent",
+ "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T02:19:04+00:00",
+ "trigger": {
+  "id": "guide:keep-the-test-when-you-change-the-agent",
+  "slug": "keep-the-test-when-you-change-the-agent",
+  "title": "Keep the Test When You Change the Agent",
+  "summary": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+  "description": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-09-29",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "pipeline": [
+  "Discovery: read the source snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against the concept vault.",
+  "Mediation: scored guide depth, step coverage, concept coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 5,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 1,
+    "max": 2,
+    "reason": "Guide lists 6 steps across its routes."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related concepts support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-09-29."
+   }
+  ]
+ },
+ "rationale": "Selected “Keep the Test When You Change the Agent” (AI Agents). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "AI engineer",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "ai-agents",
+   "id": "concept:ai-agents",
+   "name": "AI Agents",
+   "def": "AI systems that plan and use tools to complete tasks, often with a language model at the center.",
+   "url": "/glossary/ai-agents/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "testing",
+   "id": "concept:testing",
+   "name": "Software Testing",
+   "def": "Checking software behavior with repeatable cases so changes do not silently break what works.",
+   "url": "/glossary/testing/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "evals",
+   "id": "concept:evals",
+   "name": "AI Evals",
+   "def": "Repeatable tests and scores used to measure whether an AI feature or agent is reliable.",
+   "url": "/glossary/evals/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "developer-tools",
+   "id": "concept:developer-tools",
+   "name": "Developer Tools",
+   "def": "Software that helps developers write, test, debug, review, and ship code.",
+   "url": "/glossary/developer-tools/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Keep the Test When You Change the Agent: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Keep the Test When You Change the Agent",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded concepts",
+   "terms": [
+    "AI Agents",
+    "Software Testing",
+    "AI Evals",
+    "Developer Tools"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Keep the Test When You Change the Agent",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+   "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+   "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+   "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+   "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-10-02",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+   "read_minutes": 5,
+   "steps_count": 6,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:mcp-crash-course",
+   "slug": "mcp-crash-course",
+   "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+   "summary": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+   "description": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-09-28",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
+   "read_minutes": 6,
+   "steps_count": 6,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:building-an-ai-agent-is-easy",
+   "slug": "building-an-ai-agent-is-easy",
+   "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+   "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+   "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+   "platform": "AI Agents",
+   "category": "AI Agents",
+   "agency": "daily.dev",
+   "date": "2026-10-01",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+   "read_minutes": 4,
+   "steps_count": 6,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:react-and-vue-s-compilers-converge",
+   "slug": "react-and-vue-s-compilers-converge",
+   "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+   "summary": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+   "description": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+   "platform": "Web Development",
+   "category": "Web Development",
+   "agency": "daily.dev",
+   "date": "2026-09-29",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
+   "read_minutes": 4,
+   "steps_count": 6,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

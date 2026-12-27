@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
+ "created_at": "2026-12-27T02:19:04+00:00",
+ "updated_at": "2026-12-27T02:19:04+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:building-an-ai-agent-is-easy",
+  "slug": "building-an-ai-agent-is-easy",
+  "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+  "summary": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+  "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-10-01",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+  "read_minutes": 4,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

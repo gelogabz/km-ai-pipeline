@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-pag-ibig-fund-membership",
+ "run_id": "2026-12-27-pag-ibig-fund-membership",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:16:33+00:00",
+ "trigger": {
+  "id": "guide:pagibig",
+  "slug": "pagibig",
+  "title": "Pag-IBIG Fund Membership",
+  "summary": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+  "description": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+  "platform": "Benefits",
+  "category": "Benefits",
+  "agency": "PAG-IBIG",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/pagibig",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "pipeline": [
+  "Discovery: read the bettergov.ph guides snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against bettergov.ph services, offices, and agency records.",
+  "Mediation: scored guide depth, step coverage, service coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 5,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 1,
+    "max": 2,
+    "reason": "Guide lists 6 steps across its routes."
+   },
+   {
+    "factor": "Service coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related services or agencies support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-09."
+   }
+  ]
+ },
+ "rationale": "Selected “Pag-IBIG Fund Membership” (Benefits, bettergov.ph). Its score is 5/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Pag-IBIG member",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "register-your-pag-ibig-members-information",
+   "id": "service:register-your-pag-ibig-members-information",
+   "name": "Register Your Pag-IBIG Member's Information",
+   "def": "Register Your Pag-IBIG Member's Information is a Contributions service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/register-your-pag-ibig-members-information/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
+   "id": "service:submit-your-pag-ibig-monthly-remittance-esrs-online",
+   "name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
+   "def": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online is a Contributions service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/submit-your-pag-ibig-monthly-remittance-esrs-online/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
+   "id": "service:pay-pag-ibig-mp2-savings-voluntary-savings-online",
+   "name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
+   "def": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/pay-pag-ibig-mp2-savings-voluntary-savings-online/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "pay-pag-ibig-regular-savings-mandatory-contribution-online",
+   "id": "service:pay-pag-ibig-regular-savings-mandatory-contribution-online",
+   "name": "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online",
+   "def": "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/pay-pag-ibig-regular-savings-mandatory-contribution-online/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "Pag-IBIG Fund Membership: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — Pag-IBIG Fund Membership",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "terms": [
+    "Register Your Pag-IBIG Member's Information",
+    "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
+    "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
+    "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — Pag-IBIG Fund Membership",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:passport",
+   "slug": "passport",
+   "title": "Getting a Philippine passport",
+   "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "platform": "Travel & ID",
+   "category": "Travel & ID",
+   "agency": "DFA",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/passport",
+   "read_minutes": 5,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:tin",
+   "slug": "tin",
+   "title": "Getting your TIN for the first time",
+   "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/tin",
+   "read_minutes": 5,
+   "steps_count": 16,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:title-transfer",
+   "slug": "title-transfer",
+   "title": "Transferring a land title",
+   "summary": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "description": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "platform": "Property",
+   "category": "Property",
+   "agency": "LRA · BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/title-transfer",
+   "read_minutes": 6,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:itr",
+   "slug": "itr",
+   "title": "Filing your Annual ITR (BIR Form 1700)",
+   "summary": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "description": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/itr",
+   "read_minutes": 5,
+   "steps_count": 8,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:33+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

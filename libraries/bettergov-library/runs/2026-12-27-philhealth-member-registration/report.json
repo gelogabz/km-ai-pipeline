@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-philhealth-member-registration",
+ "run_id": "2026-12-27-philhealth-member-registration",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T01:16:32+00:00",
+ "trigger": {
+  "id": "guide:philhealth",
+  "slug": "philhealth",
+  "title": "PhilHealth Member Registration",
+  "summary": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
+  "description": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
+  "platform": "Health",
+  "category": "Health",
+  "agency": "PHILHEALTH",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/philhealth",
+  "read_minutes": 3,
+  "steps_count": 10
+ },
+ "pipeline": [
+  "Discovery: read the bettergov.ph guides snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against bettergov.ph services, offices, and agency records.",
+  "Mediation: scored guide depth, step coverage, service coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 6,
+  "max": 8,
+  "route": "recommend",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "Guide lists 10 steps across its routes."
+   },
+   {
+    "factor": "Service coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related services or agencies support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-10-09."
+   }
+  ]
+ },
+ "rationale": "Selected “PhilHealth Member Registration” (Health, bettergov.ph). Its score is 6/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "PhilHealth member",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "philippine-health-insurance-corporation",
+   "id": "agency:philippine-health-insurance-corporation",
+   "name": "Philippine Health Insurance Corporation",
+   "def": "Government agency: Philippine Health Insurance Corporation. Address: 22/F-24/F BPI Philam Life Makati, 6811 Ayala Avenue, Makati City. Website: www.philhealth.gov.ph. Email: actioncenter@philhealth.gov.ph.",
+   "url": "/glossary/philippine-health-insurance-corporation/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "report-philhealth-premium-contributions-of-your-employees",
+   "id": "service:report-philhealth-premium-contributions-of-your-employees",
+   "name": "Report Philhealth Premium Contributions of Your Employees",
+   "def": "Report Philhealth Premium Contributions of Your Employees is a Contributions service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/report-philhealth-premium-contributions-of-your-employees/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "locate-philhealth-accredited-health-care-institutions",
+   "id": "service:locate-philhealth-accredited-health-care-institutions",
+   "name": "Locate Philhealth Accredited Health Care Institutions",
+   "def": "Locate Philhealth Accredited Health Care Institutions is a Social Services service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/locate-philhealth-accredited-health-care-institutions/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "check-patients-philhealth-eligibility-status-upon-admission",
+   "id": "service:check-patients-philhealth-eligibility-status-upon-admission",
+   "name": "Check Patient's Philhealth Eligibility Status Upon Admission",
+   "def": "Check Patient's Philhealth Eligibility Status Upon Admission is a Social Services service under Contributions listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/check-patients-philhealth-eligibility-status-upon-admission/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "PhilHealth Member Registration: what the guide covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — PhilHealth Member Registration",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "terms": [
+    "Philippine Health Insurance Corporation",
+    "Report Philhealth Premium Contributions of Your Employees",
+    "Locate Philhealth Accredited Health Care Institutions",
+    "Check Patient's Philhealth Eligibility Status Upon Admission"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — PhilHealth Member Registration",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:passport",
+   "slug": "passport",
+   "title": "Getting a Philippine passport",
+   "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+   "platform": "Travel & ID",
+   "category": "Travel & ID",
+   "agency": "DFA",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/passport",
+   "read_minutes": 5,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:tin",
+   "slug": "tin",
+   "title": "Getting your TIN for the first time",
+   "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/tin",
+   "read_minutes": 5,
+   "steps_count": 16,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:title-transfer",
+   "slug": "title-transfer",
+   "title": "Transferring a land title",
+   "summary": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "description": "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
+   "platform": "Property",
+   "category": "Property",
+   "agency": "LRA · BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/title-transfer",
+   "read_minutes": 6,
+   "steps_count": 10,
+   "score": 8,
+   "reason": "Higher score (8), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:itr",
+   "slug": "itr",
+   "title": "Filing your Annual ITR (BIR Form 1700)",
+   "summary": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "description": "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
+   "platform": "Taxes",
+   "category": "Taxes",
+   "agency": "BIR",
+   "date": "2026-10-09",
+   "type": "How-to guide",
+   "impact": "reference",
+   "url": "https://bettergov.ph/guides/itr",
+   "read_minutes": 5,
+   "steps_count": 8,
+   "score": 7,
+   "reason": "Higher score (7), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:32+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

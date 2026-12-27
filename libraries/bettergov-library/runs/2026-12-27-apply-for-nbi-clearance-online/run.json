@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-apply-for-nbi-clearance-online",
+ "created_at": "2026-12-27T01:16:31+00:00",
+ "updated_at": "2026-12-27T01:16:31+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:nbi",
+  "slug": "nbi",
+  "title": "Apply for NBI Clearance online",
+  "summary": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+  "description": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+  "platform": "Travel & ID",
+  "category": "Travel & ID",
+  "agency": "NBI",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/nbi",
+  "read_minutes": 3,
+  "steps_count": 10
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:16:31+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:31+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:31+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:16:31+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for POC-2 demo."
+  },
+  {
+   "at": "2026-12-27T01:16:31+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:31+00:00",
+  "note": "Approved for POC-2 demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:31+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

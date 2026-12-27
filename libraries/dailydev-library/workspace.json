@@ -1,0 +1,83 @@
+{
+  "name": "dailydev",
+  "title": "Daily.dev Library",
+  "hub_title": "Daily.dev Library — Published Library",
+  "site_title": "KM AI Pipeline — Daily.dev Library",
+  "tag": "Daily.dev library",
+  "tagline": "Web development and AI agents, filtered from daily.dev",
+  "source_name": "daily.dev",
+  "copy": {
+    "items": "posts",
+    "item": "post",
+    "latest_label": "Latest posts",
+    "rail_label": "In this post",
+    "source_label": "Source post",
+    "source_desc": "What this post covers and why it matters.",
+    "part_desc": "Open this part of the post.",
+    "filter_aria": "Filter posts by topic",
+    "categories": "topics"
+  },
+  "topic_concepts": {
+    "mcp-crash-course": [
+      "mcp",
+      "ai-agents",
+      "claude",
+      "python"
+    ],
+    "your-ai-agent-works-but-is-it-actually-ready-for-production": [
+      "ai-agents",
+      "ai-governance",
+      "observability",
+      "human-in-the-loop"
+    ],
+    "building-an-ai-agent-is-easy": [
+      "ai-agents",
+      "agentic-ai",
+      "observability",
+      "llm"
+    ],
+    "rag-s-dirty-secret": [
+      "rag",
+      "llm",
+      "prompt-engineering",
+      "retrieval"
+    ],
+    "keep-the-test-when-you-change-the-agent": [
+      "ai-agents",
+      "testing",
+      "evals",
+      "developer-tools"
+    ],
+    "context-api-zustand-or-redux": [
+      "react",
+      "redux",
+      "zustand",
+      "state-management"
+    ],
+    "angular-tutorial-for-beginners": [
+      "angular",
+      "typescript",
+      "tailwind-css",
+      "web-development"
+    ],
+    "react-and-vue-s-compilers-converge": [
+      "react",
+      "vuejs",
+      "css",
+      "web-performance"
+    ],
+    "linear-ditches-css-in-js": [
+      "css",
+      "nextjs",
+      "sveltekit",
+      "webdev"
+    ],
+    "dashboard-maps-without-the-api-key-headache": [
+      "vuejs",
+      "nuxt",
+      "shadcn",
+      "webdev"
+    ]
+  },
+  "chat_port": 8002
+}

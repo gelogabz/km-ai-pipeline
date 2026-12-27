@@ -1,0 +1,730 @@
+{
+  "name": "dailydev",
+  "title": "Daily.dev Library",
+  "tag": "Daily.dev library",
+  "tagline": "Web development and AI agents, filtered from daily.dev",
+  "description": "A reviewed library of web development and AI agent posts from daily.dev, with the same two-gate flow, Markdown products, site, local glossary, and chat assistant as the other libraries.",
+  "source_name": "daily.dev",
+  "copy": {
+    "items": "posts",
+    "item": "post",
+    "latest_label": "Latest posts",
+    "rail_label": "In this post",
+    "source_label": "Source post",
+    "source_desc": "What this post covers and why it matters.",
+    "part_desc": "Open this part of the post.",
+    "filter_aria": "Filter posts by topic",
+    "categories": "topics"
+  },
+  "topics": [
+    {
+      "slug": "mcp-crash-course",
+      "title": "MCP Crash Course: Model Context Protocol Explained (Simply)",
+      "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
+      "category": "AI Agents",
+      "agency": "daily.dev",
+      "persona": "AI engineer",
+      "description": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
+      "date": "2026-09-28",
+      "read_minutes": 6,
+      "steps_count": 6,
+      "concepts": [
+        "mcp",
+        "ai-agents",
+        "claude",
+        "python"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: AI engineers who want a practical briefing on MCP Crash Course: Model Context Protocol Explained (Simply). What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 6 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations. Covers the core concepts (tools, resources, prompts), shows a simple Python MCP server exposing add, getcurrenttime, and greet tools, walks through installing the SDK, running the server, and connecting it to Claude Desktop or Cursor, and closes with best practices around tool descriptions, permissions, testing, and trust. Ends with a plug for the author's 1-on-1 AI workflow mentorship."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Having to manually copy-paste context between your code environments (like IDEs) and Claude Desktop, or build fragmented, one-off custom integrations for every single new data source can be very frustrating. That's why Model Context Protocol (MCP) was introduced and open-sourced by Anthropic in November 2024 to create a universal, standardized way for AI models to connect with external data sources, developer tools, and local systems. Today, we're creating a complete handbook on how this MCP solution works, how to use it, and how it became one of the most useful things in AI right now. By the end of this handbook, you'll understand: - What MCP actually is - Why it matters - How to use existing MCP servers - How to create a simple one yourself - And the key best practices We'll keep it straightforward. Let's get into it. What is MCP? MCP stands for Model Context Protocol. (Official documentation) In simple terms, it's a standard way for AI tools (like Claude, Cursor, or other AI coding assistants) to connect to external tools and data. Think of it like USB-C for AI. Before USB-C, every device had its own cable. Before MCP, every AI tool needed custom code to communicate with each external"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "service. That became messy fast. With MCP, you (or someone else) create an MCP server. Once that server exists, any compatible AI can use it. An MCP server can offer three main things: - Tools → Actions the AI can perform (for example: \"add two numbers\", \"create a GitHub issue\", \"read a file\") - Resources → Data the AI can read - Prompts → Ready-made instructions Most of the time, you'll mainly work with Tools. That's the core idea. MCP gives AI applications a standard way to use external capabilities. See MCP in action (Demos) Let me show you how this looks in practice. First, you can use existing MCP servers built by others. There are servers for the filesystem, GitHub, databases, browsers, and many other services. You connect them to your AI tool (Claude Desktop, Cursor, etc.), and suddenly the AI can use those tools when needed. For this handbook, I'll also show you a simple server I created so you can see exactly how it works. Here's a basic Python MCP server: python from mcp.server.mcpserver import MCPServer Create the MCP server mcp = MCPServer(\"Simple Demo Server\") @mcp.tool() def add(a: int, b: int) - int: \"\"\"Add two numbers together.\"\"\" return a + b @mcp.tool() def getcurrenttime()"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "- str: \"\"\"Return the current date and time.\"\"\" from datetime import datetime return datetime.now().strftime(\"%Y-%m-%d %H:%M:%S\") @mcp.tool() def greet(name: str) - str: \"\"\"Greet someone by name.\"\"\" return f\"Hello, {name}! Welcome to MCP.\" if name == \"main\": mcp.run() This server exposes three simple tools: add, getcurrenttime, and greet. Once this server is running and connected to your AI, you can ask things like: - \"What is 95 plus 107?\" - \"What's the current time?\" - \"Greet Samuel\" The AI will automatically call the right tool and return the result. That's the power of MCP: the AI gains new abilities without you writing custom integration code every time. Create a simple MCP server Now let's create one ourselves. We'll use Python because it's simple and widely used, but you can pick from any of the available MCP SDKs. Step 1: Install the package bash uv add \"mcp[cli]\" Step 2: Create a file called server.py and paste the code I showed earlier. Step 3: Run it You can run it directly: bash python server.py Or use the MCP development tool: bash uv run mcp dev server.py Step 4: Connect it to your AI tool In Claude Desktop or Cursor, you add a configuration that points to this server."
+        }
+      ]
+    },
+    {
+      "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+      "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+      "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+      "category": "AI Agents",
+      "agency": "daily.dev",
+      "persona": "AI engineer",
+      "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+      "date": "2026-10-02",
+      "read_minutes": 5,
+      "steps_count": 6,
+      "concepts": [
+        "ai-agents",
+        "ai-governance",
+        "observability",
+        "human-in-the-loop"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: AI engineers who want a practical briefing on Your AI Agent Works. But Is It Actually Ready for Production?. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 5 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds. It proposes a series of gates an agent should pass: explicit scope boundaries, grounding against bad or incomplete context, confidence-based escalation, policy checks separating capability from permission, human approval for sensitive actions, resource/budget limits, failure handling under simulated breakdowns, and full auditability of decisions. The core argument is that production readiness is about controlled autonomy and correct behavior under failure, not just task completion when everything works."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Building an AI agent that completes a task is becoming easier. Give it a model. Connect a few tools. Add enterprise knowledge. Define a workflow. Run the demo. It works. 🎉 But there’s a dangerous assumption hiding here: “It worked” ≠ “It’s ready for production.” The moment an agent moves from a controlled demo into a real environment, the question changes from: Can the agent complete the task? to: Can we trust the agent to complete the task under real-world conditions? That requires a very different kind of testing. Think of production readiness as a series of gates Before an agent can act in a production environment, it should prove that it can operate within clearly defined boundaries. A simplified architecture might look like this: User Request ↓ Agent ↓ ┌─────────────────────┐ │ 1. Scope & Context │ ├─────────────────────┤ │ 2. Confidence │ ├─────────────────────┤ │ 3. Policy │ ├─────────────────────┤ │ 4. Human Approval │ ├─────────────────────┤ │ 5. Budget │ ├─────────────────────┤ │ 6. Audit │ └─────────────────────┘ ↓ Execute Action If the agent fails a critical gate, execution should stop, retry safely, or escalate. 1. Scope: Does the agent know its boundaries? An agent shouldn't"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "have unlimited freedom simply because it has access to a tool. Imagine an IT operations agent. It might be allowed to: ✓ Read logs ✓ Search documentation ✓ Inspect incidents ✓ Query monitoring systems But not automatically: ✕ Delete production resources ✕ Modify IAM permissions ✕ Restart critical infrastructure Production agents need explicit boundaries around what they can read, decide and execute. 1. Grounding: Is it working from the right information? Agents often make decisions using retrieved knowledge. But retrieval introduces another failure surface. What happens if the information is: outdated? incomplete? irrelevant? contradictory? unavailable? The agent should be tested against bad context—not just perfect context. A useful question is: What does the agent do when it doesn't know enough? Sometimes the correct behavior is not generating another answer. It's stopping. 1. Confidence: Does the agent know when not to act? Autonomy without uncertainty handling is risky. A production agent should have a defined response to uncertainty. High confidence ↓ Continue Medium confidence ↓ Retrieve / validate Low confidence ↓ Escalate The exact thresholds depend on the workflow. But the"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "principle is simple: Uncertainty should change agent behavior. 1. Policy: Is the action actually allowed? An agent can produce a technically correct action that violates organizational policy. For example: “Restart the production database.” Technically possible? Maybe. Authorized? That's a different question. Policy checks can evaluate things like: Agent ↓ Proposed action ↓ Policy evaluation ↓ Allowed ──────────→ Execute │ └── Restricted → Approval / Block This separates capability from permission. 1. Human approval: Does the right person still have the veto? Not every action deserves the same level of autonomy. Reading a dashboard and changing production infrastructure have very different consequences. Sensitive actions might require: Agent proposes → Human reviews → Human approves → Agent executes The important part is that approval happens before the consequential action, not after it appears in an audit log. 1. Budget: Can the agent control its own resource consumption? Agent workflows can expand quickly. One request might trigger: Planning → Retrieval → Model call → Tool call → Validation → Retry → Another tool → Another model call Without limits, an execution loop can become"
+        }
+      ]
+    },
+    {
+      "slug": "building-an-ai-agent-is-easy",
+      "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
+      "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
+      "category": "AI Agents",
+      "agency": "daily.dev",
+      "persona": "AI engineer",
+      "description": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
+      "date": "2026-10-01",
+      "read_minutes": 4,
+      "steps_count": 6,
+      "concepts": [
+        "ai-agents",
+        "agentic-ai",
+        "observability",
+        "llm"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: AI engineers who want a practical briefing on Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 4 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether an agent can run reliably in production. The piece frames this as a shift from a simple LLM-to-tools loop toward an architecture incorporating policy, permissions, approval gates, validation, and audit trails. It closes with a mention of Nuroen, a platform positioned around building, deploying, and governing enterprise AI agents."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Getting an AI agent to work for the first time can feel surprisingly easy. Connect an LLM. Give it instructions. Add a few tools. Connect some data. Run a task. And suddenly, you have something impressive. The agent retrieves information, makes decisions, calls APIs, and completes a workflow. It feels like you're almost done. You're probably not. The difficult part of agent development often begins after the demo works. The first 80%: Make it work A prototype usually starts with a straightforward loop: User gives goal ↓ Agent understands task ↓ Selects a tool ↓ Executes action ↓ Returns result For example, imagine an IT operations agent. You ask: Investigate why this service is experiencing high latency. The agent might query monitoring data, search previous incidents, inspect logs and summarize what it finds. Great. You've demonstrated capability. But production introduces a completely different set of questions. The last 20%: Make it trustworthy Now imagine that same agent has access to real enterprise systems. Suddenly, you need answers to questions like: What happens when a tool fails? An API might timeout. A connector might return incomplete data. A service might become unavailable"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "halfway through execution. The agent needs a predictable failure path. --- What happens when confidence is low? An agent shouldn't always act simply because it can generate an answer. Sometimes the correct action is: High confidence ↓ Continue Low confidence ↓ Retrieve more context ↓ Still uncertain? ↓ Escalate to human --- What is the agent actually allowed to do? Reading an incident is different from restarting a production service. Searching documentation is different from modifying infrastructure. Production agents need clearly defined boundaries around tools, actions, data and permissions. --- When should a human approve an action? Not every action should execute autonomously. Consider: Agent proposes action ↓ Policy / \\ Allowed Sensitive ↓ ↓ Execute Human approval ↓ Execute Human-in-the-loop shouldn't be something added after deployment. It should be part of the execution architecture. Then comes cost Agentic systems can consume resources very differently from traditional applications. One user request might trigger: multiple model calls several retrieval operations tool executions retries planning loops validation calls A seemingly simple request can become a surprisingly expensive"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "execution chain. Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable question Why did the agent do that? Now logging isn't enough. You may need to understand: Who requested the task? ↓ What context was retrieved? ↓ What did the agent decide? ↓ Which policy allowed it? ↓ Which tool was called? ↓ Was approval required? ↓ What actually changed? That is where observability becomes auditability. Agent development changes after the prototype The architecture gradually starts looking less like: LLM → Tools and more like: Goal ↓ Agent ↓ Context / Retrieval ↓ Planning ↓ Policy ↓ Permissions ↓ Human Approval ↓ Tools ↓ Validation ↓ Audit The model is still important. But the infrastructure surrounding the model becomes just as important. This is the real POC-to-production gap The first 80% answers: Can the agent do the task? The final 20% asks: Should it do it? Is it allowed to do it? What happens when something goes wrong? How much can it spend? When should it stop? When should a human take over? Can we explain exactly what happened afterward? Those questions aren't as exciting in a demo. But they're often"
+        }
+      ]
+    },
+    {
+      "slug": "rag-s-dirty-secret",
+      "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
+      "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
+      "category": "AI Agents",
+      "agency": "daily.dev",
+      "persona": "AI engineer",
+      "description": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
+      "date": "2026-09-29",
+      "read_minutes": 1,
+      "steps_count": 6,
+      "concepts": [
+        "rag",
+        "llm",
+        "prompt-engineering",
+        "retrieval"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: AI engineers who want a practical briefing on RAG's dirty secret: your retrieval isn't the problem, your prompt is.. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 1 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt. Retrieval and chunking were fine, yet the model kept confidently answering out-of-scope questions or inventing plausible-looking URLs. The fix was rewriting the prompt to give the model explicit, repeated permission to say 'I don't know' when context didn't fully answer a question, which improved accuracy far more than any retrieval tuning. The broader claim: much RAG hallucination stems from never instructing the model on what to do when context is insufficient, not from bad data."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Everyone talks about RAG failures as a retrieval problem — bad chunking, wrong embeddings, weak re-ranking. Fix the retrieval, fix the hallucination. That's the standard advice. Building a RAG assistant over 40+ scraped pages of real company content, I found the opposite: the retrieval was fine. The model was still hallucinating and wandering out of scope — confidently answering questions the knowledge base said nothing about, or inventing URLs that looked plausible but didn't exist. The fix wasn't touching the vector store. It was rewriting the system prompt, over and over, until the model had explicit, repeated permission to say \"I don't know\" instead of filling gaps with something fluent-sounding. That single change did more for accuracy than any retrieval tuning did. The uncomfortable takeaway: a lot of RAG \"hallucination\" isn't a data problem at all. It's that we hand a model relevant context and then never tell it what to do when the context doesn't fully answer the question — so it does what LLMs always do when unsure: sounds confident anyway. If your RAG bot is making things up, check your prompt's failure-mode instructions before you touch your chunking strategy. Similar posts"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "on daily.dev Most RAG Hallucinations Are Retrieval Failures: How the Retrieval Brick Decides What the Model Can Invent · Towards Data Science · 2 upvotes · 0 comments How to reduce AI hallucinations in e-commerce: a practical guide to RAG · Netguru · 0 upvotes · 0 comments RAG Explained Simply with a Real Project · freeCodeCamp · 23 upvotes · 1 comments Why Your Chatbot Feels Dumb — And How RAG Fixes It · Medium · 0 upvotes · 0 comments --- Tags: #llm, #prompt-engineering, #rag View this post on daily.dev"
+        }
+      ]
+    },
+    {
+      "slug": "keep-the-test-when-you-change-the-agent",
+      "title": "Keep the Test When You Change the Agent",
+      "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
+      "category": "AI Agents",
+      "agency": "daily.dev",
+      "persona": "AI engineer",
+      "description": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+      "date": "2026-09-29",
+      "read_minutes": 3,
+      "steps_count": 6,
+      "concepts": [
+        "ai-agents",
+        "testing",
+        "evals",
+        "developer-tools"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: AI engineers who want a practical briefing on Keep the Test When You Change the Agent. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 3 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done. Chat transcripts don't convey what a team considers finished or give reviewers a reliable way to check results, since agents may differ in context, tools, and permissions. The argument is to keep acceptance checks (e.g., validation visible at narrow viewport, form completable by keyboard, image fits its frame) attached to the task itself rather than embedded in any one agent's session, so switching agents doesn't silently change what's being verified."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "The agent you choose in an editor is becoming easier to change. The task you meant to give it is harder to carry over. Android Studio has previewed a bring-your-own-agent integration. JetBrains has announced Air as a multi-vendor environment for agent work. These are different products at different stages, and neither announcement means an agent's session can simply move between them. Changing the assistant still leaves a team with the same job to check. Keeping the transcript is tempting. It records what was said, but it does not tell a second agent which parts of the job the team considers finished, or give a reviewer a dependable way to check the result. Even within one editor, agents may have different context, tools, and permission to act. The Google Cloud Developer Plugin, for example, packages documentation, skills, and cloud operations for agents. The environment around a model affects what it can do; two agents need not have the same capabilities. Suppose a team is preparing a mobile signup page and an Instagram announcement image. The assignment sounds small: update the form, make it usable on a phone, and export the image. Before asking either agent to work, the team can"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "say what it will inspect: validation feedback is visible at a narrow viewport; the form can be completed with a keyboard; the approved artwork fits a portrait frame without losing its headline. These are checks on the result, not instructions for how an agent should think. One agent might change the component and add a test for validation. Another might edit the layout and hand back an image file. Both could report that the task is done. Neither report settles whether the mobile form is usable or the exported image looks right. A passing test helps, but it can only cover what someone chose to test. The reviewer still needs to look at the rendered form and the actual asset. For the Instagram asset, a reviewer could use Resize Image for Instagram to fit the approved artwork into a 4:5 portrait frame, inspect the browser-local preview, and export it. Fitting the dimensions won't tell them whether the headline remains readable at the size people will see it. That judgment stays with the person reviewing the launch. I would keep the acceptance checks beside the task rather than buried in an agent's chat. If the first attempt fails or a teammate prefers another agent, the next attempt can"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "start from the same definition of done. This does not make the agents interchangeable, and it does not guarantee a good result. It just means changing the agent need not quietly change the test. Source notes JetBrains Air announcement — announced direction; not a claim that all integrations are available. Android Studio Bring Your Own Agent announcement — preview details in the same-day research were drawn from a live-search preview; direct page reading returned HTTP 429. Google Cloud Developer Plugin announcement — background on the context and actions provided to an agent. Similar posts on daily.dev Why I Refuse to Scale My Coding Agents · Medium · 0 upvotes · 0 comments Too many conversations with coding agents · Flavio Copes · 0 upvotes · 0 comments How to Work with AI Coding Agents · Towards Data Science · 1 upvotes · 0 comments --- Tags: #ai-agents, #testing, #jetbrains, #android-studio View this post on daily.dev"
+        }
+      ]
+    },
+    {
+      "slug": "context-api-zustand-or-redux",
+      "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+      "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
+      "category": "Web Development",
+      "agency": "daily.dev",
+      "persona": "Frontend developer",
+      "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+      "date": "2026-09-30",
+      "read_minutes": 2,
+      "steps_count": 6,
+      "concepts": [
+        "react",
+        "redux",
+        "zustand",
+        "state-management"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Frontend developers who want a practical briefing on Context API, Zustand, or Redux — which one actually deserves a spot in your app?. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 2 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale. Context suits rarely-changing state like theme or auth, Zustand fits frequent updates in small-to-mid apps with few contributors, and Redux fits complex async flows requiring enforced consistency across large teams. The post ends by inviting readers to share which they reach for first."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Every new React project hits this question, and the answers people give rarely agree: Context API — free, built into React, zero dependencies. But it re-renders every consumer on any value change, and there's no middleware, no devtools, no selectors. Fine for theme/auth/locale — the \"rarely changes\" kind of state. People still reach for it as a general state manager and then wonder why performance tanks. Zustand — a single hook, no provider, no boilerplate. Selectors prevent unnecessary re-renders out of the box. The tradeoff: less structure means less consistency across a large team, and the ecosystem (middleware, devtools) is thinner than Redux's. Redux (+ Toolkit) — the most boilerplate, the steepest learning curve, but the most battle-tested devtools, middleware, and time-travel debugging. Large teams like the rigidity because it forces everyone into the same pattern. Small teams often find that same rigidity is dead weight. None of them is universally \"correct\" — the real debate is what kind of state you're managing and at what scale: Rarely-changing, low-frequency state (theme, auth) → Context Frequent updates, small-to-mid app, few contributors → Zustand Complex async flows,"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "large team, need enforced consistency → Redux Which do you reach for first on a new project, and why? Context API — I don't add a library until I have to Zustand — best balance of simplicity and power Redux — structure and tooling win, even with the boilerplate or Something else Similar posts on daily.dev Zustand vs Redux Toolkit in 2026: Which State Management Library Should You Choose? · Medium · 4 upvotes · 0 comments Redux vs Zustand: Choosing the Right React State Manager · Syncfusion · 8 upvotes · 2 comments An Introduction to Zustand · Telerik · 1 upvotes · 0 comments Do we need state management libraries anymore? · Neciu Dan · 4 upvotes · 1 comments --- Tags: #react, #redux, #zustand View this post on daily.dev"
+        }
+      ]
+    },
+    {
+      "slug": "angular-tutorial-for-beginners",
+      "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
+      "url": "https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4",
+      "category": "Web Development",
+      "agency": "daily.dev",
+      "persona": "Web developer",
+      "description": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…",
+      "date": "2026-09-29",
+      "read_minutes": 3,
+      "steps_count": 6,
+      "concepts": [
+        "angular",
+        "typescript",
+        "tailwind-css",
+        "web-development"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Web developers who want a practical briefing on Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 3 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data from an API or JSON. It also touches on categories, search, login/signup UI, responsive design with Tailwind CSS and Flowbite, and basic SEO. The description includes extensive links to the creator's website, shop, app, and other video playlists."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Video: https://youtu.be/cNv6N6DsuWs 🚀 Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide Welcome to this Angular Tutorial for Beginners by SoftwareTechIT! In this tutorial, you’ll learn how to build a modern blog website using Angular from scratch. This practical project covers important Angular concepts used in real-world web development, including Angular components, routing, API integration, reusable UI components, responsive design, dynamic pages, and SEO basics. 🔥 Build. Learn. Practice. Create real-world Angular projects. 🎯 What You'll Learn In this Angular project, you will learn: ✅ Set up an Angular project using Angular CLI ✅ Understand Angular project structure ✅ Create reusable Angular components ✅ Build Header and Footer components ✅ Create Blog List and Blog Details components ✅ Implement Angular Router ✅ Create dynamic routes ✅ Use slug-based routing for blog posts ✅ Fetch blog data from an API / JSON 🧩 Angular Blog Website Features The project demonstrates several common features found in modern web applications: 📝 Blog Listing Page 📖 Single Blog Details Page 🔗 Dynamic Slug-Based URLs 🏷️ Categories & Filtering 🔍 Search Functionality 👤"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "Login & Signup UI 📱 Responsive Design 🧩 Reusable Components 🌐 API / JSON Data Integration 🚀 Angular Routing 🔎 Basic SEO Optimization 🏗️ Angular Application Architecture The project demonstrates a typical frontend data flow: Angular Component → Angular Service → REST API / JSON → Application Data → Angular UI You will also learn how different Angular components work together to create a complete web application. 🛠️ Technologies Used • Angular • Angular CLI • TypeScript • JavaScript • HTML5 • CSS3 • Tailwind CSS • Flowbite • Angular Router • REST API / JSON • Responsive Web Design 👨‍💻 Who Is This Angular Tutorial For? This tutorial is useful for: 🔹 Angular beginners 🔹 Intermediate Angular developers 🔹 Frontend developers 🔹 Web development students 🔹 Developers building portfolio projects 🔹 Developers learning TypeScript 🔹 Developers moving from React or Vue to Angular 🔹 Anyone interested in modern frontend development 💡 Why Build an Angular Blog Project? Building a real-world project is one of the best ways to understand Angular development. Instead of learning individual concepts separately, this project brings together: Components + Routing + APIs + TypeScript + Responsive UI + Dynamic"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "Pages + SEO You can also extend this project with authentication, an admin dashboard, MongoDB, Node.js, search, comments, and a content management system. 🌐 SoftwareTechIT 🌎 Website: https://softwaretechit.com 🏡 Home Solutions: https://home.softwaretechit.com 📰 Blog: https://blog.softwaretechit.com 🛒 Shop: https://shop.softwaretechit.com ⭐ Product Reviews: https://productsellermarket.softwaretechit.com 📱 SoftwareTechIT App: https://blog.softwaretechit.com/p/download.html 💬 Instagram: https://instagram.com/softwaretechit/ 🎬 Watch Other Videos: https://youtube.com/shorts/7MmZi6GHizM?feature=share 📖 Learn More Angular & Web Development: https://softwaretechit.com/category/web-development/angular/ Web Development: https://softwaretechit.com/category/web-development/ Technology: https://softwaretechit.com/category/technology/ 🤖 AI & ChatGPT Articles https://softwaretechit.com/top-10-quetions-on-ai-and-chatgpt-ai-tool-can-ai-is-new-future-of-world/ https://softwaretechit.com/what-is-chatgpt-develope-chatgpt-11-things-you-can-do-with-chatgpt/ ▶️ Popular SoftwareTechIT Playlists 💻 Angular Projects: https://www.youtube.com/playlist?list=PLmwJLue37PZfQTgu-AXNee3EDj7oIlqeh 🧩 LeetCode DSA: https://www.youtube.com/playlist?list=PLmwJLue37PZeATQcUaHddx4-TJ5cjkT0t"
+        }
+      ]
+    },
+    {
+      "slug": "react-and-vue-s-compilers-converge",
+      "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+      "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
+      "category": "Web Development",
+      "agency": "daily.dev",
+      "persona": "Frontend developer",
+      "description": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+      "date": "2026-09-29",
+      "read_minutes": 4,
+      "steps_count": 6,
+      "concepts": [
+        "react",
+        "vuejs",
+        "css",
+        "web-performance"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Frontend developers who want a practical briefing on React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 4 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions. Linear closed out a five-month, 1,000-PR migration off styled-components with real numbers to show for it. Cloudflare had a busy day shipping a CMS, a Vite-powered Next.js runtime, and an open dataset of real-user web performance. And a plugin teardown is a good reminder that AI-generated code ships to production more than any of us would like."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "TLDR: The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions. Linear closed out a five-month, 1,000-PR migration off styled-components with real numbers to show for it. Cloudflare had a busy day shipping a CMS, a Vite-powered Next.js runtime, and an open dataset of real-user web performance. And a plugin teardown is a good reminder that AI-generated code ships to production more than any of us would like. --- React Compiler and Vue's Vapor Mode are solving the same problem from opposite ends React Compiler 1.0 automates memoization so you stop hand-writing useMemo and useCallback, while Vue's Vapor Mode (landing in 3.6) skips the virtual DOM entirely and compiles straight to DOM operations, borrowing from Solid's model. Different starting points, same destination: a build-time compiler that figures out what doesn't need to re-run. The frameworks still diverge hard on mental model, server architecture, and ecosystem size (React's npm downloads beat Vue's by 2.5x to 11x depending on the metric), so the piece argues the choice should still come down to team familiarity and hiring pool"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "rather than which compiler is cleverer. Read more Linear finishes migrating 1,000 PRs from styled-components to StyleX Five months, a custom codemod, and roughly 100,000 lines later, Linear is off styled-components and onto Meta's StyleX. The payoff: 20-35% less main-thread work on view-heavy pages, about 30% faster navigation on mid-tier hardware, and zero CSS rules injected during page transitions. The move was partly triggered by runtime CSS-in-JS costs showing up after React 18 concurrent rendering, and partly by a bet that StyleX's rigid, static-analyzable style suits coding agents better than the flexibility of styled-components ever did. Read more Cloudflare's product day: EmDash 1.0 CMS, Vinext 1.0, and the BEACON performance dataset Cloudflare shipped three things at once. EmDash 1.0 is a stable, open source WordPress alternative built on Astro with a decentralized AT Protocol plugin registry and an MCP server for agent access. Vinext 1.0 lets Next.js apps run on Vite instead of the standard Next.js build, making them deployable to Workers, Netlify, or Lambda with over 99% compatibility on key features and a new cache-warming trick that moves prerendering onto Cloudflare's"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "network before deploy. And BEACON is a newly open-sourced dataset of billions of real-user Core Web Vitals measurements from 10,000 top sites, already surfacing findings like WebKit underperforming Blink in many countries. Read more Atlant Security plugin's marketing claims don't survive contact with its own code A performance review found the WordPress plugin's advertised 'zero PHP overhead on blocked requests' claim is false: blocked requests actually took 40-64ms because WordPress fully loaded before the block kicked in. The plugin also runs 79 database queries per page load, checks for its own database tables on every load instead of just at activation, and repeats the same URL-parsing code dozens of times across the codebase. The reviewer pins the pattern on likely AI-generated code and found a direct file-write attack that bypasses the plugin entirely. Read more --- Also notable VoidZero's Vite+ 1.0 hits 2M weekly downloads: The unified Vite/Vitest/Rolldown/Oxc toolchain is approaching 2 million weekly downloads across 2,600+ public repos, with Oxlint running 12-18x faster than ESLint and Oxfmt 7x faster than Prettier. Read more Bun + JSC ahead-of-time build shows big wins for"
+        }
+      ]
+    },
+    {
+      "slug": "linear-ditches-css-in-js",
+      "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+      "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
+      "category": "Web Development",
+      "agency": "daily.dev",
+      "persona": "Frontend developer",
+      "description": "CSS-in-JS is having a rough day.",
+      "date": "2026-10-01",
+      "read_minutes": 3,
+      "steps_count": 6,
+      "concepts": [
+        "css",
+        "nextjs",
+        "sveltekit",
+        "webdev"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Frontend developers who want a practical briefing on Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 3 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "CSS-in-JS is having a rough day. Linear finished a 1,000-PR migration from styled-components to Meta's StyleX, and a Frontend Focus roundup confirms GitHub's own three-year CSS Modules migration cut server render time by 55%. Next.js shipped an urgent security release patching a high-severity SSRF bug. Meanwhile SvelteKit 3 hit release candidate with real breaking changes, and Instagram's Jetpack Compose rewrite shows what 'AI-native' architecture actually buys you in measurable terms."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "TLDR: CSS-in-JS is having a rough day. Linear finished a 1,000-PR migration from styled-components to Meta's StyleX, and a Frontend Focus roundup confirms GitHub's own three-year CSS Modules migration cut server render time by 55%. Next.js shipped an urgent security release patching a high-severity SSRF bug. Meanwhile SvelteKit 3 hit release candidate with real breaking changes, and Instagram's Jetpack Compose rewrite shows what 'AI-native' architecture actually buys you in measurable terms. --- Linear completes 1,000-PR migration from styled-components to StyleX Linear moved its entire codebase off runtime CSS-in-JS and onto Meta's StyleX, a compile-time atomic CSS system, across roughly 1,000 pull requests. The stated goal was runtime performance, which tracks with a broader pattern this week of teams abandoning CSS-in-JS for compile-time approaches. If you're still on styled-components, this is the kind of migration cost you should be budgeting for sooner rather than later. Read more GitHub's three-year CSS Modules migration cut render time by 55% GitHub spent three years moving github.com off styled-components and onto CSS Modules, and despite shipping more CSS in the process,"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "server-side render time dropped 55%. Paired with Linear's StyleX move, this is a strong signal that runtime CSS-in-JS has a real, measurable performance tax that compile-time alternatives avoid. Two separate teams, two different compile-time approaches, same conclusion. Read more Next.js patches a high-severity SSRF bug in Image Optimization Next.js shipped v16.3.8 and v15.5.27 fixing a high-severity SSRF vulnerability in Image Optimization, plus several medium-severity cache poisoning issues hitting SSG/ISR pages, cross-user content substitution, and Draft Mode leakage. There's also a low-severity bug exposing dev-server data through the Model Context Protocol endpoint. Upgrade now if you're running Image Optimization in production. Read more SvelteKit 3 hits release candidate with real breaking changes Config moves entirely out of svelte.config.js and into vite.config.ts, and the $lib alias is replaced with #lib, built on Node's native subpath imports (which now requires file extensions in import paths). A CLI migration command handles most of the upgrade automatically. It also requires Vite 8 with Rolldown and Svelte 5, so this isn't a drop-in bump — budget migration time. Read"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "more --- Also notable Instagram Direct's Jetpack Compose rewrite cut AI agent token cost by 33%: Meta's Instagram Direct team rebuilt its Android UI to be strictly declarative Compose, which cut UI code by 50%, agent execution time by 35%, and token cost per agent session by 33%, with new Compose APIs like LazyLayoutCacheWindow (1.13.0-alpha03) born from the effort. Read more pnpm 12.8 fixes silently-dropped CLI config flags: pnpm 12.8 fixes cases where flags like --config.frozen-lockfile=true were silently ignored, and now warns when pnpm pack or publish would ship an untracked .env file. Read more A three-year-old INP measurement bug just got fixed in lux.js 4.5.3: SpeedCurve's RUM library failed to pass PerformanceObserver options correctly, leaving Event Timing on its 104ms default instead of zero, distorting INP values and attribution for over three years before the patch shipped September 30. Read more ECMAScript 2026 adds Map.getOrInsert and Uint8Array base64/hex methods: Seven finalized ES2026 features fill standard-library gaps, including Map.prototype.getOrInsert(), Array.fromAsync(), Uint8Array.toBase64/fromBase64, and Error.isError() for reliable cross-realm error detection."
+        }
+      ]
+    },
+    {
+      "slug": "dashboard-maps-without-the-api-key-headache",
+      "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+      "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
+      "category": "Web Development",
+      "agency": "daily.dev",
+      "persona": "Frontend developer",
+      "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+      "date": "2026-09-28",
+      "read_minutes": 1,
+      "steps_count": 6,
+      "concepts": [
+        "vuejs",
+        "nuxt",
+        "shadcn",
+        "webdev"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Frontend developers who want a practical briefing on Dashboard maps without the API key headache: 74 shadcn-style Vue examples. What it costs: Free to read on daily.dev; check the original post for access terms. How long it takes: 1 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project."
+        },
+        {
+          "heading": "Summary",
+          "text": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds. Components install as source code via the shadcn-vue CLI, allowing customization of markers, clustering, popups, and sidebar sync without package lock-in. A React version is also available."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Our team added 74 editable map components to UIPKGE, designed specifically for Vue & Nuxt dashboards with shadcn-vue integration. The library addresses two core developer paths: 34 Leaflet examples that run with zero API keys or external billing (instant local dev with OpenStreetMap & Esri presets) 40 Mapbox examples for vector rendering, 3D terrain, telemetry feeds, and custom projection layers Every block installs via the shadcn CLI (npx shadcn-vue add) as source code directly in your project. You can customize markers, cluster behaviors, popups, and sidebar sync logic without package lock-in. Vue & Nuxt collection: https://uipkge.dev/vue/maps/?utmsource=dailydev&utmmedium=community&utmcampaign=maps-2026-09&utmcontent=nuxtandvue React collection: https://uipkge.dev/react/maps/?utmsource=dailydev&utmmedium=community&utmcampaign=maps-2026-09&utmcontent=nuxtandvue What is your preferred map stack in Nuxt apps when you want to avoid Google Maps pricing? Community discussion Top comments from developers on daily.dev. @pdfopsdev · 0 upvotes leaflet+osm is underrated for internal dashboards tbh, mapbox vector tiles only pay off if you actually need 3d terrain or custom basemap styling."
+        },
+        {
+          "heading": "Key points 2",
+          "text": "curious if the shadcn-vue cli's clustering is just leaflet.markercluster under the hood or something custom, that's usually where perf falls apart at scale. Similar posts on daily.dev Shadcn UI adoption guide: Overview, examples, and alternatives · LogRocket · 1 upvotes · 0 comments --- Tags: #webdev, #vuejs, #nuxt, #shadcn View this post on daily.dev"
+        }
+      ]
+    }
+  ],
+  "concepts": [
+    {
+      "slug": "agentic-ai",
+      "title": "Agentic AI",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "AI systems built to reason through multi-step goals, choose actions, and adapt as results come back.",
+      "url": "https://daily.dev/tags/agentic-ai"
+    },
+    {
+      "slug": "ai-agents",
+      "title": "AI Agents",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "AI systems that plan and use tools to complete tasks, often with a language model at the center.",
+      "url": "https://daily.dev/tags/ai-agents"
+    },
+    {
+      "slug": "ai-governance",
+      "title": "AI Governance",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Policies and controls for how AI systems are scoped, reviewed, monitored, and kept accountable.",
+      "url": "https://daily.dev/tags/ai-governance"
+    },
+    {
+      "slug": "angular",
+      "title": "Angular",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A TypeScript-based framework for building structured single-page web applications.",
+      "url": "https://daily.dev/tags/angular"
+    },
+    {
+      "slug": "claude",
+      "title": "Claude",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Anthropic's family of AI models and assistants used for coding, writing, and agent workflows.",
+      "url": "https://daily.dev/tags/claude"
+    },
+    {
+      "slug": "css",
+      "title": "CSS",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Cascading Style Sheets: the language used to style and lay out web pages.",
+      "url": "https://daily.dev/tags/css"
+    },
+    {
+      "slug": "developer-tools",
+      "title": "Developer Tools",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Software that helps developers write, test, debug, review, and ship code.",
+      "url": "https://daily.dev/tags/developer-tools"
+    },
+    {
+      "slug": "evals",
+      "title": "AI Evals",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Repeatable tests and scores used to measure whether an AI feature or agent is reliable.",
+      "url": "https://daily.dev/tags/evals"
+    },
+    {
+      "slug": "human-in-the-loop",
+      "title": "Human in the Loop",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "A review or approval step where a person checks an AI system's output or proposed action before it ships.",
+      "url": "https://daily.dev/tags/human-in-the-loop"
+    },
+    {
+      "slug": "llm",
+      "title": "Large Language Models (LLMs)",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Large language models: models trained on text to predict and generate language for answers, code, and actions.",
+      "url": "https://daily.dev/tags/llm"
+    },
+    {
+      "slug": "mcp",
+      "title": "Model Context Protocol (MCP)",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Model Context Protocol: an open standard for connecting AI tools to external data sources and developer tools.",
+      "url": "https://daily.dev/tags/mcp"
+    },
+    {
+      "slug": "nextjs",
+      "title": "Next.js",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A React framework for server rendering, routing, and building production web applications.",
+      "url": "https://daily.dev/tags/nextjs"
+    },
+    {
+      "slug": "nuxt",
+      "title": "Nuxt",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A framework for building Vue applications with routing, rendering, and server helpers.",
+      "url": "https://daily.dev/tags/nuxt"
+    },
+    {
+      "slug": "observability",
+      "title": "Observability",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Logs, traces, and metrics that show what an AI system did, how long it took, and where it failed.",
+      "url": "https://daily.dev/tags/observability"
+    },
+    {
+      "slug": "prompt-engineering",
+      "title": "Prompt Engineering",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Writing and testing instructions so a language model produces reliable, grounded output.",
+      "url": "https://daily.dev/tags/prompt-engineering"
+    },
+    {
+      "slug": "python",
+      "title": "Python",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "A general-purpose programming language widely used for scripts, automation, and AI tooling.",
+      "url": "https://daily.dev/tags/python"
+    },
+    {
+      "slug": "rag",
+      "title": "Retrieval-Augmented Generation (RAG)",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Retrieval-augmented generation: retrieving source passages first, then giving them to a model to answer from.",
+      "url": "https://daily.dev/tags/rag"
+    },
+    {
+      "slug": "react",
+      "title": "React",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A JavaScript library for building user interfaces from reusable components.",
+      "url": "https://daily.dev/tags/react"
+    },
+    {
+      "slug": "redux",
+      "title": "Redux",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A predictable state container for JavaScript apps, often used with React through Redux Toolkit.",
+      "url": "https://daily.dev/tags/redux"
+    },
+    {
+      "slug": "retrieval",
+      "title": "Retrieval",
+      "type": "Concept",
+      "category": "AI Agents",
+      "subcategory": "Agent practice",
+      "definition": "Finding the most relevant passages from a collection before asking a model to answer or act.",
+      "url": "https://daily.dev/tags/retrieval"
+    },
+    {
+      "slug": "shadcn",
+      "title": "shadcn/ui",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Copy-in UI components built with accessible primitives that you own and style in your app.",
+      "url": "https://daily.dev/tags/shadcn"
+    },
+    {
+      "slug": "state-management",
+      "title": "State Management",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "How an application stores and updates shared UI data and keeps components in sync.",
+      "url": "https://daily.dev/tags/state-management"
+    },
+    {
+      "slug": "sveltekit",
+      "title": "SvelteKit",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A framework for building web applications with Svelte, including routing and server rendering.",
+      "url": "https://daily.dev/tags/sveltekit"
+    },
+    {
+      "slug": "tailwind-css",
+      "title": "Tailwind CSS",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A utility-first CSS framework that styles pages by composing small utility classes.",
+      "url": "https://daily.dev/tags/tailwind-css"
+    },
+    {
+      "slug": "testing",
+      "title": "Software Testing",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Checking software behavior with repeatable cases so changes do not silently break what works.",
+      "url": "https://daily.dev/tags/testing"
+    },
+    {
+      "slug": "typescript",
+      "title": "TypeScript",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A typed superset of JavaScript that adds type checking to web and Node.js code.",
+      "url": "https://daily.dev/tags/typescript"
+    },
+    {
+      "slug": "vuejs",
+      "title": "Vue.js",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A JavaScript framework for building user interfaces with reactive components and templates.",
+      "url": "https://daily.dev/tags/vuejs"
+    },
+    {
+      "slug": "web-development",
+      "title": "Web Development",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Building and maintaining websites and web applications, including frontend, backend, and tooling.",
+      "url": "https://daily.dev/tags/web-development"
+    },
+    {
+      "slug": "web-performance",
+      "title": "Web Performance",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "Practices for making web pages load, render, and respond faster for users.",
+      "url": "https://daily.dev/tags/web-performance"
+    },
+    {
+      "slug": "webdev",
+      "title": "Web Development",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "The practice and craft of building websites and web applications.",
+      "url": "https://daily.dev/tags/webdev"
+    },
+    {
+      "slug": "zustand",
+      "title": "Zustand",
+      "type": "Concept",
+      "category": "Web Development",
+      "subcategory": "Community topic",
+      "definition": "A small state-management library for React that uses hooks and a simple store.",
+      "url": "https://daily.dev/tags/zustand"
+    }
+  ]
+}

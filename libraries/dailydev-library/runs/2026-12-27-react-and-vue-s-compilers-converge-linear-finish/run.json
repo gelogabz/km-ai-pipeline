@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
+ "created_at": "2026-12-27T02:19:05+00:00",
+ "updated_at": "2026-12-27T02:19:05+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:react-and-vue-s-compilers-converge",
+  "slug": "react-and-vue-s-compilers-converge",
+  "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
+  "summary": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+  "description": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-29",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
+  "read_minutes": 4,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

@@ -1,0 +1,238 @@
+{
+ "id": "draft-report-2026-12-27-apply-for-nbi-clearance-online",
+ "run_id": "2026-12-27-apply-for-nbi-clearance-online",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T01:16:31+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:nbi",
+  "slug": "nbi",
+  "title": "Apply for NBI Clearance online",
+  "summary": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+  "description": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+  "platform": "Travel & ID",
+  "category": "Travel & ID",
+  "agency": "NBI",
+  "date": "2026-10-09",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://bettergov.ph/guides/nbi",
+  "read_minutes": 3,
+  "steps_count": 10
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
+   "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
+   "Apply the guide to a Clearance applicant scenario by naming the right next step."
+  ],
+  "instructional_material_lead": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+  "practice_task": "You are helping a Clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "learning_path_steps": [
+   "Apply for NBI Multipurpose Clearance",
+   "Renew NBI Multipurpose Clearance",
+   "Get A Mysss Card",
+   "Request A Birth Certificate Via PSA Serbilis"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Clearance applicant asks what the “Apply for NBI Clearance online” guide covers. Which summary matches the source guide?",
+   "options": [
+    "For purely self-employed earners using the 8% option or graduated rates with OSD.",
+    "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+    "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+    "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”."
+   ],
+   "answer": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+   "explanation": "The source guide says: “Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
+   "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
+   "Apply the guide to a Clearance applicant scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "apply-for-nbi-multipurpose-clearance",
+    "name": "Apply for NBI Multipurpose Clearance",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "renew-nbi-multipurpose-clearance",
+    "name": "Renew NBI Multipurpose Clearance",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "get-a-mysss-card",
+    "name": "Get A Mysss Card",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "request-a-birth-certificate-via-psa-serbilis",
+    "name": "Request A Birth Certificate Via PSA Serbilis",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:nbi",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "apply-for-nbi-multipurpose-clearance",
+    "term_name": "Apply for NBI Multipurpose Clearance"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "renew-nbi-multipurpose-clearance",
+    "term_name": "Renew NBI Multipurpose Clearance"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "get-a-mysss-card",
+    "term_name": "Get A Mysss Card"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "apply-for-nbi-multipurpose-clearance",
+    "term_name": "Apply for NBI Multipurpose Clearance"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-apply-for-nbi-clearance-online/instructional-material/index.md",
+  "content/updates/2026-12-27-apply-for-nbi-clearance-online/learning-path/index.md",
+  "content/updates/2026-12-27-apply-for-nbi-clearance-online/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:16:31+00:00",
+  "note": "Approved for POC-2 demo."
+ }
+}

@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for",
+ "created_at": "2026-12-27T02:19:03+00:00",
+ "updated_at": "2026-12-27T02:19:04+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+  "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
+  "title": "Your AI Agent Works. But Is It Actually Ready for Production?",
+  "summary": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+  "description": "A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds.",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-10-02",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
+  "read_minutes": 5,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:03+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:04+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:03+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:04+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

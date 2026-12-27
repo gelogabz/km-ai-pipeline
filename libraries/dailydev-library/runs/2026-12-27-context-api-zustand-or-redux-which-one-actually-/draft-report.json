@@ -1,0 +1,238 @@
+{
+ "id": "draft-report-2026-12-27-context-api-zustand-or-redux-which-one-actually-",
+ "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T02:19:04+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:context-api-zustand-or-redux",
+  "slug": "context-api-zustand-or-redux",
+  "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
+  "summary": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+  "description": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-30",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
+  "read_minutes": 2,
+  "steps_count": 6
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: React, Redux, Zustand.",
+   "Apply the guide to a Frontend developer scenario by naming the right next step."
+  ],
+  "instructional_material_lead": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+  "practice_task": "You are helping a Frontend developer prepare for “Context API, Zustand, or Redux — which one actually deserves a spot in your app?”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "learning_path_steps": [
+   "React",
+   "Redux",
+   "Zustand",
+   "State Management"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Frontend developer asks what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” guide covers. Which summary matches the source guide?",
+   "options": [
+    "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…",
+    "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+    "CSS-in-JS is having a rough day.",
+    "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…"
+   ],
+   "answer": "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
+   "explanation": "The source guide says: “A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: React, Redux, Zustand.",
+   "Apply the guide to a Frontend developer scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "react",
+    "name": "React",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "redux",
+    "name": "Redux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "zustand",
+    "name": "Zustand",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "state-management",
+    "name": "State Management",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:context-api-zustand-or-redux",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "react",
+    "term_name": "React"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "redux",
+    "term_name": "Redux"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "zustand",
+    "term_name": "Zustand"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "react",
+    "term_name": "React"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "manual"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/instructional-material/index.md",
+  "content/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/learning-path/index.md",
+  "content/updates/2026-12-27-context-api-zustand-or-redux-which-one-actually-/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

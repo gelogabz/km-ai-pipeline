@@ -1,0 +1,62 @@
+{
+ "run_id": "2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha",
+ "created_at": "2026-12-27T01:07:38+00:00",
+ "updated_at": "2026-12-27T01:07:38+00:00",
+ "status": "published",
+ "trigger_update_id": "snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+ "source": {
+  "vault_id": "update:snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+  "id": "snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+  "title": "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+  "source_title": "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+  "platform": "Snowflake",
+  "date": "2026-11-17",
+  "type": "feature",
+  "impact": "low",
+  "summary": "Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE privilege.",
+  "deadline": "",
+  "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-11-17-native-apps-iceberg-laf"
+ },
+ "history": [
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "AI pipeline report ready for Gate 1."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Regenerated with local glossary links."
+  },
+  {
+   "at": "2026-12-27T01:07:38+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

@@ -1,0 +1,1465 @@
+{
+ "updated_at": "2026-12-27T01:16:34+00:00",
+ "runs": [
+  {
+   "run_id": "2026-12-27-getting-your-mayor-s-permit",
+   "published_at": "2026-12-27T01:16:34+00:00",
+   "source_update": {
+    "id": "guide:mayors",
+    "slug": "mayors",
+    "title": "Getting your Mayor's Permit",
+    "summary": "Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.",
+    "description": "Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.",
+    "platform": "Business",
+    "category": "Business",
+    "agency": "LGU",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/mayors",
+    "read_minutes": 4,
+    "steps_count": 9
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Taxpayer or business owner",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Getting your Mayor's Permit",
+     "url": "/updates/2026-12-27-getting-your-mayor-s-permit/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-getting-your-mayor-s-permit/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Getting your Mayor's Permit",
+     "url": "/updates/2026-12-27-getting-your-mayor-s-permit/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-getting-your-mayor-s-permit/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Getting your Mayor's Permit",
+     "url": "/updates/2026-12-27-getting-your-mayor-s-permit/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-getting-your-mayor-s-permit/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Getting your Mayor's Permit” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
+     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "register-a-sole-proprietorship-business",
+      "name": "Register A Sole Proprietorship Business",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "register-a-business-name",
+      "name": "Register A Business Name",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "report-gross-monthly-sales-of-business-taxpayers",
+      "name": "Report Gross Monthly Sales of Business Taxpayers",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-business-name-certificate",
+      "name": "Request A Business Name Certificate",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:mayors",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-a-sole-proprietorship-business",
+      "term_name": "Register A Sole Proprietorship Business"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-a-business-name",
+      "term_name": "Register A Business Name"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "report-gross-monthly-sales-of-business-taxpayers",
+      "term_name": "Report Gross Monthly Sales of Business Taxpayers"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "register-a-sole-proprietorship-business",
+      "term_name": "Register A Sole Proprietorship Business"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-getting-your-mayor-s-permit"
+  },
+  {
+   "run_id": "2026-12-27-registering-a-sole-proprietorship-dti",
+   "published_at": "2026-12-27T01:16:33+00:00",
+   "source_update": {
+    "id": "guide:dti",
+    "slug": "dti",
+    "title": "Registering a sole proprietorship (DTI)",
+    "summary": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+    "description": "Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.",
+    "platform": "Business",
+    "category": "Business",
+    "agency": "DTI",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/dti",
+    "read_minutes": 3,
+    "steps_count": 9
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Business owner",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Registering a sole proprietorship (DTI)",
+     "url": "/updates/2026-12-27-registering-a-sole-proprietorship-dti/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-registering-a-sole-proprietorship-dti/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Registering a sole proprietorship (DTI)",
+     "url": "/updates/2026-12-27-registering-a-sole-proprietorship-dti/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-registering-a-sole-proprietorship-dti/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Registering a sole proprietorship (DTI)",
+     "url": "/updates/2026-12-27-registering-a-sole-proprietorship-dti/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-registering-a-sole-proprietorship-dti/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Registering a sole proprietorship (DTI)” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name.",
+     "Apply the guide to a Business owner scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "register-a-sole-proprietorship-business",
+      "name": "Register A Sole Proprietorship Business",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-business-name-certificate",
+      "name": "Request A Business Name Certificate",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "register-a-business-name",
+      "name": "Register A Business Name",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-for-renewal-of-business-name",
+      "name": "Request for Renewal of Business Name",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:dti",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-a-sole-proprietorship-business",
+      "term_name": "Register A Sole Proprietorship Business"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "request-a-business-name-certificate",
+      "term_name": "Request A Business Name Certificate"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-a-business-name",
+      "term_name": "Register A Business Name"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "register-a-sole-proprietorship-business",
+      "term_name": "Register A Sole Proprietorship Business"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-registering-a-sole-proprietorship-dti"
+  },
+  {
+   "run_id": "2026-12-27-pag-ibig-fund-membership",
+   "published_at": "2026-12-27T01:16:33+00:00",
+   "source_update": {
+    "id": "guide:pagibig",
+    "slug": "pagibig",
+    "title": "Pag-IBIG Fund Membership",
+    "summary": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+    "description": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
+    "platform": "Benefits",
+    "category": "Benefits",
+    "agency": "PAG-IBIG",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/pagibig",
+    "read_minutes": 3,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Pag-IBIG member",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Pag-IBIG Fund Membership",
+     "url": "/updates/2026-12-27-pag-ibig-fund-membership/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-pag-ibig-fund-membership/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Pag-IBIG Fund Membership",
+     "url": "/updates/2026-12-27-pag-ibig-fund-membership/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-pag-ibig-fund-membership/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Pag-IBIG Fund Membership",
+     "url": "/updates/2026-12-27-pag-ibig-fund-membership/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-pag-ibig-fund-membership/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+     "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "register-your-pag-ibig-members-information",
+      "name": "Register Your Pag-IBIG Member's Information",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
+      "name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
+      "name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "pay-pag-ibig-regular-savings-mandatory-contribution-online",
+      "name": "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:pagibig",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-your-pag-ibig-members-information",
+      "term_name": "Register Your Pag-IBIG Member's Information"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
+      "term_name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
+      "term_name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "register-your-pag-ibig-members-information",
+      "term_name": "Register Your Pag-IBIG Member's Information"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-pag-ibig-fund-membership"
+  },
+  {
+   "run_id": "2026-12-27-claiming-your-sss-pension",
+   "published_at": "2026-12-27T01:16:33+00:00",
+   "source_update": {
+    "id": "guide:sss-claim",
+    "slug": "sss-claim",
+    "title": "Claiming your SSS pension",
+    "summary": "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
+    "description": "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
+    "platform": "Benefits",
+    "category": "Benefits",
+    "agency": "SSS",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/sss-claim",
+    "read_minutes": 4,
+    "steps_count": 11
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "SSS member",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Claiming your SSS pension",
+     "url": "/updates/2026-12-27-claiming-your-sss-pension/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-claiming-your-sss-pension/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Claiming your SSS pension",
+     "url": "/updates/2026-12-27-claiming-your-sss-pension/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-claiming-your-sss-pension/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Claiming your SSS pension",
+     "url": "/updates/2026-12-27-claiming-your-sss-pension/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-claiming-your-sss-pension/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Claiming your SSS pension” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
+     "Apply the guide to a SSS member scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "calculate-possible-retirement-benefit-with-sss",
+      "name": "Calculate Possible Retirement Benefit With SSS",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "update-sss-information",
+      "name": "Update SSS Information",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "get-a-mysss-card",
+      "name": "Get A Mysss Card",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "social-security-system",
+      "name": "Social Security System",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:sss-claim",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "calculate-possible-retirement-benefit-with-sss",
+      "term_name": "Calculate Possible Retirement Benefit With SSS"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "update-sss-information",
+      "term_name": "Update SSS Information"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "get-a-mysss-card",
+      "term_name": "Get A Mysss Card"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "calculate-possible-retirement-benefit-with-sss",
+      "term_name": "Calculate Possible Retirement Benefit With SSS"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-claiming-your-sss-pension"
+  },
+  {
+   "run_id": "2026-12-27-philhealth-member-registration",
+   "published_at": "2026-12-27T01:16:32+00:00",
+   "source_update": {
+    "id": "guide:philhealth",
+    "slug": "philhealth",
+    "title": "PhilHealth Member Registration",
+    "summary": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
+    "description": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
+    "platform": "Health",
+    "category": "Health",
+    "agency": "PHILHEALTH",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/philhealth",
+    "read_minutes": 3,
+    "steps_count": 10
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "PhilHealth member",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "PhilHealth Member Registration",
+     "url": "/updates/2026-12-27-philhealth-member-registration/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-philhealth-member-registration/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — PhilHealth Member Registration",
+     "url": "/updates/2026-12-27-philhealth-member-registration/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-philhealth-member-registration/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — PhilHealth Member Registration",
+     "url": "/updates/2026-12-27-philhealth-member-registration/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-philhealth-member-registration/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
+     "Apply the guide to a PhilHealth member scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "philippine-health-insurance-corporation",
+      "name": "Philippine Health Insurance Corporation",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "report-philhealth-premium-contributions-of-your-employees",
+      "name": "Report Philhealth Premium Contributions of Your Employees",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "locate-philhealth-accredited-health-care-institutions",
+      "name": "Locate Philhealth Accredited Health Care Institutions",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "check-patients-philhealth-eligibility-status-upon-admission",
+      "name": "Check Patient's Philhealth Eligibility Status Upon Admission",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:philhealth",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "philippine-health-insurance-corporation",
+      "term_name": "Philippine Health Insurance Corporation"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "report-philhealth-premium-contributions-of-your-employees",
+      "term_name": "Report Philhealth Premium Contributions of Your Employees"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "locate-philhealth-accredited-health-care-institutions",
+      "term_name": "Locate Philhealth Accredited Health Care Institutions"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "philippine-health-insurance-corporation",
+      "term_name": "Philippine Health Insurance Corporation"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-philhealth-member-registration"
+  },
+  {
+   "run_id": "2026-12-27-renewing-your-driver-s-license",
+   "published_at": "2026-12-27T01:16:32+00:00",
+   "source_update": {
+    "id": "guide:drivers",
+    "slug": "drivers",
+    "title": "Renewing your driver's license",
+    "summary": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+    "description": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
+    "platform": "Travel & ID",
+    "category": "Travel & ID",
+    "agency": "LTO",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/drivers",
+    "read_minutes": 3,
+    "steps_count": 6
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Licensed driver",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Renewing your driver's license",
+     "url": "/updates/2026-12-27-renewing-your-driver-s-license/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-renewing-your-driver-s-license/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Renewing your driver's license",
+     "url": "/updates/2026-12-27-renewing-your-driver-s-license/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-renewing-your-driver-s-license/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Renewing your driver's license",
+     "url": "/updates/2026-12-27-renewing-your-driver-s-license/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-renewing-your-driver-s-license/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+     "Apply the guide to a Licensed driver scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "renew-your-drivers-license",
+      "name": "Renew Your Driver's License",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "get-a-drivers-license",
+      "name": "Get A Driver's License",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "foreign-license-conversion-philippines",
+      "name": "Foreign Driver's License Conversion",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "check-if-one-has-committed-a-traffic-violation",
+      "name": "Check If One Has Committed A Traffic Violation",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:drivers",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "renew-your-drivers-license",
+      "term_name": "Renew Your Driver's License"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "get-a-drivers-license",
+      "term_name": "Get A Driver's License"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "foreign-license-conversion-philippines",
+      "term_name": "Foreign Driver's License Conversion"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "renew-your-drivers-license",
+      "term_name": "Renew Your Driver's License"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-renewing-your-driver-s-license"
+  },
+  {
+   "run_id": "2026-12-27-requesting-a-psa-birth-certificate",
+   "published_at": "2026-12-27T01:16:32+00:00",
+   "source_update": {
+    "id": "guide:psa",
+    "slug": "psa",
+    "title": "Requesting a PSA Birth Certificate",
+    "summary": "Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.",
+    "description": "Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.",
+    "platform": "Civil Registry",
+    "category": "Civil Registry",
+    "agency": "PSA",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/psa",
+    "read_minutes": 3,
+    "steps_count": 10
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Taxpayer or business owner",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Requesting a PSA Birth Certificate",
+     "url": "/updates/2026-12-27-requesting-a-psa-birth-certificate/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-requesting-a-psa-birth-certificate/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Requesting a PSA Birth Certificate",
+     "url": "/updates/2026-12-27-requesting-a-psa-birth-certificate/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-requesting-a-psa-birth-certificate/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Requesting a PSA Birth Certificate",
+     "url": "/updates/2026-12-27-requesting-a-psa-birth-certificate/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-requesting-a-psa-birth-certificate/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Requesting a PSA Birth Certificate” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
+     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "request-a-birth-certificate-via-psa-serbilis",
+      "name": "Request A Birth Certificate Via PSA Serbilis",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-birth-certificate-via-psahelplineph",
+      "name": "Request A Birth Certificate Via Psahelpline.ph",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
+      "name": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-marriage-certificate-via-psahelplineph",
+      "name": "Request A Marriage Certificate Via Psahelpline.ph",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:psa",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "request-a-birth-certificate-via-psa-serbilis",
+      "term_name": "Request A Birth Certificate Via PSA Serbilis"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "request-a-birth-certificate-via-psahelplineph",
+      "term_name": "Request A Birth Certificate Via Psahelpline.ph"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
+      "term_name": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "request-a-birth-certificate-via-psa-serbilis",
+      "term_name": "Request A Birth Certificate Via PSA Serbilis"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-requesting-a-psa-birth-certificate"
+  },
+  {
+   "run_id": "2026-12-27-getting-your-tin-for-the-first-time",
+   "published_at": "2026-12-27T01:16:32+00:00",
+   "source_update": {
+    "id": "guide:tin",
+    "slug": "tin",
+    "title": "Getting your TIN for the first time",
+    "summary": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+    "description": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
+    "platform": "Taxes",
+    "category": "Taxes",
+    "agency": "BIR",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/tin",
+    "read_minutes": 5,
+    "steps_count": 16
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Taxpayer or business owner",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Getting your TIN for the first time",
+     "url": "/updates/2026-12-27-getting-your-tin-for-the-first-time/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-getting-your-tin-for-the-first-time/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Getting your TIN for the first time",
+     "url": "/updates/2026-12-27-getting-your-tin-for-the-first-time/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-getting-your-tin-for-the-first-time/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Getting your TIN for the first time",
+     "url": "/updates/2026-12-27-getting-your-tin-for-the-first-time/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-getting-your-tin-for-the-first-time/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "register-for-a-taxpayer-identification-number-tin",
+      "name": "Register for A Taxpayer Identification Number (TIN)",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "file-tax-returns-and-pay-taxes-online",
+      "name": "File Tax Returns and Pay Taxes Online",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "apply-for-bir-tax-clearance-certificate",
+      "name": "Apply for BIR Tax Clearance Certificate",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "bureau-of-internal-revenue",
+      "name": "Bureau of Internal Revenue",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:tin",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "register-for-a-taxpayer-identification-number-tin",
+      "term_name": "Register for A Taxpayer Identification Number (TIN)"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "file-tax-returns-and-pay-taxes-online",
+      "term_name": "File Tax Returns and Pay Taxes Online"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "apply-for-bir-tax-clearance-certificate",
+      "term_name": "Apply for BIR Tax Clearance Certificate"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "register-for-a-taxpayer-identification-number-tin",
+      "term_name": "Register for A Taxpayer Identification Number (TIN)"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-getting-your-tin-for-the-first-time"
+  },
+  {
+   "run_id": "2026-12-27-apply-for-nbi-clearance-online",
+   "published_at": "2026-12-27T01:16:31+00:00",
+   "source_update": {
+    "id": "guide:nbi",
+    "slug": "nbi",
+    "title": "Apply for NBI Clearance online",
+    "summary": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+    "description": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
+    "platform": "Travel & ID",
+    "category": "Travel & ID",
+    "agency": "NBI",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/nbi",
+    "read_minutes": 3,
+    "steps_count": 10
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "Clearance applicant",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Apply for NBI Clearance online",
+     "url": "/updates/2026-12-27-apply-for-nbi-clearance-online/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-apply-for-nbi-clearance-online/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Apply for NBI Clearance online",
+     "url": "/updates/2026-12-27-apply-for-nbi-clearance-online/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-apply-for-nbi-clearance-online/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Apply for NBI Clearance online",
+     "url": "/updates/2026-12-27-apply-for-nbi-clearance-online/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-apply-for-nbi-clearance-online/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
+     "Apply the guide to a Clearance applicant scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "apply-for-nbi-multipurpose-clearance",
+      "name": "Apply for NBI Multipurpose Clearance",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "renew-nbi-multipurpose-clearance",
+      "name": "Renew NBI Multipurpose Clearance",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "get-a-mysss-card",
+      "name": "Get A Mysss Card",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "request-a-birth-certificate-via-psa-serbilis",
+      "name": "Request A Birth Certificate Via PSA Serbilis",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:nbi",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "apply-for-nbi-multipurpose-clearance",
+      "term_name": "Apply for NBI Multipurpose Clearance"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "renew-nbi-multipurpose-clearance",
+      "term_name": "Renew NBI Multipurpose Clearance"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "get-a-mysss-card",
+      "term_name": "Get A Mysss Card"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "apply-for-nbi-multipurpose-clearance",
+      "term_name": "Apply for NBI Multipurpose Clearance"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-apply-for-nbi-clearance-online"
+  },
+  {
+   "run_id": "2026-12-27-getting-a-philippine-passport",
+   "published_at": "2026-12-27T01:16:31+00:00",
+   "source_update": {
+    "id": "guide:passport",
+    "slug": "passport",
+    "title": "Getting a Philippine passport",
+    "summary": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+    "description": "Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.",
+    "platform": "Travel & ID",
+    "category": "Travel & ID",
+    "agency": "DFA",
+    "date": "2026-10-09",
+    "type": "How-to guide",
+    "impact": "reference",
+    "url": "https://bettergov.ph/guides/passport",
+    "read_minutes": 5,
+    "steps_count": 10
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "How-to guide",
+    "persona": "First-time or renewing applicant",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Getting a Philippine passport",
+     "url": "/updates/2026-12-27-getting-a-philippine-passport/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-getting-a-philippine-passport/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Getting a Philippine passport",
+     "url": "/updates/2026-12-27-getting-a-philippine-passport/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-getting-a-philippine-passport/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Getting a Philippine passport",
+     "url": "/updates/2026-12-27-getting-a-philippine-passport/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-getting-a-philippine-passport/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Getting a Philippine passport” guide covers, who it is for, and what it costs.",
+     "Identify 3 key services or agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.",
+     "Apply the guide to a First-time or renewing applicant scenario by naming the right next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "schedule-passport-application-appointment",
+      "name": "Schedule Passport Application Appointment",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "apply-travel-clearance-for-minors",
+      "name": "Apply Travel Clearance for Minors",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "department-of-foreign-affairs",
+      "name": "Department of Foreign Affairs",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "apply-for-recognition-as-filipino-citizen",
+      "name": "Apply for Recognition as Filipino Citizen",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:passport",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "schedule-passport-application-appointment",
+      "term_name": "Schedule Passport Application Appointment"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "apply-travel-clearance-for-minors",
+      "term_name": "Apply Travel Clearance for Minors"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "department-of-foreign-affairs",
+      "term_name": "Department of Foreign Affairs"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "schedule-passport-application-appointment",
+      "term_name": "Schedule Passport Application Appointment"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-getting-a-philippine-passport"
+  }
+ ]
+}

@@ -1,0 +1,242 @@
+{
+ "id": "draft-report-2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha",
+ "run_id": "2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T01:07:38+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout/card metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/writing-guide.md",
+   "title": "Suger Intelligence — Writing Guide",
+   "sha256": "19dfe28e7d38f9895f452a71e97a5f744a1dce7672083a6fb9cfe4859c07051d"
+  },
+  "ux_outline": {
+   "path": "cloud-marketplace-news-universal-guide/contexts/ux-outline.md",
+   "title": "UX Outline — CS Newsletter",
+   "sha256": "b6e54ff62dedd0fd18fb345d15c74ebf7fb00c5d5f1aa1da534c5cfa28d6b62f"
+  }
+ },
+ "trigger": {
+  "vault_id": "update:snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+  "id": "snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+  "title": "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+  "source_title": "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+  "platform": "Snowflake",
+  "date": "2026-11-17",
+  "type": "feature",
+  "impact": "low",
+  "summary": "Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE privilege.",
+  "deadline": "",
+  "url": "https://docs.snowflake.com/en/release-notes/2026/other/2026-11-17-native-apps-iceberg-laf"
+ },
+ "samples": {
+  "objectives": [
+   "Describe what changed in the Snowflake update from 2026-11-17 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: Cortex Agents and MCP Servers — Snowflake, Limited Trial Listing — Snowflake, Snowflake Marketplace — Snowflake.",
+   "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
+  ],
+  "instructional_material_lead": "This update matters to Sales Operations & Biz Tech teams working in Snowflake. Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE privilege.",
+  "practice_task": "You are supporting a Sales Operations & Biz Tech teammate on Snowflake. They forward the 2026-11-17 update and ask what changed and what your team should check first. Answer in your own words, then compare with “What changed for you” and confirm details in the source update.",
+  "learning_path_steps": [
+   "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+   "Cortex Agents and MCP Servers — Snowflake",
+   "Limited Trial Listing — Snowflake",
+   "Snowflake Marketplace — Snowflake",
+   "Marketplace Capacity Drawdown (MCD) — Snowflake"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "A Sales Operations & Biz Tech teammate asks what changed in the Snowflake update from 2026-11-17. Which summary matches the source update?",
+   "options": [
+    "Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE…",
+    "Today, AWS announces that AWS partners who operate multiple legal entities can publish a product listing once in their primary account and enable their local subsidiaries to sell it through direct private offers — eliminating the need to…",
+    "Apache Iceberg is now a standard open table format for AWS lakehouses, and because that data feeds AI pipelines and financial reporting, it needs stronger protection.",
+    "Amazon S3, including S3 Tables and S3 Vectors, is now available on the Vercel Marketplace and v0 by Vercel."
+   ],
+   "answer": "Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE…",
+   "explanation": "The source update says: “Providers can enable Cross-Cloud Auto-Fulfillment for a Snowflake Native App listing that shares Apache Iceberg™ tables when every Iceberg table the app exposes can be auto-fulfilled, including tables reached through the REFERENCE_USAGE privilege.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 30-day follow-up: ask the learner what changed in their workflow."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 6,
+   "estimated_minutes": 18
+  },
+  "objectives": [
+   "Describe what changed in the Snowflake update from 2026-11-17 in one or two sentences.",
+   "Identify 3 key concepts connected to the update: Cortex Agents and MCP Servers — Snowflake, Limited Trial Listing — Snowflake, Snowflake Marketplace — Snowflake.",
+   "Apply the update to a Sales Operations & Biz Tech scenario by choosing the right concept and next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "update:snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+    "name": "Cross-Cloud Auto-Fulfillment for Native Apps that share Iceberg tables",
+    "is_update": true,
+    "grounded": true
+   },
+   {
+    "slug": "cortex-agents-and-mcp-servers-—-snowflake",
+    "name": "Cortex Agents and MCP Servers — Snowflake",
+    "is_update": false,
+    "grounded": false
+   },
+   {
+    "slug": "limited-trial-listing-—-snowflake",
+    "name": "Limited Trial Listing — Snowflake",
+    "is_update": false,
+    "grounded": false
+   },
+   {
+    "slug": "snowflake-marketplace-—-snowflake",
+    "name": "Snowflake Marketplace — Snowflake",
+    "is_update": false,
+    "grounded": false
+   },
+   {
+    "slug": "marketplace-capacity-drawdown-mcd-—-snowflake",
+    "name": "Marketplace Capacity Drawdown (MCD) — Snowflake",
+    "is_update": false,
+    "grounded": false
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "update:snowflake-2026-11-17-cross-cloud-auto-fulfillment-for-native-apps-that-",
+    "term_name": "Source update"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "cortex-agents-and-mcp-servers-—-snowflake",
+    "term_name": "Cortex Agents and MCP Servers — Snowflake"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "limited-trial-listing-—-snowflake",
+    "term_name": "Limited Trial Listing — Snowflake"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "snowflake-marketplace-—-snowflake",
+    "term_name": "Snowflake Marketplace — Snowflake"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "cortex-agents-and-mcp-servers-—-snowflake",
+    "term_name": "Cortex Agents and MCP Servers — Snowflake"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "UX card metadata present (domain, type, status, timestamp, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path terms grounded in the update",
+   "status": "manual"
+  },
+  {
+   "item": "Learning path is generated per update, not reused from existing LMS lessons",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha/instructional-material/index.md",
+  "content/updates/2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha/learning-path/index.md",
+  "content/updates/2026-12-27-cross-cloud-auto-fulfillment-for-native-apps-tha/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material, learning path, and quiz sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T01:07:38+00:00",
+  "note": "Regenerated with local glossary links."
+ }
+}

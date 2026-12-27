@@ -1,0 +1,291 @@
+{
+ "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
+ "generated_at": "2026-12-27T02:19:04+00:00",
+ "status": "published",
+ "source_update": {
+  "id": "guide:keep-the-test-when-you-change-the-agent",
+  "slug": "keep-the-test-when-you-change-the-agent",
+  "title": "Keep the Test When You Change the Agent",
+  "summary": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+  "description": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+  "platform": "AI Agents",
+  "category": "AI Agents",
+  "agency": "daily.dev",
+  "date": "2026-09-29",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "AI engineer",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "status_label": "CURRENT",
+ "relevancy": {
+  "score": 5,
+  "max": 8,
+  "dots": "●●●○○"
+ },
+ "objectives": [
+  "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+  "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
+  "Apply the guide to a AI engineer scenario by naming the right next step."
+ ],
+ "persona_action": "Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
+ "deadline": null,
+ "practice_task": "You are helping a AI engineer prepare for “Keep the Test When You Change the Agent”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "Keep the Test When You Change the Agent",
+   "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — Keep the Test When You Change the Agent",
+   "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — Keep the Test When You Change the Agent",
+   "url": "/updates/2026-12-27-keep-the-test-when-you-change-the-agent/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-keep-the-test-when-you-change-the-agent/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
+   "Apply the guide to a AI engineer scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "ai-agents",
+    "name": "AI Agents",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "testing",
+    "name": "Software Testing",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "evals",
+    "name": "AI Evals",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "developer-tools",
+    "name": "Developer Tools",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "ai-agents",
+    "term_name": "AI Agents"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "testing",
+    "term_name": "Software Testing"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "evals",
+    "term_name": "AI Evals"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "ai-agents",
+    "term_name": "AI Agents"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
+   "answer_index": 3,
+   "explanation": "The source guide says: “As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "AI Agents",
+   "answer_index": 0,
+   "explanation": "AI Agents: AI systems that plan and use tools to complete tasks, often with a language model at the center. [Glossary reference](/glossary/ai-agents/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Software Testing",
+   "answer_index": 3,
+   "explanation": "Software Testing: Checking software behavior with repeatable cases so changes do not silently break what works. [Glossary reference](/glossary/testing/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "AI Evals",
+   "answer_index": 2,
+   "explanation": "AI Evals: Repeatable tests and scores used to measure whether an AI feature or agent is reliable. [Glossary reference](/glossary/evals/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "AI Agents",
+    "Software Testing",
+    "AI Evals",
+    "Developer Tools"
+   ],
+   "answer_index": null,
+   "explanation": "The learning path orders them as: AI Agents → Software Testing → AI Evals → Developer Tools.",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T02:19:04+00:00"
+}

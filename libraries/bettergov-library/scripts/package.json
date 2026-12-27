@@ -1,0 +1,8 @@
+{
+  "name": "bettergov-library-refresh",
+  "private": true,
+  "description": "Playwright renderer for bettergov.ph guides",
+  "dependencies": {
+    "playwright": "^1.65.1"
+  }
+}

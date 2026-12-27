@@ -1,0 +1,291 @@
+{
+ "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
+ "generated_at": "2026-12-27T02:19:06+00:00",
+ "status": "published",
+ "source_update": {
+  "id": "guide:dashboard-maps-without-the-api-key-headache",
+  "slug": "dashboard-maps-without-the-api-key-headache",
+  "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+  "summary": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+  "description": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-09-28",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
+  "read_minutes": 1,
+  "steps_count": 6
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "writing_plan": {
+  "content_type": "How-to guide",
+  "persona": "Frontend developer",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "status_label": "CURRENT",
+ "relevancy": {
+  "score": 5,
+  "max": 8,
+  "dots": "●●●○○"
+ },
+ "objectives": [
+  "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.",
+  "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
+  "Apply the guide to a Frontend developer scenario by naming the right next step."
+ ],
+ "persona_action": "Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
+ "deadline": null,
+ "practice_task": "You are helping a Frontend developer prepare for “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+   "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+   "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — Dashboard maps without the API key headache: 74 shadcn-style Vue examples",
+   "url": "/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.",
+   "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
+   "Apply the guide to a Frontend developer scenario by naming the right next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "vuejs",
+    "name": "Vue.js",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "nuxt",
+    "name": "Nuxt",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "shadcn",
+    "name": "shadcn/ui",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "webdev",
+    "name": "Web Development",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "vuejs",
+    "term_name": "Vue.js"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "nuxt",
+    "term_name": "Nuxt"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "shadcn",
+    "term_name": "shadcn/ui"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "vuejs",
+    "term_name": "Vue.js"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…",
+   "answer_index": 1,
+   "explanation": "The source guide says: “A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Vue.js",
+   "answer_index": 0,
+   "explanation": "Vue.js: A JavaScript framework for building user interfaces with reactive components and templates. [Glossary reference](/glossary/vuejs/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Nuxt",
+   "answer_index": 2,
+   "explanation": "Nuxt: A framework for building Vue applications with routing, rendering, and server helpers. [Glossary reference](/glossary/nuxt/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "shadcn/ui",
+   "answer_index": 2,
+   "explanation": "shadcn/ui: Copy-in UI components built with accessible primitives that you own and style in your app. [Glossary reference](/glossary/shadcn/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "Vue.js",
+    "Nuxt",
+    "shadcn/ui",
+    "Web Development"
+   ],
+   "answer_index": null,
+   "explanation": "The learning path orders them as: Vue.js → Nuxt → shadcn/ui → Web Development.",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, relevancy)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T02:19:06+00:00"
+}

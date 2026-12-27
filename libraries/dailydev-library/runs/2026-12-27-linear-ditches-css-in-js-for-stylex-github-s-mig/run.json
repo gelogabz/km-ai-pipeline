@@ -1,0 +1,64 @@
+{
+ "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
+ "created_at": "2026-12-27T02:19:05+00:00",
+ "updated_at": "2026-12-27T02:19:05+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:linear-ditches-css-in-js",
+  "slug": "linear-ditches-css-in-js",
+  "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
+  "summary": "CSS-in-JS is having a rough day.",
+  "description": "CSS-in-JS is having a rough day.",
+  "platform": "Web Development",
+  "category": "Web Development",
+  "agency": "daily.dev",
+  "date": "2026-10-01",
+  "type": "How-to guide",
+  "impact": "reference",
+  "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
+  "read_minutes": 3,
+  "steps_count": 6
+ },
+ "history": [
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Approved for Daily.dev library demo."
+  },
+  {
+   "at": "2026-12-27T02:19:05+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T02:19:05+00:00",
+  "note": "Approved for Daily.dev library demo."
+ }
+}

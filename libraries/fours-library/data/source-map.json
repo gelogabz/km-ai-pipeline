@@ -1,0 +1,23 @@
+{
+ "generated_at": "2026-12-27T02:33:54+00:00",
+ "vault_units": 2932,
+ "counts_by_kind": {
+  "link": 43,
+  "path": 21,
+  "term": 507,
+  "update": 2130,
+  "walkthrough": 231
+ },
+ "sources": [
+  {
+   "path": "/Users/gelo/web-projects/marketplaceglossary-prototype-gelobaring",
+   "type": "glossary snapshot (terms, learning paths, walkthroughs, what's new, links)",
+   "snapshot_sha256": "ad8bdd336525055d702bab40ec935ee540b77f881d5478be5fab1d114dad35da",
+   "last_updated": "2026-12-26T22:33:10.413Z"
+  }
+ ],
+ "references": {
+  "topic_discovery": "marketplaceglossary-prototype-gelobaring/contexts/topic-discovery.md",
+  "whats_new_fetcher": "marketplaceglossary-prototype-gelobaring/scripts/fetch-whats-new.js"
+ }
+}

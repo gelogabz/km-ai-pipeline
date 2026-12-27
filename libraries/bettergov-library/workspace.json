@@ -1,0 +1,81 @@
+{
+  "name": "bettergov-ph",
+  "source_snapshot": "../bootdev-projs/ai-bot/data",
+  "site_title": "KM AI Pipeline — BetterGov Library",
+  "topic_concepts": {
+    "passport": [
+      "schedule-passport-application-appointment",
+      "apply-travel-clearance-for-minors",
+      "department-of-foreign-affairs",
+      "apply-for-recognition-as-filipino-citizen"
+    ],
+    "nbi": [
+      "apply-for-nbi-multipurpose-clearance",
+      "renew-nbi-multipurpose-clearance",
+      "get-a-mysss-card",
+      "request-a-birth-certificate-via-psa-serbilis"
+    ],
+    "tin": [
+      "register-for-a-taxpayer-identification-number-tin",
+      "file-tax-returns-and-pay-taxes-online",
+      "apply-for-bir-tax-clearance-certificate",
+      "bureau-of-internal-revenue"
+    ],
+    "psa": [
+      "request-a-birth-certificate-via-psa-serbilis",
+      "request-a-birth-certificate-via-psahelplineph",
+      "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
+      "request-a-marriage-certificate-via-psahelplineph"
+    ],
+    "drivers": [
+      "renew-your-drivers-license",
+      "get-a-drivers-license",
+      "foreign-license-conversion-philippines",
+      "check-if-one-has-committed-a-traffic-violation"
+    ],
+    "philhealth": [
+      "philippine-health-insurance-corporation",
+      "report-philhealth-premium-contributions-of-your-employees",
+      "locate-philhealth-accredited-health-care-institutions",
+      "check-patients-philhealth-eligibility-status-upon-admission"
+    ],
+    "sss-claim": [
+      "calculate-possible-retirement-benefit-with-sss",
+      "update-sss-information",
+      "get-a-mysss-card",
+      "social-security-system"
+    ],
+    "pagibig": [
+      "register-your-pag-ibig-members-information",
+      "submit-your-pag-ibig-monthly-remittance-esrs-online",
+      "pay-pag-ibig-mp2-savings-voluntary-savings-online",
+      "pay-pag-ibig-regular-savings-mandatory-contribution-online"
+    ],
+    "dti": [
+      "register-a-sole-proprietorship-business",
+      "request-a-business-name-certificate",
+      "register-a-business-name",
+      "request-for-renewal-of-business-name"
+    ],
+    "mayors": [
+      "register-a-sole-proprietorship-business",
+      "register-a-business-name",
+      "report-gross-monthly-sales-of-business-taxpayers",
+      "request-a-business-name-certificate"
+    ]
+  },
+  "tag": "BetterGov library",
+  "tagline": "Reviewed guides for Philippine public services",
+  "copy": {
+    "items": "guides",
+    "item": "guide",
+    "latest_label": "Latest guides",
+    "rail_label": "In this guide",
+    "source_label": "Source guide",
+    "source_desc": "What this guide covers and why it matters.",
+    "part_desc": "Open this part of the guide.",
+    "filter_aria": "Filter guides by category",
+    "categories": "categories"
+  },
+  "chat_port": 8001
+}

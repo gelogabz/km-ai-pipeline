@@ -6,6 +6,10 @@ on:
     - cron: "0 6 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: refresh-libraries
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -13,6 +17,7 @@ jobs:
       contents: write
     strategy:
       fail-fast: false
+      max-parallel: 1
       matrix:
         include:
           - library: bettergov-library
@@ -67,4 +72,5 @@ jobs:
           git config user.email "github-actions[bot]@users.noreply.github.com"
           git add ${{ matrix.paths }}
           git diff --staged --quiet || \
-            (git commit -m "chore: refresh ${{ matrix.library }} snapshot [skip ci]" && git push)
+            (git commit -m "chore: refresh ${{ matrix.library }} snapshot [skip ci]" && \
+             git pull --rebase origin main && git push)

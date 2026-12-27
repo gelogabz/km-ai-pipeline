@@ -6,7 +6,6 @@ One repo for generating and running source-grounded libraries. Each library inge
 
 ## Current shape
 
-- `libraries/fours-library/` is the marketplace library over the Suger glossary snapshot.
 - `libraries/bettergov-library/` is the public-services library over the ai-bot bettergov.ph snapshot.
 - `libraries/dailydev-library/` is the web development and AI agents library over daily.dev public posts.
 - `main/` is the generator. `main/generate.py` copies the boilerplate, writes `source.json` and `workspace.json`, and runs ingest. Code in `main/` is the starting point for new libraries.
@@ -25,7 +24,7 @@ One repo for generating and running source-grounded libraries. Each library inge
 
 ## Next steps
 
-1. Move the Fours and BetterGov raw-source parsers behind a common source adapter shape so `main/` can generate from raw snapshots without per-library ingest edits.
+1. Move the existing raw-source parsers behind a common source adapter shape so `main/` can generate from raw snapshots without per-library ingest edits.
 2. Add an optional LLM prose pass behind the same schema, citation, and Gate 2 checks.
 3. Re-audit one run from each library after the prose pass and add manual review notes where extractive text still drifts.
 4. Add a second generated sample library with a different domain to test the generator beyond public services.

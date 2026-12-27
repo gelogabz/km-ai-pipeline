@@ -92,7 +92,7 @@
 .chat-actions { display: flex; align-items: center; gap: 0.3rem; flex-shrink: 0; }
 .chat-model {
   min-height: 44px;
-  max-width: 132px;
+  max-width: min(190px, 44vw);
   padding: 0.25rem 0.4rem;
   border: 1px solid var(--chat-rule-strong);
   border-radius: 0;

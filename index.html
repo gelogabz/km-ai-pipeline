@@ -129,7 +129,7 @@
       .shelf {
         position: relative;
         display: grid;
-        grid-template-columns: repeat(3, minmax(0, 1fr));
+        grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
         gap: clamp(1rem, 2.5vw, 1.8rem);
         align-items: end;
         padding: 0.5rem 0.5rem 1.5rem;
@@ -216,7 +216,6 @@
       }
       .book-cta svg { width: 15px; height: 15px; }
 
-      .book--fours { --book-accent: #00614f; }
       .book--bettergov { --book-accent: #00493a; }
       .book--dailydev { --book-accent: #1d3a30; }
 
@@ -280,14 +279,15 @@
 
       <div class="shelf-label">
         <h2>Published libraries</h2>
-        <span>3 libraries · 30 published topics</span>
+        <span>2 libraries · 20 published topics</span>
       </div>
 
       <section class="bookcase" aria-label="Published libraries">
         <div class="shelf">
-          <a class="book book--fours" href="libraries/fours-library/site/">
-            <p class="book-kicker">Fours / Suger marketplace</p>
-            <h2>Fours Library</h2>
+          <!-- Temporarily hidden for portfolio anonymization.
+          <a class="book book--marketplace" href="libraries/marketplace-library/site/">
+            <p class="book-kicker">Marketplace library</p>
+            <h2>Marketplace Library</h2>
             <p>
               Marketplace updates turned into lessons, learning paths, and knowledge checks. Local
               glossary for the concepts each update uses.
@@ -302,6 +302,7 @@
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6" /></svg>
             </span>
           </a>
+          -->
 
           <a class="book book--bettergov" href="libraries/bettergov-library/site/">
             <p class="book-kicker">BetterGov.ph</p>
@@ -343,8 +344,7 @@
       </section>
 
       <footer class="colophon">
-        <p>Built from approved Markdown products. Each library folder deploys on its own.</p>
-        <p><a href="SITE-DETAILS.md">Site details</a> · <a href="contexts/features.md">Change log</a></p>
+        <p>Made by Gelo Baring</p>
       </footer>
     </main>
   </body>

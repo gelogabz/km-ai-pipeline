@@ -19,7 +19,6 @@ km-ai-pipeline-proj/
     examples/sample-source.json
     tests/test_generate.py
   libraries/
-    fours-library/           Suger/Fours marketplace library
     bettergov-library/       bettergov.ph library
     dailydev-library/        daily.dev web development and AI agents library
 ```
@@ -109,14 +108,13 @@ Unit kinds by library:
 
 | Library | Kinds | Vault units |
 |---|---|---|
-| `fours-library` | term, path, walkthrough, update, link | 2,932 (507 terms, 21 paths, 231 walkthroughs, 2,130 updates, 43 links) |
 | `bettergov-library` | guide, guide-section, service, office, agency | 1,158 (19 guides, 139 guide sections, 190 services, 320 offices, 490 agency websites) |
 | `dailydev-library` | guide, guide-section, concept | 10 posts, 57 guide sections, 31 concepts |
 | Generated from `main/` | guide, guide-section, concept | Depends on `source.json` |
 
 `data/published-vault.jsonl` holds searchable sections from published instructional material and learning paths. `bot/corpus.py` merges the base vault and the published vault.
 
-Local glossary pages are rebuilt at publish time under `content/glossary/`. Only concepts used by published runs get a page. Each page shows metadata, definition, and the topics where it appears. Links in learner content point to `/glossary/<slug>/`, never to the undeployed Fours glossary prototype.
+Local glossary pages are rebuilt at publish time under `content/glossary/`. Only concepts used by published runs get a page. Each page shows metadata, definition, and the topics where it appears. Links in learner content point to `/glossary/<slug>/`, never to an undeployed external glossary.
 
 ## Source adapters
 
@@ -124,7 +122,6 @@ Each source has its own ingest adapter. The pipeline flow and site code work fro
 
 | Library | Source | Ingest behavior |
 |---|---|---|
-| `fours-library` | `data/snapshots/glossary.json` (fallback: `marketplaceglossary-prototype-gelobaring/data/`) | Reads Suger glossary terms, learning paths, walkthroughs, What's New updates, and links. Local `style/` holds writing and UX rules. No LMS ingestion. |
 | `bettergov-library` | `data/snapshots/services.json` and `guides.json` (fallback: `bootdev-projs/ai-bot/data/`) | Parses guide metadata and sections, splits guides into section units, and normalizes directory records into services, offices, and agencies. |
 | `dailydev-library` | `source.json` refreshed from daily.dev public sitemaps and markdown post pages | Keeps only posts tagged in web development or AI agent topics, balances 5 web and 5 AI posts by default, and builds guide, section, and concept units. |
 | Generated from `main/` | Library `source.json` | Builds guide, guide-section, and concept units directly from the normalized spec. |
@@ -222,7 +219,7 @@ State lives on disk as Markdown, JSON, and JSONL. No database, auth layer, sched
 
 Publishing stages the site build in `.site-next/` and swaps it into `site/` only after a successful build; the published manifest is written after the swap. Sitegen emits relative links for `/` builds, so a library site works from any subpath, including the GitHub Pages bookshelf at the repo root.
 
-`index.html` at the repo root is a standalone bookshelf page linking `libraries/fours-library/site/`, `libraries/bettergov-library/site/`, and `libraries/dailydev-library/site/`.
+`index.html` at the repo root is a standalone bookshelf page linking the published libraries (`bettergov-library` and `dailydev-library` in the public snapshot).
 
 `.github/workflows/refresh-libraries.yml` runs daily at 06:00 UTC and on manual dispatch. It refreshes each library snapshot, rebuilds the vault, and commits changed data. BetterGov installs Playwright for client-rendered guides; daily.dev uses the public sitemap and markdown endpoints.
 
@@ -231,5 +228,5 @@ Publishing stages the site build in `.site-next/` and swaps it into `site/` only
 - Drafts are deterministic and extractive. A prose pass will improve variety and update-specific depth.
 - The local glossary only covers concepts used by published runs.
 - BetterGov snapshot is a point in time; confirm fees, requirements, and appointments on the official site.
-- The generator consumes a normalized spec. Raw source parsers (Fours glossary export, BetterGov snapshot) are still library-specific and should move behind source adapters.
+- The generator consumes a normalized spec. Raw source parsers (the internal glossary export, BetterGov snapshot) are still library-specific and should move behind source adapters.
 - No authentication, multi-tenant support, review UI, or scheduled runs.

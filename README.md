@@ -1,6 +1,6 @@
 # KM AI Pipeline
 
-A generator and three working libraries for source-grounded learning products. A source snapshot becomes a library: a discovery report, two human approval gates, a Markdown lesson, a custom learning path, a quiz, a static site, a local glossary, and a local chat assistant.
+A generator and working libraries for source-grounded learning products. A source snapshot becomes a library: a discovery report, two human approval gates, a Markdown lesson, a custom learning path, a quiz, a static site, a local glossary, and a local chat assistant.
 
 Each folder under `libraries/` is standalone. Copy it anywhere, install its two bot dependencies, and deploy it. `main/` is only the generator and maintenance template; libraries never import from it at runtime.
 
@@ -13,7 +13,6 @@ This repo brings together four areas of my work. Knowledge management sets the v
 | Path | Purpose |
 |---|---|
 | `main/` | Generator and boilerplate. `python3 main/generate.py --spec <source.json>` creates `libraries/<name>-library/`. |
-| `libraries/fours-library/` | Fours/Suger marketplace library. 10 published updates, 85 pages, local glossary and chat. |
 | `libraries/bettergov-library/` | BetterGov.ph library built from the ai-bot snapshot. 10 published guides, 67 pages, local glossary and chat. |
 | `libraries/dailydev-library/` | daily.dev library filtered to web development and AI agents. 10 published posts, 63 pages, local glossary and chat. |
 | `index.html` | Bookshelf landing page linking all libraries for GitHub Pages. |
@@ -44,13 +43,7 @@ cd libraries/sample-library
 Run an existing library:
 
 ```sh
-cd libraries/fours-library
-./run.sh discover --query "seller tax management"
-./run.sh report approve <run-id>
-./run.sh products approve <run-id>
-uv run python bot/web.py --port 8000
-
-cd ../bettergov-library
+cd libraries/bettergov-library
 ./run.sh discover --guide passport
 ./run.sh report approve <run-id>
 ./run.sh products approve <run-id>
@@ -61,6 +54,6 @@ Tests:
 
 ```sh
 python3 -m unittest discover -s main/tests -v
-cd libraries/fours-library && uv run python -m unittest discover -s tests -v
 cd libraries/bettergov-library && uv run python -m unittest discover -s tests -v
+cd ../dailydev-library && uv run python -m unittest discover -s tests -v
 ```

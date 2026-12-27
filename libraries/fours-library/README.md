@@ -1,12 +1,12 @@
-# Fours Library
+# Marketplace Library
 
-The Fours library: a two-gate pipeline that turns one Fours/Suger marketplace update into three Markdown products: a lesson, a learning path, and a quiz. It reads the Suger glossary and writing/UX guides without changing them. Existing LMS course modules are not ingested or reused; every update gets its own generated learning path and quiz.
+The marketplace library: a two-gate pipeline that turns one marketplace update into three Markdown products: a lesson, a learning path, and a quiz. It reads a marketplace glossary snapshot and local writing/UX guides. Existing LMS course modules are not ingested or reused; every update gets its own generated learning path and quiz.
 
 ## Flow
 
 ```mermaid
 flowchart TD
-    U["Specific What's New update"] -->|"./run.sh discover --query ..."| R["AI topic discovery report<br/>Gate 1 — runs/&lt;run&gt;/report.md"]
+    U["Specific marketplace update"] -->|"./run.sh discover --query ..."| R["AI topic discovery report<br/>Gate 1 — runs/&lt;run&gt;/report.md"]
     R --> G1{"Gate 1: report decision"}
     G1 -->|"report approve"| D["Drafts from writing guide + UX outline<br/>+ draft review report with samples and checklist<br/>Gate 2 — runs/&lt;run&gt;/draft-report.md"]
     G1 -->|"report reject"| S1["Stop, no drafts"]
@@ -27,9 +27,9 @@ The Gate 2 report shows the guides used, draft samples, alignment with the gloss
 ## Run it
 
 ```sh
-cd libraries/fours-library
+cd libraries/marketplace-library
 ./run.sh ingest                                    # refresh vault from the glossary
-./run.sh discover --query "seller tax management" # or --update-id, or --default
+./run.sh discover --query "sample topic"       # or --update-id, or --default
 ./run.sh report approve <run-id>                   # Gate 1
 ./run.sh products approve <run-id>                 # Gate 2
 uv run python bot/web.py                           # http://localhost:8000 (site + chat)
@@ -102,7 +102,7 @@ The site chat uses local Ollama models. `GET /api/config` returns installed mode
 
 ## Sources read (read-only)
 
-- `marketplaceglossary-prototype-gelobaring/data/` — terms, paths, walkthroughs, What's New, links
+- local glossary snapshot — terms, paths, walkthroughs, updates, links
 - `marketplaceglossary-prototype-gelobaring/contexts/topic-discovery.md`
 - `cloud-marketplace-news-universal-guide/contexts/writing-guide.md`
 - `cloud-marketplace-news-universal-guide/contexts/ux-outline.md`
@@ -110,7 +110,7 @@ The site chat uses local Ollama models. `GET /api/config` returns installed mode
 ## Limits
 
 - Drafts are deterministic and extractive; no LLM prose pass yet.
-- Sources are wired specifically to the Fours glossary and What's New feed; existing LMS modules are not ingested. `main/` is the generator for new libraries; this library keeps its Fours source adapter.
+- Sources are wired to the local marketplace glossary snapshot; existing LMS modules are not ingested. `main/` is the generator for new libraries; this library keeps its source adapter.
 - Learning paths are generated per update from the source update and grounded glossary concepts. No existing LMS lessons are reused.
 - The glossary is a simplified reference for the published demo only, not a port of the full glossary prototype.
 - This library holds 10 published updates under `content/updates/`; more can be added one run at a time.

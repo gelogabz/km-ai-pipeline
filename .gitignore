@@ -10,3 +10,6 @@ __pycache__/
 *.pyc
 node_modules/
 **/node_modules/
+
+# Temporarily excluded from the public portfolio snapshot
+libraries/fours-library/

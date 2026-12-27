@@ -4,14 +4,13 @@ State as of 2026-12-27.
 
 ## Current state
 
-- Three published libraries under `libraries/`:
-  - `fours-library`: 10 updates, 85 Markdown files, 85 site pages, 51 glossary term pages, 2 glossary reading sequences. Vault: 2,932 units (507 terms, 21 paths, 231 walkthroughs, 2,130 updates, 43 links).
+- Published libraries under `libraries/` (public portfolio snapshot):
   - `bettergov-library`: 10 guides, 67 Markdown files, 67 site pages, 35 glossary concept pages. Vault: 1,158 units (19 guides, 139 guide sections, 190 services, 320 offices, 490 agencies).
   - `dailydev-library`: 10 posts across Web Development and AI Agents, 63 Markdown files, 63 site pages, 31 glossary concept pages. Vault: 98 units (10 posts, 57 guide sections, 31 concepts).
 - `main/` generates new libraries from a normalized `source.json` spec using a standalone boilerplate.
-- Both libraries run the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
-- Tests: 11 per library (33 total), 3 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, and published data so a test run leaves library state unchanged.
-- Running servers: `fours-library` on port `8000`, `bettergov-library` on port `8001`.
+- Each library runs the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
+- Tests: 11 per library, 3 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, and published data so a test run leaves library state unchanged.
+- Running server: root `./serve.sh` serves the bookshelf and all local libraries.
 
 ## Features
 
@@ -42,8 +41,8 @@ State as of 2026-12-27.
 ### Chat providers
 
 - Widget uses local Ollama when available, OpenRouter through `OPENROUTER_API_KEY`, or both. Model values are prefixed by provider; config reports available providers and labels.
-- Existing local libraries have gitignored `.env` copied from `bootdev-projs/ai-bot/.env`; generated libraries get the same local `.env` when present. Keep `.env` out of commits and shared folders.
-- Chat ports live in `workspace.json` (`chat_port`): fours 8000, bettergov 8001, dailydev 8002, new libraries default 8000.
+- Local libraries have gitignored `.env` files for OpenRouter; generated libraries get the same local `.env` when a source key file is present. Keep `.env` out of commits and shared folders.
+- Chat ports live in `workspace.json` (`chat_port`): bettergov 8001, dailydev 8002, new libraries default 8000.
 
 ### Landing page and refresh
 
@@ -64,7 +63,7 @@ State as of 2026-12-27.
 
 ## Change log
 
-- **2026-12-27 — Initial POC flow.** Built the two-gate pipeline over Suger glossary data, Markdown products, Gate 1 and Gate 2 reports, static site, bot index, and local Ollama chat widget.
+- **2026-12-27 — Initial POC flow.** Built the two-gate pipeline over a marketplace glossary snapshot, Markdown products, Gate 1 and Gate 2 reports, static site, bot index, and local Ollama chat widget.
 - **2026-12-27 — Site design pass.** Replaced the placeholder reading sheet with the forest/khaki editorial layout, hub cards and filters, product tabs, document rail, reading progress, section callouts, path timeline, quiz cards, collapsible answers, and matching chat widget.
 - **2026-12-27 — Accessibility and polish.** Fixed chat toggle visibility, added 44px controls, focus states, reduced-motion rules, mobile layout fixes, print styles, and responsive checks from 320px to 1440px.
 - **2026-12-27 — Instructional design audit fixes.** Added visible objectives, persona actions, practice tasks, corrected content type/deadline logic, grounded path selection, mixed quiz types, explanatory feedback, L1/L2/L3 evaluation notes, expanded Gate 2 checklist, and excluded quiz pages from the bot index.
@@ -74,7 +73,7 @@ State as of 2026-12-27.
 - **2026-12-27 — Local glossary.** Publishing rebuilds a simplified glossary for published concepts only. Learner-facing glossary links point to local `/glossary/` pages; bot glossary links map to local pages; Gate 2 checks local links.
 - **2026-12-27 — Mermaid flow.** Replaced ASCII README flow with Mermaid and fixed a quote-escape syntax issue.
 - **2026-12-27 — BetterGov source.** Built the second proof of concept over the ai-bot bettergov.ph snapshot (`services.json`, `guides.json`), with 10 published guides, workspace topic-concept mapping, local glossary, and port 8001.
-- **2026-12-27 — Library rename and move.** Adopted "library" naming; moved to `libraries/fours-library/` and `libraries/bettergov-library/`; updated paths, test filenames, package names, and locks.
+- **2026-12-27 — Library rename and move.** Adopted "library" naming; moved POC folders into `libraries/` under `<topic>-library` names; updated paths, test filenames, package names, and locks.
 - **2026-12-27 — Generator.** Added `main/generate.py`, `main/boilerplate/`, synthetic sample spec, generator tests, and generic library wording.
 - **2026-12-27 — Test isolation.** Library tests now snapshot and restore published state; running tests no longer leaves extra runs or changed site files behind.
 - **2026-12-27 — Audit fixes.** Added shared-file sync checker (`main/sync_shared.py` + test) while keeping libraries standalone; optional `persona` in source specs; workspace-driven site wording; staged site publish swapped in after a successful build; local snapshot and local style fallbacks so library folders run without source repos.

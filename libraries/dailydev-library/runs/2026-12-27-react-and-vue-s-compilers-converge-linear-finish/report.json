@@ -14,7 +14,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
   "read_minutes": 4,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” (Web Development). Its score is 6/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” (Web Development, daily.dev). Its score is 6/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "Frontend developer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration: what the guide covers",
+   "title": "React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "React",
     "Vue.js",

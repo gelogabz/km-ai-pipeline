@@ -222,6 +222,8 @@ class TestPoc2Flow(unittest.TestCase):
         self.assertIn("**Relevancy:**", self.draft_material)
         self.assertIn("## What you'll be able to do", self.draft_path)
         self.assertIn("## Steps", self.draft_path)
+        self.assertIn("### 2. Prepare before you start", self.draft_path)
+        self.assertIn("### 3. Steps 1–", self.draft_path)
         self.assertIn("Apply it to your work", self.draft_path)
         self.assertIn("**Pause and check.**", self.draft_path)
         self.assertIn("**Your task.**", self.draft_path)

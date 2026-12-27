@@ -14,7 +14,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-28",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
   "read_minutes": 6,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “MCP Crash Course: Model Context Protocol Explained (Simply)” (AI Agents). Its score is 7/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “MCP Crash Course: Model Context Protocol Explained (Simply)” (AI Agents, daily.dev). Its score is 7/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "MCP Crash Course: Model Context Protocol Explained (Simply): what the guide covers",
+   "title": "MCP Crash Course: Model Context Protocol Explained (Simply): what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — MCP Crash Course: Model Context Protocol Explained (Simply)",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "Model Context Protocol (MCP)",
     "AI Agents",

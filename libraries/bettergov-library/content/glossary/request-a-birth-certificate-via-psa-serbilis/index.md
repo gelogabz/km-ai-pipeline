@@ -11,4 +11,4 @@ Request A Birth Certificate Via PSA Serbilis is a Certificates and IDs service u
 ### Guides
 
 - [Requesting a PSA Birth Certificate](/updates/2026-12-27-requesting-a-psa-birth-certificate/learning-path/)
-- [Apply for NBI Clearance online](/updates/2026-12-27-apply-for-nbi-clearance-online/learning-path/)
+- [Getting a Philippine passport](/updates/2026-12-27-getting-a-philippine-passport/learning-path/)

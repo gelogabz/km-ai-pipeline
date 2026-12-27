@@ -14,7 +14,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4",
   "read_minutes": 3,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” (Web Development). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” (Web Development, daily.dev). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "Web developer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web: what the guide covers",
+   "title": "Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "Angular",
     "TypeScript",

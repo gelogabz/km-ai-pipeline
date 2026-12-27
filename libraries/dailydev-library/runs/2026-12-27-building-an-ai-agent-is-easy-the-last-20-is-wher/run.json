@@ -1,7 +1,7 @@
 {
  "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
  "created_at": "2026-12-27T02:19:04+00:00",
- "updated_at": "2026-12-27T02:19:04+00:00",
+ "updated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "trigger": {
   "id": "guide:building-an-ai-agent-is-easy",
@@ -13,7 +13,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
   "read_minutes": 4,
@@ -46,6 +46,42 @@
   },
   {
    "at": "2026-12-27T02:19:04+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:10:58+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:10:58+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:23+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:23+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
    "stage": "publishing",
    "action": "published",
    "note": "Markdown products published; site rebuilt; bot index updated."

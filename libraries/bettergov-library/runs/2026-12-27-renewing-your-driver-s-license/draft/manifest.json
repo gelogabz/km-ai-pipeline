@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-renewing-your-driver-s-license",
- "generated_at": "2026-12-27T01:16:32+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:drivers",
@@ -20,12 +20,12 @@
  },
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,12 +36,12 @@
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -55,12 +55,12 @@
  },
  "objectives": [
   "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
-  "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
-  "Apply the guide to a Licensed driver scenario by naming the right next step."
+  "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+  "Apply the guide to a task for a licensed driver by naming the right next step."
  ],
  "persona_action": "Check the “Before you start” list and the official LTO link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
  "deadline": null,
- "practice_task": "You are helping a Licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping a licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -95,8 +95,8 @@
   },
   "objectives": [
    "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
-   "Apply the guide to a Licensed driver scenario by naming the right next step."
+   "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+   "Apply the guide to a task for a licensed driver by naming the right next step."
   ],
   "path_terms": [
    {
@@ -135,30 +135,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:drivers",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "renew-your-drivers-license",
     "term_name": "Renew Your Driver's License"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "get-a-drivers-license",
     "term_name": "Get A Driver's License"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "foreign-license-conversion-philippines",
-    "term_name": "Foreign Driver's License Conversion"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "renew-your-drivers-license",
-    "term_name": "Renew Your Driver's License"
+    "term_slug": "guide:drivers",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”",
+   "explanation": "The source says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Holders of a Philippine driver's licence that is about to expire or expired no more than 2 years ago (plain renewal).",
+   "answer_index": 3,
+   "explanation": "The source says: “Holders of a Philippine driver's licence that is about to expire or expired no more than 2 years ago (plain renewal). If yours expired more than 2 years ago, you must also take the exams.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Renew Your Driver's License",
    "answer_index": 1,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Get A Driver's License",
    "answer_index": 0,
@@ -188,24 +196,16 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Foreign Driver's License Conversion",
-   "answer_index": 2,
-   "explanation": "Foreign Driver's License Conversion: Foreign Driver's License Conversion is a Transport and Driving service under License listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/foreign-license-conversion-philippines/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Renew Your Driver's License",
-    "Get A Driver's License",
-    "Foreign Driver's License Conversion",
-    "Check If One Has Committed A Traffic Violation"
+    "Log in to the LTMS portal and start a licence renewal application.",
+    "Choose your LTO office and appointment date.",
+    "Pay ₱585, plus any penalty, online or at the office.",
+    "Go to the LTO office on your appointment date with your licence."
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Renew Your Driver's License → Get A Driver's License → Foreign Driver's License Conversion → Check If One Has Committed A Traffic Violation.",
+   "explanation": "The source lists them in this order: Log in to the LTMS portal and start a licence renewal application. → Choose your LTO office and appointment date. → Pay ₱585, plus any penalty, online or at the office. → Go to the LTO office on your appointment date with your licence..",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T01:16:32+00:00"
+ "published_at": "2026-12-27T03:12:50+00:00"
 }

@@ -1,7 +1,7 @@
 {
  "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",
  "created_at": "2026-12-27T02:19:03+00:00",
- "updated_at": "2026-12-27T02:19:03+00:00",
+ "updated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "trigger": {
   "id": "guide:mcp-crash-course",
@@ -13,7 +13,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-28",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
   "read_minutes": 6,
@@ -46,6 +46,42 @@
   },
   {
    "at": "2026-12-27T02:19:03+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:10:58+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:10:58+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:23+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:23+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
    "stage": "publishing",
    "action": "published",
    "note": "Markdown products published; site rebuilt; bot index updated."

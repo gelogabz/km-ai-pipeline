@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-apply-for-nbi-clearance-online",
- "generated_at": "2026-12-27T01:16:31+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:nbi",
@@ -20,12 +20,12 @@
  },
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,12 +36,12 @@
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -55,12 +55,12 @@
  },
  "objectives": [
   "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
-  "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
-  "Apply the guide to a Clearance applicant scenario by naming the right next step."
+  "Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.",
+  "Apply the guide to a task for a clearance applicant by naming the right next step."
  ],
  "persona_action": "Check the “Before you start” list and the official NBI link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
  "deadline": null,
- "practice_task": "You are helping a Clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping a clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -95,8 +95,8 @@
   },
   "objectives": [
    "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
-   "Apply the guide to a Clearance applicant scenario by naming the right next step."
+   "Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.",
+   "Apply the guide to a task for a clearance applicant by naming the right next step."
   ],
   "path_terms": [
    {
@@ -112,14 +112,14 @@
     "grounded": true
    },
    {
-    "slug": "get-a-mysss-card",
-    "name": "Get A Mysss Card",
+    "slug": "register-to-the-philippine-identification-system-philsys-or-national-id",
+    "name": "Register to the Philippine Identification System (philsys) or National ID",
     "is_update": false,
     "grounded": true
    },
    {
-    "slug": "request-a-birth-certificate-via-psa-serbilis",
-    "name": "Request A Birth Certificate Via PSA Serbilis",
+    "slug": "get-a-postal-id",
+    "name": "Get A Postal ID",
     "is_update": false,
     "grounded": true
    }
@@ -135,30 +135,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:nbi",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "apply-for-nbi-multipurpose-clearance",
     "term_name": "Apply for NBI Multipurpose Clearance"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "renew-nbi-multipurpose-clearance",
     "term_name": "Renew NBI Multipurpose Clearance"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "get-a-mysss-card",
-    "term_name": "Get A Mysss Card"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "apply-for-nbi-multipurpose-clearance",
-    "term_name": "Apply for NBI Multipurpose Clearance"
+    "term_slug": "guide:nbi",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.”",
+   "explanation": "The source says: “Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Anyone who needs an NBI clearance for work, travel, a visa or another transaction.",
+   "answer_index": 3,
+   "explanation": "The source says: “Anyone who needs an NBI clearance for work, travel, a visa or another transaction. This covers first-time applicants and renewals. Foreign nationals can apply for the first time only at the NBI Main Office or regional offices.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Apply for NBI Multipurpose Clearance",
    "answer_index": 0,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Renew NBI Multipurpose Clearance",
    "answer_index": 1,
@@ -188,24 +196,16 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Get A Mysss Card",
-   "answer_index": 1,
-   "explanation": "Get A Mysss Card: Get A Mysss Card is a Certificates and IDs service under ID listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/get-a-mysss-card/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Apply for NBI Multipurpose Clearance",
-    "Renew NBI Multipurpose Clearance",
-    "Get A Mysss Card",
-    "Request A Birth Certificate Via PSA Serbilis"
+    "Register or log in at clearance.nbi.gov.ph and complete your personal details.",
+    "Choose Apply for clearance, then pick an NBI clearance centre and an appointment date.",
+    "Pay ₱160 (₱130 + ₱30) through the e-payment options shown, and keep the reference number.",
+    "Go to the clearance centre on your schedule and bring your IDs and reference number."
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Apply for NBI Multipurpose Clearance → Renew NBI Multipurpose Clearance → Get A Mysss Card → Request A Birth Certificate Via PSA Serbilis.",
+   "explanation": "The source lists them in this order: Register or log in at clearance.nbi.gov.ph and complete your personal details. → Choose Apply for clearance, then pick an NBI clearance centre and an appointment date. → Pay ₱160 (₱130 + ₱30) through the e-payment options shown, and keep the reference number. → Go to the clearance centre on your schedule and bring your IDs and reference number..",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T01:16:31+00:00"
+ "published_at": "2026-12-27T03:12:50+00:00"
 }

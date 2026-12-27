@@ -4,7 +4,7 @@
 
 ## Definition
 
-Government agency: Social Security System. Address: SSS Bldg., East Avenue, Diliman, Quezon City. Website: www.sss.gov.ph. Email: usssaptayo@sss.gov.ph.
+Address: SSS Bldg., East Avenue, Diliman, Quezon City. Website: www.sss.gov.ph. Email: usssaptayo@sss.gov.ph.
 
 ## Used in
 

@@ -3,7 +3,7 @@
  "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T02:19:04+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
@@ -27,7 +27,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
   "read_minutes": 3,
@@ -35,17 +35,20 @@
  },
  "samples": {
   "objectives": [
-   "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+   "Describe what the “Keep the Test When You Change the Agent” post argues and who it is for.",
    "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "instructional_material_lead": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
-  "practice_task": "You are helping a AI engineer prepare for “Keep the Test When You Change the Agent”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping an AI engineer apply “Keep the Test When You Change the Agent”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
   "learning_path_steps": [
-   "AI Agents",
-   "Software Testing",
-   "AI Evals",
-   "Developer Tools"
+   "See what this post covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A AI engineer asks what the “Keep the Test When You Change the Agent” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source post “Keep the Test When You Change the Agent”?",
    "options": [
     "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
     "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
@@ -62,7 +65,7 @@
     "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done."
    ],
    "answer": "As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.",
-   "explanation": "The source guide says: “As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.”"
+   "explanation": "The source says: “As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.”"
   }
  },
  "evaluation": {
@@ -78,9 +81,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+   "Describe what the “Keep the Test When You Change the Agent” post argues and who it is for.",
    "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -114,35 +117,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:keep-the-test-when-you-change-the-agent",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "ai-agents",
     "term_name": "AI Agents"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "testing",
     "term_name": "Software Testing"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "evals",
-    "term_name": "AI Evals"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "ai-agents",
-    "term_name": "AI Agents"
+    "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+    "term_name": "Source post"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-keep-the-test-when-you-change-the-agent/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T02:19:04+00:00",
-  "note": "Approved for Daily.dev library demo."
- }
+ "decision": null
 }

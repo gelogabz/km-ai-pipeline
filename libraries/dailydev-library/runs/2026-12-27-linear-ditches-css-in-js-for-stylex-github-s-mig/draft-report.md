@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig
 
-- Generated: 2026-12-27T02:19:05+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: Frontend developer · Audience: Public
+- Content type: Explainer · Persona: Frontend developer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off
 - Lead: CSS-in-JS is having a rough day.
 - Objectives:
-  - Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” guide covers, who it is for, and what it costs.
+  - Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” post argues and who it is for.
   - Identify 3 key concepts: CSS, Next.js, SvelteKit.
-  - Apply the guide to a Frontend developer scenario by naming the right next step.
-- Practice task: You are helping a Frontend developer prepare for “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for a frontend developer by naming one idea to try next.
+- Practice task: You are helping a frontend developer apply “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Frontend developer asks what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off”?
 - Options: A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…, A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…, A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…, CSS-in-JS is having a rough day.
 - Answer: CSS-in-JS is having a rough day.
-- Feedback: The source guide says: “CSS-in-JS is having a rough day.”
+- Feedback: The source says: “CSS-in-JS is having a rough day.”
 
 ## Alignment
 

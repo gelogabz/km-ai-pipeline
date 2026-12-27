@@ -1,15 +1,15 @@
 # PhilHealth Member Registration
 
 **Category:** Health · **Type:** How-to guide · **Audience:** Public · **Persona:** PhilHealth member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/philhealth)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/philhealth)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
-- Apply the guide to a PhilHealth member scenario by naming the right next step.
+- Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
+- Apply the guide to a task for a PhilHealth member by naming the right next step.
 
 ## What this guide covers
 
@@ -27,7 +27,7 @@ Check the “Before you start” list and the official PHILHEALTH link before ac
 
 ## Key services and agencies
 
-- Philippine Health Insurance Corporation — Government agency: Philippine Health Insurance Corporation. [Full reference](/glossary/philippine-health-insurance-corporation/)
+- Philippine Health Insurance Corporation — Address: 22/F-24/F BPI Philam Life Makati, 6811 Ayala Avenue, Makati City. [Full reference](/glossary/philippine-health-insurance-corporation/)
 - Report Philhealth Premium Contributions of Your Employees — Report Philhealth Premium Contributions of Your Employees is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/report-philhealth-premium-contributions-of-your-employees/)
 - Locate Philhealth Accredited Health Care Institutions — Locate Philhealth Accredited Health Care Institutions is a Social Services service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/locate-philhealth-accredited-health-care-institutions/)
 
@@ -37,7 +37,7 @@ You are helping a PhilHealth member prepare for “PhilHealth Member Registratio
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/philhealth) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/philhealth) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Philippine Health Insurance Corporation.
 3. Walk the [aligned learning path](/updates/2026-12-27-philhealth-member-registration/learning-path/) and use the [knowledge check](/updates/2026-12-27-philhealth-member-registration/quiz/) to test your understanding.
 

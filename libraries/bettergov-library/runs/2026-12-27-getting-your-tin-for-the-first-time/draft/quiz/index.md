@@ -7,7 +7,7 @@
 
 ### Question 1
 
-A Taxpayer or business owner asks what the “Getting your TIN for the first time” guide covers. Which summary matches the source guide?
+Which summary best matches the source guide “Getting your TIN for the first time”?
 
 - a) Check when VAT registration is required, update your BIR registration, and understand the changes to invoices and returns.
 - b) Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.
@@ -16,51 +16,43 @@ A Taxpayer or business owner asks what the “Getting your TIN for the first tim
 
 ### Question 2
 
-Your Taxpayer or business owner teammate needs the right service or agency for “Getting your TIN for the first time”. Which entry matches this description?
+How long does “Getting your TIN for the first time” take, according to the source guide?
 
-“Register for A Taxpayer Identification Number (TIN) is a Tax service under Register listed in the bettergov.ph directory.”
+- a) About 35 minutes at the LTO office for plain renewal, per the 2025 Citizen's Charter.
+- b) Regular: 10 working days in Metro Manila (NCR), 12 working days outside NCR.
+- c) The card arrives within 15 working days in Metro Manila, or 20 working days elsewhere, after the bank opens your account.
+- d) Walk-in, 6 hours (Form 1902 or 1904).
 
-Which service or agency should you point them to?
+### Question 3
+
+Which service or agency linked to “Getting your TIN for the first time” matches this description?
+
+“A Tax service in the Register area, listed in the directory. Its official page is orus.bir.gov.ph.”
 
 - a) Apply for BIR Tax Clearance Certificate
 - b) Register for A Taxpayer Identification Number (TIN)
 - c) File Other Tax Related Complaints
 - d) Apply and Process Certification of Electronic Tax Return Preparation, Filing And/or Payment Solutions
 
-### Question 3
+### Question 4
 
-Your Taxpayer or business owner teammate needs the right service or agency for “Getting your TIN for the first time”. Which entry matches this description?
+Imagine you are a taxpayer or business owner working through “Getting your TIN for the first time”. Which service or agency described below do you need?
 
-“File Tax Returns and Pay Taxes Online is a Tax service under Register listed in the bettergov.ph directory.”
-
-Which service or agency should you point them to?
+“A Tax service in the Register area, listed in the directory. Its official page is efps.bir.gov.ph.”
 
 - a) Apply for BIR Tax Clearance Certificate
 - b) File Complaint for Non-issuance of Official Receipt
 - c) File Complaint for Tax Evasion/avoidance
 - d) File Tax Returns and Pay Taxes Online
 
-### Question 4
-
-Your Taxpayer or business owner teammate needs the right service or agency for “Getting your TIN for the first time”. Which entry matches this description?
-
-“Apply for BIR Tax Clearance Certificate is a Tax service under Certificates listed in the bettergov.ph directory.”
-
-Which service or agency should you point them to?
-
-- a) Submit Official Register Book of Goods and Products Subject to Excise Tax
-- b) Register for A Taxpayer Identification Number (TIN)
-- c) Apply for BIR Tax Clearance Certificate
-- d) File Other Tax Related Complaints
-
 ### Question 5 — ordering
 
-Put these services or agencies in the order they appear in the learning path.
+Put these steps from the “Getting your TIN for the first time” guide in the order they appear in the source. Use the “new employee” route.
 
-- Bureau of Internal Revenue
-- Apply for BIR Tax Clearance Certificate
-- File Tax Returns and Pay Taxes Online
-- Register for A Taxpayer Identification Number (TIN)
+- Wait for the TIN, which arrives in about 2 days, 7 hours and 55 minutes.
+- New hires without a TIN are registered by their employer online (RR 7-2024; BIR Citizen's Charter 2025).
+- Give your new employer your personal details and ID within your first days at work.
+- Ask your employer to apply for your TIN through the Employer Service Link on ORUS.
 
 ## Answers and feedback
 
@@ -68,39 +60,39 @@ Put these services or agencies in the order they appear in the learning path.
 
 **Correct answer:** d) Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.
 
-**Feedback:** The source guide says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”
+**Feedback:** The source says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”
 
 ### Question 2
+
+**Correct answer:** d) Walk-in, 6 hours (Form 1902 or 1904).
+
+**Feedback:** The source says: “Walk-in, 6 hours (Form 1902 or 1904). Online through your employer on ORUS, 2 days, 7 hours and 55 minutes. Online for business, 3 days. (BIR Citizen's Charter 2025)”
+
+### Question 3
 
 **Correct answer:** b) Register for A Taxpayer Identification Number (TIN)
 
 **Feedback:** Register for A Taxpayer Identification Number (TIN): Register for A Taxpayer Identification Number (TIN) is a Tax service under Register listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/register-for-a-taxpayer-identification-number-tin/)
 
-### Question 3
+### Question 4
 
 **Correct answer:** d) File Tax Returns and Pay Taxes Online
 
 **Feedback:** File Tax Returns and Pay Taxes Online: File Tax Returns and Pay Taxes Online is a Tax service under Register listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/file-tax-returns-and-pay-taxes-online/)
 
-### Question 4
-
-**Correct answer:** c) Apply for BIR Tax Clearance Certificate
-
-**Feedback:** Apply for BIR Tax Clearance Certificate: Apply for BIR Tax Clearance Certificate is a Tax service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/apply-for-bir-tax-clearance-certificate/)
-
 ### Question 5
 
 Correct order:
 
-1. Register for A Taxpayer Identification Number (TIN)
-2. File Tax Returns and Pay Taxes Online
-3. Apply for BIR Tax Clearance Certificate
-4. Bureau of Internal Revenue
+1. Give your new employer your personal details and ID within your first days at work.
+2. Ask your employer to apply for your TIN through the Employer Service Link on ORUS.
+3. New hires without a TIN are registered by their employer online (RR 7-2024; BIR Citizen's Charter 2025).
+4. Wait for the TIN, which arrives in about 2 days, 7 hours and 55 minutes.
 
-**Feedback:** The learning path orders them as: Register for A Taxpayer Identification Number (TIN) → File Tax Returns and Pay Taxes Online → Apply for BIR Tax Clearance Certificate → Bureau of Internal Revenue.
+**Feedback:** The source lists them in this order: Give your new employer your personal details and ID within your first days at work. → Ask your employer to apply for your TIN through the Employer Service Link on ORUS. → New hires without a TIN are registered by their employer online (RR 7-2024; BIR Citizen's Charter 2025). → Wait for the TIN, which arrives in about 2 days, 7 hours and 55 minutes..
 
 ## Alignment
 
 - Each question maps to an objective and the aligned learning path.
-- Objectives: Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.; Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.; Apply the guide to a Taxpayer or business owner scenario by naming the right next step.
+- Objectives: Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.; Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.; Apply the guide to a task for a taxpayer or business owner by naming the right next step.
 - Learning path: 7 steps, about 21 minutes, generated for this topic.

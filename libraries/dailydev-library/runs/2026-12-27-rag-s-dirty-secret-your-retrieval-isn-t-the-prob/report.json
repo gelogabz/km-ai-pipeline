@@ -14,7 +14,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
   "read_minutes": 1,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” (AI Agents). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” (AI Agents, daily.dev). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.: what the guide covers",
+   "title": "RAG's dirty secret: your retrieval isn't the problem, your prompt is.: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — RAG's dirty secret: your retrieval isn't the problem, your prompt is.",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "Retrieval-Augmented Generation (RAG)",
     "Large Language Models (LLMs)",

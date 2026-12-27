@@ -7,7 +7,7 @@
 
 ### Question 1
 
-A First-time or renewing applicant asks what the “Getting a Philippine passport” guide covers. Which summary matches the source guide?
+Which summary best matches the source guide “Getting a Philippine passport”?
 
 - a) Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.
 - b) Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.
@@ -16,51 +16,43 @@ A First-time or renewing applicant asks what the “Getting a Philippine passpor
 
 ### Question 2
 
-Your First-time or renewing applicant teammate needs the right service or agency for “Getting a Philippine passport”. Which entry matches this description?
+Who is “Getting a Philippine passport” for, according to the source guide?
 
-“Schedule Passport Application Appointment is a Passport and Travel service under Travel listed in the bettergov.ph directory.”
+- a) Every Filipino citizen is automatically covered by the National Health Insurance Program under the Universal Health Care Act (RA 11223).
+- b) Anyone opening or renewing a business in a Philippine city or municipality: sole proprietors (DTI), corporations and partnerships (SEC), and cooperatives (CDA).
+- c) Couples marrying in the Philippines, in a civil or religious ceremony.
+- d) Filipino citizens applying for a first passport, renewing, replacing a lost or damaged one, or applying for a child under 18.
 
-Which service or agency should you point them to?
+### Question 3
+
+Which service or agency linked to “Getting a Philippine passport” matches this description?
+
+“A Passport and Travel service in the Travel area, listed in the directory. Its official page is passport.gov.ph.”
 
 - a) View List of Accredited Official of Foreign Government Visa
 - b) Schedule Passport Application Appointment
 - c) Secure An Appointment for Guidance and Counselling Program (GCP) by the Commission on Filipinos Overseas (CFO)
 - d) Convert to Temporary Resident Visa (TRV) by Marriage
 
-### Question 3
+### Question 4
 
-Your First-time or renewing applicant teammate needs the right service or agency for “Getting a Philippine passport”. Which entry matches this description?
+Imagine you are a first-time or renewing applicant working through “Getting a Philippine passport”. Which service or agency described below do you need?
 
-“Apply Travel Clearance for Minors is a Passport and Travel service under Travel listed in the bettergov.ph directory.”
-
-Which service or agency should you point them to?
+“A Passport and Travel service in the Travel area, listed in the directory. Its official page is ncr.dswd.gov.ph.”
 
 - a) Convert to Temporary Resident Visa (TRV) of An Indian National Married to A Filipino
 - b) Convert to Quota Immigrant Visa
 - c) Apply Travel Clearance for Minors
 - d) Apply for Visa Upon Arrival (SEVUA)
 
-### Question 4
-
-Your First-time or renewing applicant teammate needs the right service or agency for “Getting a Philippine passport”. Which entry matches this description?
-
-“Government agency: Department of Foreign Affairs.”
-
-Which service or agency should you point them to?
-
-- a) Department of Education
-- b) Commission on Population and Development
-- c) Department of Foreign Affairs
-- d) Bureau of Animal Industry
-
 ### Question 5 — ordering
 
-Put these services or agencies in the order they appear in the learning path.
+Put these steps from the “Getting a Philippine passport” guide in the order they appear in the source.
 
-- Department of Foreign Affairs
-- Apply for Recognition as Filipino Citizen
-- Schedule Passport Application Appointment
-- Apply Travel Clearance for Minors
+- Go to passport.gov.ph and choose Schedule an Appointment.
+- Pick the DFA consular office or Temporary Off-site Passport Services (TOPS) site, date and time.
+- Major errors can lead to rejection.
+- Fill in the online form exactly as your PSA documents read.
 
 ## Answers and feedback
 
@@ -68,39 +60,39 @@ Put these services or agencies in the order they appear in the learning path.
 
 **Correct answer:** d) Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.
 
-**Feedback:** The source guide says: “Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.”
+**Feedback:** The source says: “Appointments, requirements, fees and release times for first applications, renewals, children, and lost or damaged passports.”
 
 ### Question 2
+
+**Correct answer:** d) Filipino citizens applying for a first passport, renewing, replacing a lost or damaged one, or applying for a child under 18.
+
+**Feedback:** The source says: “Filipino citizens applying for a first passport, renewing, replacing a lost or damaged one, or applying for a child under 18. Only Filipino citizens can get a Philippine passport.”
+
+### Question 3
 
 **Correct answer:** b) Schedule Passport Application Appointment
 
 **Feedback:** Schedule Passport Application Appointment: Schedule Passport Application Appointment is a Passport and Travel service under Travel listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/schedule-passport-application-appointment/)
 
-### Question 3
+### Question 4
 
 **Correct answer:** c) Apply Travel Clearance for Minors
 
 **Feedback:** Apply Travel Clearance for Minors: Apply Travel Clearance for Minors is a Passport and Travel service under Travel listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/apply-travel-clearance-for-minors/)
 
-### Question 4
-
-**Correct answer:** c) Department of Foreign Affairs
-
-**Feedback:** Department of Foreign Affairs: Government agency: Department of Foreign Affairs. Address: 2330 Roxas Boulevard, Pasay City. Website: www.dfa.gov.ph. Email: osec@dfa.gov.ph. [Glossary reference](/glossary/department-of-foreign-affairs/)
-
 ### Question 5
 
 Correct order:
 
-1. Schedule Passport Application Appointment
-2. Apply Travel Clearance for Minors
-3. Department of Foreign Affairs
-4. Apply for Recognition as Filipino Citizen
+1. Go to passport.gov.ph and choose Schedule an Appointment.
+2. Pick the DFA consular office or Temporary Off-site Passport Services (TOPS) site, date and time.
+3. Fill in the online form exactly as your PSA documents read.
+4. Major errors can lead to rejection.
 
-**Feedback:** The learning path orders them as: Schedule Passport Application Appointment → Apply Travel Clearance for Minors → Department of Foreign Affairs → Apply for Recognition as Filipino Citizen.
+**Feedback:** The source lists them in this order: Go to passport.gov.ph and choose Schedule an Appointment. → Pick the DFA consular office or Temporary Off-site Passport Services (TOPS) site, date and time. → Fill in the online form exactly as your PSA documents read. → Major errors can lead to rejection..
 
 ## Alignment
 
 - Each question maps to an objective and the aligned learning path.
-- Objectives: Describe what the “Getting a Philippine passport” guide covers, who it is for, and what it costs.; Identify 3 key services or agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.; Apply the guide to a First-time or renewing applicant scenario by naming the right next step.
+- Objectives: Describe what the “Getting a Philippine passport” guide covers, who it is for, and what it costs.; Identify 3 key services and agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.; Apply the guide to a task for a first-time or renewing applicant by naming the right next step.
 - Learning path: 7 steps, about 21 minutes, generated for this topic.

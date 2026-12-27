@@ -14,7 +14,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
   "read_minutes": 3,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “Keep the Test When You Change the Agent” (AI Agents). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Keep the Test When You Change the Agent” (AI Agents, daily.dev). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "Keep the Test When You Change the Agent: what the guide covers",
+   "title": "Keep the Test When You Change the Agent: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — Keep the Test When You Change the Agent",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "AI Agents",
     "Software Testing",

@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-requesting-a-psa-birth-certificate",
- "generated_at": "2026-12-27T01:16:32+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:psa",
@@ -20,28 +20,28 @@
  },
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
  },
  "writing_plan": {
   "content_type": "How-to guide",
-  "persona": "Taxpayer or business owner",
+  "persona": "Record requester",
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -55,12 +55,12 @@
  },
  "objectives": [
   "Describe what the “Requesting a PSA Birth Certificate” guide covers, who it is for, and what it costs.",
-  "Identify 3 key services or agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
-  "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+  "Identify 3 key services and agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
+  "Apply the guide to a task for a record requester by naming the right next step."
  ],
  "persona_action": "Check the “Before you start” list and the official PSA link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
  "deadline": null,
- "practice_task": "You are helping a Taxpayer or business owner prepare for “Requesting a PSA Birth Certificate”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping a record requester prepare for “Requesting a PSA Birth Certificate”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -90,13 +90,13 @@
   "glossary_path": null,
   "learning_path": {
    "kind": "custom-lesson-sequence",
-   "steps": 7,
-   "estimated_minutes": 21
+   "steps": 6,
+   "estimated_minutes": 18
   },
   "objectives": [
    "Describe what the “Requesting a PSA Birth Certificate” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
+   "Apply the guide to a task for a record requester by naming the right next step."
   ],
   "path_terms": [
    {
@@ -135,30 +135,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:psa",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "request-a-birth-certificate-via-psa-serbilis",
     "term_name": "Request A Birth Certificate Via PSA Serbilis"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "request-a-birth-certificate-via-psahelplineph",
     "term_name": "Request A Birth Certificate Via Psahelpline.ph"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
-    "term_name": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "request-a-birth-certificate-via-psa-serbilis",
-    "term_name": "Request A Birth Certificate Via PSA Serbilis"
+    "term_slug": "guide:psa",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.”",
+   "explanation": "The source says: “Compare a PSA outlet visit with online delivery, prepare the required identification, and handle missing or incorrect records.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "At an outlet, about 1 hour if the record is in the database, or 7 working days if it is not.",
+   "answer_index": 3,
+   "explanation": "The source says: “At an outlet, about 1 hour if the record is in the database, or 7 working days if it is not. Delivery in the Philippines takes about 3 to 9 working days through Serbilis, or the next working day in Metro Manila and 3 to 8 working days elsewhere through PSAHelpline.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Request A Birth Certificate Via PSA Serbilis",
    "answer_index": 3,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Request A Birth Certificate Via Psahelpline.ph",
    "answer_index": 2,
@@ -188,24 +196,16 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis",
-   "answer_index": 0,
-   "explanation": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis: Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Request A Birth Certificate Via PSA Serbilis",
-    "Request A Birth Certificate Via Psahelpline.ph",
-    "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis",
-    "Request A Marriage Certificate Via Psahelpline.ph"
+    "Book a free appointment at crs-appointment.psahelpline.ph.",
+    "Minors cannot book.",
+    "Go to the outlet on your date with your appointment slip and ID.",
+    "Fill in the request form."
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Request A Birth Certificate Via PSA Serbilis → Request A Birth Certificate Via Psahelpline.ph → Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis → Request A Marriage Certificate Via Psahelpline.ph.",
+   "explanation": "The source lists them in this order: Book a free appointment at crs-appointment.psahelpline.ph. → Minors cannot book. → Go to the outlet on your date with your appointment slip and ID. → Fill in the request form..",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T01:16:32+00:00"
+ "published_at": "2026-12-27T03:12:50+00:00"
 }

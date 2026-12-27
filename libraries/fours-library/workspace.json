@@ -13,7 +13,8 @@
     "source_desc": "What changed and why it matters for your role.",
     "part_desc": "Open this part of the update.",
     "filter_aria": "Filter updates by platform",
-    "categories": "platforms"
+    "categories": "platforms",
+    "path_desc": "A custom lesson sequence built for this update."
   },
   "chat_port": 8000
 }

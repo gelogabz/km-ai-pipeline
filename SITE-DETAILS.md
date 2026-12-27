@@ -203,7 +203,7 @@ All libraries share one visual system.
 | Task | Command |
 |---|---|
 | Ingest | `./run.sh ingest` |
-| Discover | `./run.sh discover --query ...` (fours) / `--guide ...` (bettergov) / `--default` |
+| Discover | `./run.sh discover --guide ...` (bettergov, dailydev) / `--query ...` (generated libraries) / `--default` |
 | Gate 1 | `./run.sh report approve\|reject <run-id>` |
 | Gate 2 | `./run.sh products approve\|reject <run-id>` |
 | Build site only | `python3 sitegen/build.py` |

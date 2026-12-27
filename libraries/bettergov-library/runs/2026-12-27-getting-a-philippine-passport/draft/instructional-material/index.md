@@ -1,15 +1,15 @@
 # Getting a Philippine passport
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** First-time or renewing applicant
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/passport)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [Source guide](https://bettergov.ph/guides/passport)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Getting a Philippine passport” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.
-- Apply the guide to a First-time or renewing applicant scenario by naming the right next step.
+- Identify 3 key services and agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.
+- Apply the guide to a task for a first-time or renewing applicant by naming the right next step.
 
 ## What this guide covers
 
@@ -29,15 +29,15 @@ Check the “Before you start” list and the official DFA link before acting. F
 
 - Schedule Passport Application Appointment — Schedule Passport Application Appointment is a Passport and Travel service under Travel listed in the bettergov.ph directory. [Full reference](/glossary/schedule-passport-application-appointment/)
 - Apply Travel Clearance for Minors — Apply Travel Clearance for Minors is a Passport and Travel service under Travel listed in the bettergov.ph directory. [Full reference](/glossary/apply-travel-clearance-for-minors/)
-- Department of Foreign Affairs — Government agency: Department of Foreign Affairs. [Full reference](/glossary/department-of-foreign-affairs/)
+- Department of Foreign Affairs — Address: 2330 Roxas Boulevard, Pasay City. [Full reference](/glossary/department-of-foreign-affairs/)
 
 ## Try it
 
-You are helping a First-time or renewing applicant prepare for “Getting a Philippine passport”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+You are helping a first-time or renewing applicant prepare for “Getting a Philippine passport”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/passport) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/passport) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Schedule Passport Application Appointment.
 3. Walk the [aligned learning path](/updates/2026-12-27-getting-a-philippine-passport/learning-path/) and use the [knowledge check](/updates/2026-12-27-getting-a-philippine-passport/quiz/) to test your understanding.
 

@@ -1,7 +1,7 @@
 {
  "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
  "created_at": "2026-12-27T02:19:05+00:00",
- "updated_at": "2026-12-27T02:19:05+00:00",
+ "updated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "trigger": {
   "id": "guide:linear-ditches-css-in-js",
@@ -13,7 +13,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
   "read_minutes": 3,
@@ -46,6 +46,42 @@
   },
   {
    "at": "2026-12-27T02:19:05+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:10:59+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:10:59+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:24+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:24+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
    "stage": "publishing",
    "action": "published",
    "note": "Markdown products published; site rebuilt; bot index updated."

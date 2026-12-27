@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
- "generated_at": "2026-12-27T02:19:05+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:react-and-vue-s-compilers-converge",
@@ -12,7 +12,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
   "read_minutes": 4,
@@ -31,7 +31,7 @@
   }
  },
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "Frontend developer",
   "ux_audience": "Public",
   "guides": {
@@ -54,13 +54,13 @@
   "dots": "●●●●○"
  },
  "objectives": [
-  "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.",
+  "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.",
   "Identify 3 key concepts: React, Vue.js, CSS.",
-  "Apply the guide to a Frontend developer scenario by naming the right next step."
+  "Apply the post to a task for a frontend developer by naming one idea to try next."
  ],
- "persona_action": "Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
+ "persona_action": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.",
  "deadline": null,
- "practice_task": "You are helping a Frontend developer prepare for “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping a frontend developer apply “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -94,9 +94,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.",
+   "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.",
    "Identify 3 key concepts: React, Vue.js, CSS.",
-   "Apply the guide to a Frontend developer scenario by naming the right next step."
+   "Apply the post to a task for a frontend developer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -130,35 +130,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:react-and-vue-s-compilers-converge",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:react-and-vue-s-compilers-converge",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "react",
     "term_name": "React"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "vuejs",
     "term_name": "Vue.js"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "css",
-    "term_name": "CSS"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "react",
-    "term_name": "React"
+    "term_slug": "guide:react-and-vue-s-compilers-converge",
+    "term_name": "Source post"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.",
    "answer_index": 3,
-   "explanation": "The source guide says: “The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.”",
+   "explanation": "The source says: “The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Frontend developers who want a practical briefing on React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration.",
+   "answer_index": 0,
+   "explanation": "The source says: “Frontend developers who want a practical briefing on React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "React",
    "answer_index": 0,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Vue.js",
    "answer_index": 0,
@@ -188,24 +196,14 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "CSS",
-   "answer_index": 3,
-   "explanation": "CSS: Cascading Style Sheets: the language used to style and lay out web pages. [Glossary reference](/glossary/css/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "React",
-    "Vue.js",
-    "CSS",
-    "Web Performance"
+    "The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from…",
+    "And BEACON is a newly open-sourced dataset of billions of real-user Core Web Vitals measurements from 10,000 top sites, already surfacing…"
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: React → Vue.js → CSS → Web Performance.",
+   "explanation": "The source lists them in this order: The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from… → And BEACON is a newly open-sourced dataset of billions of real-user Core Web Vitals measurements from 10,000 top sites, already surfacing….",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +285,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T02:19:05+00:00"
+ "published_at": "2026-12-27T03:12:49+00:00"
 }

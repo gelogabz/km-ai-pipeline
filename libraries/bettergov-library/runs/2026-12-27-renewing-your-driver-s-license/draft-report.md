@@ -1,13 +1,13 @@
 # Draft review report — 2026-12-27-renewing-your-driver-s-license
 
-- Generated: 2026-12-27T01:16:32+00:00
+- Generated: 2026-12-27T03:12:50+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
 ## Guides applied
 
-- Writing guide: `km-ai-pipeline-proj/poc-2/style/writing-guide.md` (`bcd7a9f6302f`)
-- UX outline: `km-ai-pipeline-proj/poc-2/style/ux-outline.md` (`3ea5f1e2c538`)
+- Writing guide: `km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md` (`bcd7a9f6302f`)
+- UX outline: `km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md` (`3ea5f1e2c538`)
 - Content type: How-to guide · Persona: Licensed driver · Audience: Public
 
 ## Trigger
@@ -22,25 +22,25 @@
 - Lead: Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.
 - Objectives:
   - Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.
-  - Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.
-  - Apply the guide to a Licensed driver scenario by naming the right next step.
-- Practice task: You are helping a Licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.
+  - Apply the guide to a task for a licensed driver by naming the right next step.
+- Practice task: You are helping a licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
 
 - Title: Learning path — Renewing your driver's license
 - Format: custom lesson sequence for this topic (7 steps, about 21 minutes)
-- Concepts: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion, Check If One Has Committed A Traffic Violation
+- Services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion, Check If One Has Committed A Traffic Violation
 - Markdown: `draft/learning-path/index.md`
 
 ### Quiz
 
 - Title: Knowledge check — Renewing your driver's license · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Licensed driver asks what the “Renewing your driver's license” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source guide “Renewing your driver's license”?
 - Options: Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission., The MySSS Card replaces new UMID applications., Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration., Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.
 - Answer: Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.
-- Feedback: The source guide says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”
+- Feedback: The source says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”
 
 ## Alignment
 

@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
- "generated_at": "2026-12-27T02:19:04+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:building-an-ai-agent-is-easy",
@@ -12,7 +12,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
   "read_minutes": 4,
@@ -31,7 +31,7 @@
   }
  },
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -54,13 +54,13 @@
   "dots": "●●●●○"
  },
  "objectives": [
-  "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+  "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
   "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-  "Apply the guide to a AI engineer scenario by naming the right next step."
+  "Apply the post to a task for an AI engineer by naming one idea to try next."
  ],
- "persona_action": "Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
+ "persona_action": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.",
  "deadline": null,
- "practice_task": "You are helping a AI engineer prepare for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping an AI engineer apply “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -94,9 +94,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
    "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -130,35 +130,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:building-an-ai-agent-is-easy",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:building-an-ai-agent-is-easy",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "ai-agents",
     "term_name": "AI Agents"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "agentic-ai",
     "term_name": "Agentic AI"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "observability",
-    "term_name": "Observability"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "ai-agents",
-    "term_name": "AI Agents"
+    "term_slug": "guide:building-an-ai-agent-is-easy",
+    "term_name": "Source post"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…",
    "answer_index": 0,
-   "explanation": "The source guide says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”",
+   "explanation": "The source says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "4 minutes.",
+   "answer_index": 0,
+   "explanation": "The source says: “4 minutes.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "AI Agents",
    "answer_index": 0,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Agentic AI",
    "answer_index": 3,
@@ -188,24 +196,15 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Observability",
-   "answer_index": 0,
-   "explanation": "Observability: Logs, traces, and metrics that show what an AI system did, how long it took, and where it failed. [Glossary reference](/glossary/observability/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "AI Agents",
-    "Agentic AI",
-    "Observability",
-    "Large Language Models (LLMs)"
+    "Getting an AI agent to work for the first time can feel surprisingly easy. And suddenly, you have something impressive.",
+    "The agent needs a predictable failure path. What happens when confidence is low?",
+    "Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable…"
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: AI Agents → Agentic AI → Observability → Large Language Models (LLMs).",
+   "explanation": "The source lists them in this order: Getting an AI agent to work for the first time can feel surprisingly easy. And suddenly, you have something impressive. → The agent needs a predictable failure path. What happens when confidence is low? → Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable….",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +286,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T02:19:04+00:00"
+ "published_at": "2026-12-27T03:12:49+00:00"
 }

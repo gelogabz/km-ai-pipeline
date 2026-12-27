@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-pag-ibig-fund-membership",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:33+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
-   "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+   "Apply the guide to a task for a Pag-IBIG member by naming the right next step."
   ],
   "instructional_material_lead": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
   "practice_task": "You are helping a Pag-IBIG member prepare for “Pag-IBIG Fund Membership”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Register Your Pag-IBIG Member's Information",
-   "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
-   "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
-   "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps 1–2",
+   "Steps 3–4",
+   "Steps 5–6",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A Pag-IBIG member asks what the “Pag-IBIG Fund Membership” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Pag-IBIG Fund Membership”?",
    "options": [
     "Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration.",
     "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
@@ -62,7 +65,7 @@
     "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions."
    ],
    "answer": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
-   "explanation": "The source guide says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”"
+   "explanation": "The source says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
-   "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+   "Apply the guide to a task for a Pag-IBIG member by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:pagibig",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-your-pag-ibig-members-information",
     "term_name": "Register Your Pag-IBIG Member's Information"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
     "term_name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
-    "term_name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "register-your-pag-ibig-members-information",
-    "term_name": "Register Your Pag-IBIG Member's Information"
+    "term_slug": "guide:pagibig",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-pag-ibig-fund-membership/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:33+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

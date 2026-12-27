@@ -4,7 +4,7 @@
 
 ## Definition
 
-Government agency: Bureau of Internal Revenue. Address: BIR National Office Building, BIR Road Diliman, Quezon City. Website: www.bir.gov.ph. Email: commissioner@bir.gov.ph. Contact: 8922-3293; 8981-7121; 8981-7124. Parent department: DEPARTMENT OF FINANCE.
+Address: BIR National Office Building, BIR Road Diliman, Quezon City. Website: www.bir.gov.ph. Email: commissioner@bir.gov.ph. Contact: 8922-3293; 8981-7121; 8981-7124. Parent department: DEPARTMENT OF FINANCE.
 
 ## Used in
 

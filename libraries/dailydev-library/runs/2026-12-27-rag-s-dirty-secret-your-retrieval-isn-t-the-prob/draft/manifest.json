@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob",
- "generated_at": "2026-12-27T02:19:04+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:rag-s-dirty-secret",
@@ -12,7 +12,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
   "read_minutes": 1,
@@ -31,7 +31,7 @@
   }
  },
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -54,13 +54,13 @@
   "dots": "●●●○○"
  },
  "objectives": [
-  "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” guide covers, who it is for, and what it costs.",
+  "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” post argues and who it is for.",
   "Identify 3 key concepts: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering.",
-  "Apply the guide to a AI engineer scenario by naming the right next step."
+  "Apply the post to a task for an AI engineer by naming one idea to try next."
  ],
- "persona_action": "Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
+ "persona_action": "Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.",
  "deadline": null,
- "practice_task": "You are helping a AI engineer prepare for “RAG's dirty secret: your retrieval isn't the problem, your prompt is.”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping an AI engineer apply “RAG's dirty secret: your retrieval isn't the problem, your prompt is.”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -94,9 +94,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” guide covers, who it is for, and what it costs.",
+   "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” post argues and who it is for.",
    "Identify 3 key concepts: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -130,35 +130,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:rag-s-dirty-secret",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:rag-s-dirty-secret",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "rag",
     "term_name": "Retrieval-Augmented Generation (RAG)"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "llm",
     "term_name": "Large Language Models (LLMs)"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "prompt-engineering",
-    "term_name": "Prompt Engineering"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "rag",
-    "term_name": "Retrieval-Augmented Generation (RAG)"
+    "term_slug": "guide:rag-s-dirty-secret",
+    "term_name": "Source post"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.”",
+   "explanation": "The source says: “Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "1 minutes.",
+   "answer_index": 2,
+   "explanation": "The source says: “1 minutes.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Retrieval-Augmented Generation (RAG)",
    "answer_index": 0,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "Large Language Models (LLMs)",
    "answer_index": 2,
@@ -188,24 +196,16 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Prompt Engineering",
-   "answer_index": 1,
-   "explanation": "Prompt Engineering: Writing and testing instructions so a language model produces reliable, grounded output. [Glossary reference](/glossary/prompt-engineering/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Retrieval-Augmented Generation (RAG)",
-    "Large Language Models (LLMs)",
-    "Prompt Engineering",
-    "Retrieval"
+    "Everyone talks about RAG failures as a retrieval problem — bad chunking, wrong embeddings, weak re-ranking. Fix the retrieval, fix the…",
+    "Retrieval and chunking were fine, yet the model kept confidently answering out-of-scope questions or inventing plausible-looking URLs.",
+    "The fix was rewriting the prompt to give the model explicit, repeated permission to say 'I don't know' when context didn't fully answer a…",
+    "The broader claim: much RAG hallucination stems from never instructing the model on what to do when context is insufficient, not from bad…"
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Retrieval-Augmented Generation (RAG) → Large Language Models (LLMs) → Prompt Engineering → Retrieval.",
+   "explanation": "The source lists them in this order: Everyone talks about RAG failures as a retrieval problem — bad chunking, wrong embeddings, weak re-ranking. Fix the retrieval, fix the… → Retrieval and chunking were fine, yet the model kept confidently answering out-of-scope questions or inventing plausible-looking URLs. → The fix was rewriting the prompt to give the model explicit, repeated permission to say 'I don't know' when context didn't fully answer a… → The broader claim: much RAG hallucination stems from never instructing the model on what to do when context is insufficient, not from bad….",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T02:19:04+00:00"
+ "published_at": "2026-12-27T03:12:49+00:00"
 }

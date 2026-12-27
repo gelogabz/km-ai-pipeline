@@ -14,7 +14,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-09-30",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
   "read_minutes": 2,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” (Web Development). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” (Web Development, daily.dev). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "Frontend developer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?: what the guide covers",
+   "title": "Context API, Zustand, or Redux — which one actually deserves a spot in your app?: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — Context API, Zustand, or Redux — which one actually deserves a spot in your app?",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "React",
     "Redux",

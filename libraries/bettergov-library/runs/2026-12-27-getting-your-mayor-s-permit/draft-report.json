@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-getting-your-mayor-s-permit",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:34+00:00",
+ "generated_at": "2026-12-27T03:12:51+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Getting your Mayor's Permit” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
+   "Apply the guide to a task for a business owner by naming the right next step."
   ],
   "instructional_material_lead": "Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.",
-  "practice_task": "You are helping a Taxpayer or business owner prepare for “Getting your Mayor's Permit”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping a business owner prepare for “Getting your Mayor's Permit”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Register A Sole Proprietorship Business",
-   "Register A Business Name",
-   "Report Gross Monthly Sales of Business Taxpayers",
-   "Request A Business Name Certificate"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps: worked example: Quezon City online (1–4)",
+   "Steps: worked example: Quezon City online (5–8)",
+   "Steps: worked example: Quezon City online (9–12)",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A Taxpayer or business owner asks what the “Getting your Mayor's Permit” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Getting your Mayor's Permit”?",
    "options": [
     "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
     "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
@@ -62,7 +65,7 @@
     "Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU."
    ],
    "answer": "Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.",
-   "explanation": "The source guide says: “Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.”"
+   "explanation": "The source says: “Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Getting your Mayor's Permit” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
+   "Apply the guide to a task for a business owner by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:mayors",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-a-sole-proprietorship-business",
     "term_name": "Register A Sole Proprietorship Business"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-a-business-name",
     "term_name": "Register A Business Name"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "report-gross-monthly-sales-of-business-taxpayers",
-    "term_name": "Report Gross Monthly Sales of Business Taxpayers"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "register-a-sole-proprietorship-business",
-    "term_name": "Register A Sole Proprietorship Business"
+    "term_slug": "guide:mayors",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-getting-your-mayor-s-permit/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:34+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

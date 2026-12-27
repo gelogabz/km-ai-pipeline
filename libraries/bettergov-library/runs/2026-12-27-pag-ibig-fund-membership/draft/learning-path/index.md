@@ -1,6 +1,6 @@
 # Learning path — Pag-IBIG Fund Membership
 
-**Audience:** Public · **Persona:** Pag-IBIG member · **Estimated time:** 21 minutes · **Concepts:** 4
+**Audience:** Public · **Persona:** Pag-IBIG member · **Estimated time:** 21 minutes · **Services and agencies:** 4
 **Starts from:** [Pag-IBIG Fund Membership](https://bettergov.ph/guides/pagibig) · Benefits · 2026-10-09
 **Outcome:** Use the “Pag-IBIG Fund Membership” guide to choose the right next step as a Pag-IBIG member.
 
@@ -9,12 +9,12 @@
 By the end, you'll be able to:
 
 - Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
-- Apply the guide to a Pag-IBIG member scenario by naming the right next step.
+- Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
+- Apply the guide to a task for a Pag-IBIG member by naming the right next step.
 
 ## How this path works
 
-Start with what this guide covers, check the services that support it, review what to prepare, then apply the guide to a Pag-IBIG member task. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-pag-ibig-fund-membership/quiz/).
+Start with what this guide covers, get ready, work through the source's own steps or key ideas, then check the services and agencies and apply it to a task for a Pag-IBIG member. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-pag-ibig-fund-membership/quiz/).
 
 ## Steps
 
@@ -24,45 +24,47 @@ Start with what this guide covers, check the services that support it, review wh
 
 **Why it matters.** Check the “Before you start” list and the official PAG-IBIG link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.
 
-**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the description above.
+**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the overview above.
 
-### 2. Register Your Pag-IBIG Member's Information
+### 2. Prepare before you start
 
-**What you need to know.** Register Your Pag-IBIG Member's Information is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/register-your-pag-ibig-members-information/)
+**What to prepare.**
 
-**Why it matters here.** Use this entry when a Pag-IBIG member needs the official service page or route connected to “Pag-IBIG Fund Membership”.
+- Prepare a working mobile number for the one-time PIN (OTP) and an email address.
+- Get your passport or two valid primary IDs, and be ready to take a selfie for account verification.
+- Check that your employer details (employer ID) are available, if you are employed.
 
-**Pause and check.** Explain what Register Your Pag-IBIG Member's Information helps you do and when a Pag-IBIG member would use it. Compare with the description above and revisit the full reference if you need more detail.
+**Pause and check.** Name two things you need ready before you start. Compare with the list above and the source guide.
 
-### 3. Submit Your Pag-IBIG Monthly Remittance (esrs) Online
+### 3. Steps 1–2
 
-**What you need to know.** Submit Your Pag-IBIG Monthly Remittance (esrs) Online is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/submit-your-pag-ibig-monthly-remittance-esrs-online/)
+1. Go to Pag-IBIG online membership registration.
+2. Fill in your personal, address and employment details, then submit to get a Registration Tracking Number (RTN).
 
-**Why it matters here.** Use this entry when a Pag-IBIG member needs the official service page or route connected to “Pag-IBIG Fund Membership”.
+**Pause and check.** Explain in one sentence what steps 1–2 ask you to do. Compare with the numbered list above.
 
-**Pause and check.** Explain what Submit Your Pag-IBIG Monthly Remittance (esrs) Online helps you do and when a Pag-IBIG member would use it. Compare with the description above and revisit the full reference if you need more detail.
+### 4. Steps 3–4
 
-### 4. Pay Pag-IBIG MP2 Savings (voluntary Savings) Online
+3. Get your permanent MID number.
+4. Create a Virtual Pag-IBIG account with your MID, name, birth date and mobile number, then verify with the OTP.
 
-**What you need to know.** Pay Pag-IBIG MP2 Savings (voluntary Savings) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. [Full reference](/glossary/pay-pag-ibig-mp2-savings-voluntary-savings-online/)
+**Pause and check.** Explain in one sentence what steps 3–4 ask you to do. Compare with the numbered list above.
 
-**Why it matters here.** Use this entry when a Pag-IBIG member needs the official service page or route connected to “Pag-IBIG Fund Membership”.
+### 5. Steps 5–6
 
-**Pause and check.** Explain what Pay Pag-IBIG MP2 Savings (voluntary Savings) Online helps you do and when a Pag-IBIG member would use it. Compare with the description above and revisit the full reference if you need more detail.
+5. Upload your ID and selfie to complete verification.
+6. Give your MID to your employer so it can remit your contributions, or pay your own contributions if you are self-employed or a voluntary member.
 
-### 5. Pay Pag-IBIG Regular Savings (mandatory Contribution) Online
+**Pause and check.** Explain in one sentence what steps 5–6 ask you to do. Compare with the numbered list above.
 
-**What you need to know.** Pay Pag-IBIG Regular Savings (mandatory Contribution) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. [Full reference](/glossary/pay-pag-ibig-regular-savings-mandatory-contribution-online/)
+### 6. Services and agencies to know
 
-**Why it matters here.** Use this entry when a Pag-IBIG member needs the official service page or route connected to “Pag-IBIG Fund Membership”.
+- **Register Your Pag-IBIG Member's Information** — Register Your Pag-IBIG Member's Information is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/register-your-pag-ibig-members-information/)
+- **Submit Your Pag-IBIG Monthly Remittance (esrs) Online** — Submit Your Pag-IBIG Monthly Remittance (esrs) Online is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/submit-your-pag-ibig-monthly-remittance-esrs-online/)
+- **Pay Pag-IBIG MP2 Savings (voluntary Savings) Online** — Pay Pag-IBIG MP2 Savings (voluntary Savings) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. [Full reference](/glossary/pay-pag-ibig-mp2-savings-voluntary-savings-online/)
+- **Pay Pag-IBIG Regular Savings (mandatory Contribution) Online** — Pay Pag-IBIG Regular Savings (mandatory Contribution) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. [Full reference](/glossary/pay-pag-ibig-regular-savings-mandatory-contribution-online/)
 
-**Pause and check.** Explain what Pay Pag-IBIG Regular Savings (mandatory Contribution) Online helps you do and when a Pag-IBIG member would use it. Compare with the description above and revisit the full reference if you need more detail.
-
-### 6. Check what you need before you start
-
-**What to prepare.** Prepare a working mobile number for the one-time PIN (OTP) and an email address.
-
-**Check your understanding.** Name the first two items you need before starting. Compare with the list above and the source guide.
+**Pause and check.** Pick one service or agency and explain how it connects to “Pag-IBIG Fund Membership”.
 
 ### 7. Apply it to your work
 

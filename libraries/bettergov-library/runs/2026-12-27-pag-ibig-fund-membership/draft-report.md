@@ -1,13 +1,13 @@
 # Draft review report — 2026-12-27-pag-ibig-fund-membership
 
-- Generated: 2026-12-27T01:16:33+00:00
+- Generated: 2026-12-27T03:12:50+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
 ## Guides applied
 
-- Writing guide: `km-ai-pipeline-proj/poc-2/style/writing-guide.md` (`bcd7a9f6302f`)
-- UX outline: `km-ai-pipeline-proj/poc-2/style/ux-outline.md` (`3ea5f1e2c538`)
+- Writing guide: `km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md` (`bcd7a9f6302f`)
+- UX outline: `km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md` (`3ea5f1e2c538`)
 - Content type: How-to guide · Persona: Pag-IBIG member · Audience: Public
 
 ## Trigger
@@ -22,8 +22,8 @@
 - Lead: Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.
 - Objectives:
   - Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.
-  - Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
-  - Apply the guide to a Pag-IBIG member scenario by naming the right next step.
+  - Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
+  - Apply the guide to a task for a Pag-IBIG member by naming the right next step.
 - Practice task: You are helping a Pag-IBIG member prepare for “Pag-IBIG Fund Membership”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 - Markdown: `draft/instructional-material/index.md`
 
@@ -31,16 +31,16 @@
 
 - Title: Learning path — Pag-IBIG Fund Membership
 - Format: custom lesson sequence for this topic (7 steps, about 21 minutes)
-- Concepts: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online, Pay Pag-IBIG Regular Savings (mandatory Contribution) Online
+- Services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online, Pay Pag-IBIG Regular Savings (mandatory Contribution) Online
 - Markdown: `draft/learning-path/index.md`
 
 ### Quiz
 
 - Title: Knowledge check — Pag-IBIG Fund Membership · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Pag-IBIG member asks what the “Pag-IBIG Fund Membership” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source guide “Pag-IBIG Fund Membership”?
 - Options: Follow a capital-asset sale from the deed and tax payments to the eCAR, Registry of Deeds, and updated tax declaration., Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”., Choose the eSPARC route for a corporation or partnership, prepare the documents, and complete registration and payment., Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.
 - Answer: Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.
-- Feedback: The source guide says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”
+- Feedback: The source says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”
 
 ## Alignment
 

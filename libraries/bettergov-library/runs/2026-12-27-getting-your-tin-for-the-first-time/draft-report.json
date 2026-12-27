@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-getting-your-tin-for-the-first-time",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:31+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+   "Apply the guide to a task for a taxpayer or business owner by naming the right next step."
   ],
   "instructional_material_lead": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
-  "practice_task": "You are helping a Taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping a taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Register for A Taxpayer Identification Number (TIN)",
-   "File Tax Returns and Pay Taxes Online",
-   "Apply for BIR Tax Clearance Certificate",
-   "Bureau of Internal Revenue"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps: new employee",
+   "Steps: self-employed, professional or mixed income",
+   "Steps: one-time transaction or EO 98 (TIN for an ID)",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A Taxpayer or business owner asks what the “Getting your TIN for the first time” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Getting your TIN for the first time”?",
    "options": [
     "Check when VAT registration is required, update your BIR registration, and understand the changes to invoices and returns.",
     "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
@@ -62,7 +65,7 @@
     "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction."
    ],
    "answer": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
-   "explanation": "The source guide says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”"
+   "explanation": "The source says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+   "Apply the guide to a task for a taxpayer or business owner by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:tin",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-for-a-taxpayer-identification-number-tin",
     "term_name": "Register for A Taxpayer Identification Number (TIN)"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "file-tax-returns-and-pay-taxes-online",
     "term_name": "File Tax Returns and Pay Taxes Online"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "apply-for-bir-tax-clearance-certificate",
-    "term_name": "Apply for BIR Tax Clearance Certificate"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "register-for-a-taxpayer-identification-number-tin",
-    "term_name": "Register for A Taxpayer Identification Number (TIN)"
+    "term_slug": "guide:tin",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-getting-your-tin-for-the-first-time/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:32+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

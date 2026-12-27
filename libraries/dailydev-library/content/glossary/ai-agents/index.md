@@ -1,6 +1,6 @@
 # AI Agents
 
-**Type:** Concept · **Category:** AI Agents · **Area:** Agent practice · **Source:** [Official page](https://daily.dev/tags/ai-agents)
+**Type:** Concept · **Category:** AI Agents · **Area:** Agent practice · **Source:** [Reference page](https://daily.dev/tags/ai-agents)
 
 ## Definition
 
@@ -8,7 +8,7 @@ AI systems that plan and use tools to complete tasks, often with a language mode
 
 ## Used in
 
-### Guides
+### Posts
 
 - [Keep the Test When You Change the Agent](/updates/2026-12-27-keep-the-test-when-you-change-the-agent/learning-path/)
 - [Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.](/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/learning-path/)

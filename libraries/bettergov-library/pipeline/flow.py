@@ -37,6 +37,7 @@ from retrieval import BM25Index, tokenize  # noqa: E402
 from blockmarkdown import extract_title, markdown_to_html_node  # noqa: E402
 import build as sitegen_build  # noqa: E402
 import ingest  # noqa: E402
+import sourcegen  # noqa: E402
 
 GLOSSARY_ROOT = "/glossary"
 GENERIC_TOKENS = {
@@ -180,10 +181,13 @@ def glance_parts(guide):
 
 
 def choose_persona(guide):
-    haystack = f"{guide['slug']} {guide['title']}".lower()
+    slug = guide["slug"].lower()
+    slug_tokens = set(slug.split("-"))
+    title = guide["title"].lower()
     for keys, persona in PERSONA_HINTS:
-        if any(key in haystack for key in keys):
-            return persona
+        for key in keys:
+            if key == slug or key in slug_tokens or re.search(rf"\b{re.escape(key)}\b", title):
+                return persona
     return "Service user"
 
 
@@ -197,14 +201,35 @@ def concept_definition(unit):
             f"{unit['title']} is a {category} service{area} listed in the bettergov.ph directory. "
             "Open the official service page to check requirements and apply."
         )
-    if unit["kind"] == "agency":
-        return unit["text"]
-    if unit["kind"] == "office":
-        return unit["text"]
+    if unit["kind"] in ("agency", "office"):
+        text = sourcegen.clean_source_text(unit["text"])
+        text = re.sub(r"^(?:Government (?:agency|office)|Office):\s*", "", text, flags=re.I)
+        if text.lower().startswith(unit["title"].lower()):
+            text = text[len(unit["title"]):].lstrip(" .:-")
+        if text:
+            return text
+        return "A government office listed in the directory."
     return unit["text"]
 
 
-def record_from_guide(guide):
+def concept_clue(unit):
+    meta = unit["meta"]
+    if unit["kind"] == "service":
+        category = meta.get("category") or "government"
+        subcategory = meta.get("subcategory") or ""
+        area = f" in the {subcategory} area" if subcategory and subcategory.lower() != "uncategorized" else ""
+        domain = re.sub(r"^https?://(www\.)?", "", unit.get("url") or "").split("/")[0]
+        link = f" Its official page is {domain}." if domain else ""
+        return f"A {category} service{area}, listed in the directory.{link}"
+    text = sourcegen.clean_source_text(unit.get("text") or concept_definition(unit))
+    title = unit["title"]
+    text = re.sub(r"^(?:Government (?:agency|office)|Office):\s*", "", text, flags=re.I)
+    if text.lower().startswith(title.lower()):
+        text = text[len(title):].lstrip(" .:-")
+    return first_sentence(text, 220) or first_sentence(concept_definition(unit), 220)
+
+
+def record_from_guide(guide, content_type="How-to guide"):
     return {
         "id": f"guide:{guide['slug']}",
         "slug": guide["slug"],
@@ -215,7 +240,7 @@ def record_from_guide(guide):
         "category": guide["category"],
         "agency": guide["agency"],
         "date": guide["last_reviewed"],
-        "type": "How-to guide",
+        "type": content_type,
         "impact": "reference",
         "url": guide["url"],
         "read_minutes": guide["read_minutes"],
@@ -248,22 +273,18 @@ class Indexes:
 
         query = " ".join([guide["title"], guide["description"], section_text(guide, "At a glance")[:600]])
         title_tokens = significant_tokens(f"{guide['title']} {guide['description']}")
+        guide_tokens = significant_tokens(query)
         hits = self.concept_index.search(query, k=60)
         picked, seen = [], set()
         for doc, _ in hits:
             if doc.id in seen:
                 continue
-            if title_tokens & significant_tokens(doc.title):
+            concept_tokens = significant_tokens(doc.title)
+            if concept_tokens and (title_tokens & concept_tokens or guide_tokens & concept_tokens):
                 picked.append(doc)
                 seen.add(doc.id)
             if len(picked) >= limit:
                 break
-        for doc, _ in hits:
-            if len(picked) >= limit:
-                break
-            if doc.id not in seen:
-                picked.append(doc)
-                seen.add(doc.id)
         return [self.concept_by_id[doc.id] for doc in picked[:limit]]
 
 
@@ -283,7 +304,7 @@ def score_guide(guide, indexes, latest_date):
     ]
     return {
         "guide": guide,
-        "record": record_from_guide(guide),
+        "record": record_from_guide(guide, sourcegen.copy_config(indexes.workspace)["content_type"]),
         "score": total,
         "route": "recommend" if total >= 5 else "hold",
         "breakdown": breakdown,
@@ -315,112 +336,35 @@ def find_guide(guides, slug=None, query=None):
 
 
 def _pick_distractors(correct, concepts, indexes, count_n=3):
-    query = f"{correct['title']} {correct['text']}"
-    hits = indexes.concept_index.search(query, k=80)
-    same = []
-    rest = []
-    seen = {correct["id"]}
-    for doc, _ in hits:
-        if doc.id in seen:
+    correct_meta = correct["meta"]
+
+    def domain(unit):
+        return re.sub(r"^https?://(www\.)?", "", unit.get("url") or "").split("/")[0]
+
+    correct_domain = domain(correct)
+    tiers = [[], [], [], []]
+    for unit in concepts:
+        if unit["id"] == correct["id"]:
             continue
-        seen.add(doc.id)
-        unit = indexes.concept_by_id.get(doc.id)
-        if not unit:
+        meta = unit["meta"]
+        same_kind = unit["kind"] == correct["kind"]
+        same_cat = meta.get("category") == correct_meta.get("category")
+        same_sub = meta.get("subcategory") == correct_meta.get("subcategory")
+        if same_kind and same_cat and same_sub and domain(unit) == correct_domain:
             continue
-        if unit["kind"] == correct["kind"] and unit["meta"].get("category") == correct["meta"].get("category"):
-            same.append(unit)
+        if same_kind and same_cat:
+            tiers[0].append(unit)
+        elif same_kind:
+            tiers[1].append(unit)
+        elif same_cat:
+            tiers[2].append(unit)
         else:
-            rest.append(unit)
-    pool = same if len(same) >= count_n else same + rest
-    if len(pool) < count_n:
-        pool += [
-            unit for unit in concepts
-            if unit["id"] != correct["id"] and unit not in pool
-        ]
-    pool.sort(key=lambda unit: hashlib.sha256(f"{correct['id']}:{unit['id']}".encode("utf-8")).hexdigest())
+            tiers[3].append(unit)
+    pool = []
+    for tier in tiers:
+        tier.sort(key=lambda unit: hashlib.sha256(f"{correct['id']}:{unit['id']}".encode("utf-8")).hexdigest())
+        pool.extend(tier)
     return pool[:count_n]
-
-
-def quiz_items(trigger, guide, concepts, indexes, persona, count_n=5):
-    questions = []
-    correct_summary = first_sentence(guide["description"], 240)
-    other_descriptions = [
-        first_sentence(other["description"], 240)
-        for other in indexes.guides.values()
-        if other["slug"] != guide["slug"] and other["description"] != guide["description"]
-    ]
-    others = sorted(
-        set(other_descriptions),
-        key=lambda text: hashlib.sha256(f"{guide['slug']}:{text}".encode("utf-8")).hexdigest(),
-    )[:3]
-    options = [correct_summary] + others
-    options.sort(key=lambda text: hashlib.sha256(f"{guide['slug']}:{text}".encode("utf-8")).hexdigest())
-    questions.append(
-        {
-            "id": "q1",
-            "type": "SINGLE_CHOICE",
-            "prompt": f"A {persona} asks what the “{guide['title']}” guide covers. Which summary matches the source guide?",
-            "options": [{"label": chr(ord("a") + i), "text": text} for i, text in enumerate(options)],
-            "answer_index": options.index(correct_summary),
-            "answer": correct_summary,
-            "explanation": f"The source guide says: “{guide['description']}”",
-            "objective_id": "obj1",
-            "term_slug": trigger["id"],
-            "term_name": "Source guide",
-            "source_url": trigger["url"],
-        }
-    )
-
-    concept_limit = 3 if len(concepts) >= 4 else max(0, count_n - 2)
-    for unit in concepts[:concept_limit]:
-        if len(questions) >= count_n:
-            break
-        distractors = _pick_distractors(unit, indexes.concepts, indexes)
-        names = [unit["title"]] + [item["title"] for item in distractors]
-        names.sort(key=lambda name: hashlib.sha256(f"{unit['id']}:{name}".encode("utf-8")).hexdigest())
-        questions.append(
-            {
-                "id": f"q{len(questions) + 1}",
-                "type": "SINGLE_CHOICE",
-                "prompt": (
-                    f"Your {persona} teammate needs the right service or agency for “{guide['title']}”. "
-                    "Which entry matches this description?\n\n"
-                    f"“{first_sentence(concept_definition(unit), 280)}”\n\n"
-                    "Which service or agency should you point them to?"
-                ),
-                "options": [{"label": chr(ord("a") + i), "text": name} for i, name in enumerate(names)],
-                "answer_index": names.index(unit["title"]),
-                "answer": unit["title"],
-                "explanation": f"{unit['title']}: {concept_definition(unit)} [Glossary reference]({glossary_url(unit['meta']['slug'])})",
-                "objective_id": "obj2",
-                "term_slug": unit["meta"]["slug"],
-                "term_name": unit["title"],
-                "source_url": glossary_url(unit["meta"]["slug"]),
-            }
-        )
-
-    if len(concepts) >= 2 and len(questions) < count_n:
-        ordered_units = concepts[:4]
-        ordered_names = [unit["title"] for unit in ordered_units]
-        shuffled = sorted(
-            ordered_names,
-            key=lambda name: hashlib.sha256(f"{guide['slug']}:{name}".encode("utf-8")).hexdigest(),
-        )
-        questions.append(
-            {
-                "id": f"q{len(questions) + 1}",
-                "type": "ORDERING",
-                "prompt": "Put these services or agencies in the order they appear in the learning path.",
-                "items": shuffled,
-                "answer_order": ordered_names,
-                "answer": ordered_names,
-                "explanation": "The learning path orders them as: " + " → ".join(ordered_names) + ".",
-                "objective_id": "obj2",
-                "term_slug": ordered_units[0]["meta"]["slug"],
-                "term_name": ordered_units[0]["title"],
-            }
-        )
-    return questions[:count_n]
 
 
 def _validate_markdown(name, md):
@@ -445,199 +389,32 @@ def build_draft(run, report, indexes):
     essential = concepts[:3]
     mapping = indexes.workspace.get("topic_concepts", {}).get(guide["slug"])
     concepts_grounded = bool(mapping and all(unit["meta"]["slug"] in mapping for unit in concepts))
-
-    objectives = [
-        f"Describe what the “{guide['title']}” guide covers, who it is for, and what it costs.",
-        "Identify " + count(len(essential), "key service or agency", "key services or agencies")
-        + (": " + ", ".join(unit["title"] for unit in essential) + "." if essential else "."),
-        f"Apply the guide to a {persona} scenario by naming the right next step.",
-    ]
-    practice = (
-        f"You are helping a {persona} prepare for “{guide['title']}”. Using the guide, "
-        "name the first document or appointment they need and the service or agency that handles it. "
-        "Compare your answer with the Before you start and Steps sections of the source guide."
+    copy = sourcegen.copy_config(indexes.workspace)
+    hooks = {
+        "concept_definition": concept_definition,
+        "concept_clue": concept_clue,
+        "pick_distractors": lambda unit: _pick_distractors(unit, indexes.concepts, indexes),
+        "glossary_url": glossary_url,
+    }
+    built = sourcegen.build_products(
+        trigger, guide, concepts, indexes, persona, audience, copy,
+        run["run_id"], dots, hooks,
     )
-    persona_note = (
-        f"Check the “Before you start” list and the official {guide['agency']} link before acting. "
-        "Fees, requirements, and appointment slots can change; confirm them on the source guide."
-    )
-    questions = quiz_items(trigger, guide, concepts, indexes, persona)
+    objectives = built["objectives"]
+    practice = built["practice"]
+    persona_note = built["persona_note"]
+    questions = built["questions"]
+    path_step_count = built["path_step_count"]
+    estimated_minutes = built["estimated_minutes"]
+    products = built["products"]
+    material_md = products["instructional-material"]["markdown"]
+    path_md = products["learning-path"]["markdown"]
+    quiz_md = products["quiz"]["markdown"]
     l3 = "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
     evaluation = {
         "L1": "Informal reaction check after reading; no gate.",
         "L2": f"{count(len(questions), 'question')} knowledge check with explanatory feedback.",
         "L3": l3,
-    }
-    glance = glance_parts(guide)
-    glance_lines = []
-    for key, label in (("who", "Who this is for"), ("cost", "What it costs"), ("time", "How long it takes")):
-        if glance.get(key):
-            glance_lines.append(f"- **{label}:** {first_sentence(glance[key], 240)}")
-    if not glance_lines:
-        glance_lines = [f"- {first_sentence(guide['description'], 240)}"]
-
-    concept_lines = [
-        f"- {unit['title']} — {first_sentence(concept_definition(unit), 200)} [Full reference]({glossary_url(unit['meta']['slug'])})"
-        for unit in essential
-    ] or ["- No related service or agency matched this guide."]
-
-    material_md = "\n".join(
-        [
-            f"# {guide['title']}",
-            "",
-            f"**Category:** {guide['category']} · **Type:** {content_type} · **Audience:** {audience} · **Persona:** {persona}",
-            f"**Reviewed:** {guide['last_reviewed']} · **Status:** CURRENT · **Relevancy:** {dots} · **Source:** [bettergov.ph guide]({guide['url']})",
-            "",
-            "## What you'll be able to do",
-            "",
-            "By the end, you'll be able to:",
-            "",
-            *[f"- {objective}" for objective in objectives],
-            "",
-            "## What this guide covers",
-            "",
-            guide["description"],
-            "",
-            "## At a glance",
-            "",
-            *glance_lines,
-            "",
-            f"## What this means for {persona}",
-            "",
-            persona_note,
-            "",
-            "## Key services and agencies",
-            "",
-            *concept_lines,
-            "",
-            "## Try it",
-            "",
-            practice,
-            "",
-            "## What to do next",
-            "",
-            f"1. Open the [source guide]({guide['url']}) and confirm fees, requirements, and appointment details.",
-            f"2. Check the services and agencies above, starting with {essential[0]['title'] if essential else 'the source guide'}.",
-            f"3. Walk the [aligned learning path]({base_url}/learning-path/) and use the [knowledge check]({base_url}/quiz/) to test your understanding.",
-            "",
-            "## Sources",
-            "",
-            f"- [{guide['title']}]({guide['url']}) · bettergov.ph · {guide['last_reviewed']}",
-            *[f"- [{unit['title']}]({glossary_url(unit['meta']['slug'])})" for unit in essential],
-        ]
-    )
-
-    path_step_count = len(concepts) + 3
-    estimated_minutes = path_step_count * 3
-    before_preview = first_sentence(section_text(guide, "Before you start"), 320) or persona_note
-    path_lines = [
-        f"# Learning path — {guide['title']}",
-        "",
-        f"**Audience:** {audience} · **Persona:** {persona} · **Estimated time:** {estimated_minutes} minutes · **Concepts:** {len(concepts)}",
-        f"**Starts from:** [{guide['title']}]({guide['url']}) · {guide['category']} · {guide['last_reviewed']}",
-        f"**Outcome:** Use the “{guide['title']}” guide to choose the right next step as a {persona}.",
-        "",
-        "## What you'll be able to do",
-        "",
-        "By the end, you'll be able to:",
-        "",
-        *[f"- {objective}" for objective in objectives],
-        "",
-        "## How this path works",
-        "",
-        f"Start with what this guide covers, check the services that support it, review what to prepare, then apply the guide to a {persona} task. Each step ends with a short check. Finish with the [knowledge check]({base_url}/quiz/).",
-        "",
-        "## Steps",
-        "",
-        "### 1. See what this guide covers",
-        "",
-        f"**What this guide covers.** {guide['description']}",
-        "",
-        f"**Why it matters.** {persona_note}",
-        "",
-        "**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the description above.",
-        "",
-    ]
-    for order, unit in enumerate(concepts, start=2):
-        if unit["kind"] == "service":
-            why = f"Use this entry when a {persona} needs the official service page or route connected to “{guide['title']}”."
-        else:
-            why = f"Use this entry to confirm the official contact details and website for “{guide['title']}”."
-        path_lines += [
-            f"### {order}. {unit['title']}",
-            "",
-            f"**What you need to know.** {first_sentence(concept_definition(unit), 260)} [Full reference]({glossary_url(unit['meta']['slug'])})",
-            "",
-            f"**Why it matters here.** {why}",
-            "",
-            f"**Pause and check.** Explain what {unit['title']} helps you do and when a {persona} would use it. Compare with the description above and revisit the full reference if you need more detail.",
-            "",
-        ]
-    prepare_order = len(concepts) + 2
-    apply_order = len(concepts) + 3
-    path_lines += [
-        f"### {prepare_order}. Check what you need before you start",
-        "",
-        f"**What to prepare.** {before_preview}",
-        "",
-        "**Check your understanding.** Name the first two items you need before starting. Compare with the list above and the source guide.",
-        "",
-        f"### {apply_order}. Apply it to your work",
-        "",
-        f"**Your task.** {practice}",
-        "",
-        f"**Next step.** Take the [knowledge check]({base_url}/quiz/) to check what you remember. Revisit any step where you had to look back.",
-        "",
-        "## Continue",
-        "",
-        f"- [Instructional material]({base_url}/instructional-material/)",
-        f"- [Knowledge check]({base_url}/quiz/)",
-    ]
-    path_md = "\n".join(path_lines)
-
-    quiz_lines = [
-        f"# Knowledge check — {guide['title']}",
-        "",
-        f"**Tier:** Quick Check · **Questions:** {len(questions)} · **Pass bar:** Informal, no gate",
-        f"**Traces to:** [Learning path]({base_url}/learning-path/) · [Instructional material]({base_url}/instructional-material/)",
-        "",
-        "## Questions",
-        "",
-    ]
-    for number, question in enumerate(questions, start=1):
-        if question["type"] == "ORDERING":
-            quiz_lines += [f"### Question {number} — ordering", "", question["prompt"], ""]
-            quiz_lines += [f"- {item}" for item in question["items"]]
-        else:
-            quiz_lines += [f"### Question {number}", ""]
-            for part in question["prompt"].split("\n\n"):
-                quiz_lines += [part, ""]
-            quiz_lines += [f"- {option['label']}) {option['text']}" for option in question["options"]]
-        quiz_lines.append("")
-    quiz_lines += ["## Answers and feedback", ""]
-    for number, question in enumerate(questions, start=1):
-        quiz_lines += [f"### Question {number}", ""]
-        if question["type"] == "ORDERING":
-            quiz_lines += ["Correct order:", ""]
-            quiz_lines += [f"{index}. {name}" for index, name in enumerate(question["answer_order"], start=1)]
-            quiz_lines.append("")
-        else:
-            correct = question["options"][question["answer_index"]]
-            quiz_lines += [f"**Correct answer:** {correct['label']}) {correct['text']}", ""]
-        quiz_lines += [f"**Feedback:** {question['explanation']}", ""]
-    quiz_lines += [
-        "## Alignment",
-        "",
-        "- Each question maps to an objective and the aligned learning path.",
-        f"- Objectives: {'; '.join(objectives)}",
-        f"- Learning path: {path_step_count} steps, about {estimated_minutes} minutes, generated for this topic.",
-    ]
-    quiz_md = "\n".join(quiz_lines)
-
-    products = {
-        "instructional-material": {"title": guide["title"], "markdown": material_md, "url": f"{base_url}/instructional-material/"},
-        "learning-path": {"title": f"Learning path — {guide['title']}", "markdown": path_md, "url": f"{base_url}/learning-path/"},
-        "quiz": {"title": f"Knowledge check — {guide['title']}", "markdown": quiz_md, "url": f"{base_url}/quiz/"},
     }
     for name, product in products.items():
         _validate_markdown(name, product["markdown"])
@@ -758,7 +535,7 @@ def build_draft(run, report, indexes):
             "objectives": objectives,
             "instructional_material_lead": guide["description"],
             "practice_task": practice,
-            "learning_path_steps": [unit["title"] for unit in concepts],
+            "learning_path_steps": built["path_titles"],
             "quiz_questions": len(questions),
             "quiz_types": sorted(quiz_types),
             "quiz_sample": {
@@ -811,7 +588,7 @@ def build_draft(run, report, indexes):
         "",
         f"- Title: {products['learning-path']['title']}",
         f"- Format: custom lesson sequence for this topic ({path_step_count} steps, about {estimated_minutes} minutes)",
-        f"- Concepts: {', '.join(unit['title'] for unit in concepts)}",
+        f"- {sourcegen.title_case(copy['concept_noun_plural'])}: {', '.join(unit['title'] for unit in concepts)}",
         "- Markdown: `draft/learning-path/index.md`",
         "",
         "### Quiz",
@@ -831,7 +608,7 @@ def build_draft(run, report, indexes):
         "",
         f"- Learning objectives: {len(objectives)}",
         f"- Learning path: custom lesson sequence, {path_step_count} steps, about {estimated_minutes} minutes",
-        f"- Services and agencies: {', '.join(unit['title'] for unit in concepts) or 'none'}",
+        f"- {sourcegen.title_case(copy['concept_noun_plural'])}: {', '.join(unit['title'] for unit in concepts) or 'none'}",
         f"- Quiz: {count(len(questions), 'question')} traced to objectives and learning-path concepts ({', '.join(sorted(quiz_types))})",
         f"- Evaluation: L1={evaluation['L1']} L2={evaluation['L2']} L3={evaluation['L3']}",
         f"- AI bot: {draft_report['bot_after_approval']}",
@@ -926,22 +703,23 @@ def cmd_discover(args):
     run_dir.mkdir(parents=True, exist_ok=True)
 
     persona = choose_persona(selected["guide"])
-    content_type = "How-to guide"
+    copy = sourcegen.copy_config(workspace)
+    content_type = copy["content_type"]
     rationale = (
-        f"Selected “{guide['title']}” ({guide['category']}, bettergov.ph). "
+        f"Selected “{guide['title']}” ({guide['category']}, {copy['source_name']}). "
         f"Its score is {selected['score']}/8, routing it as {selected['route']}. "
-        f"{count(len(selected['concepts']), 'related service or agency', 'related services or agencies')} support a custom learning path for this topic. "
+        f"{count(len(selected['concepts']), 'related ' + copy['concept_noun'], 'related ' + copy['concept_noun_plural'])} support a custom learning path for this topic. "
         "Gate 1 must approve this report before any draft is generated."
     )
     proposed = {
         "instructional_material": {
-            "title": f"{guide['title']}: what the guide covers",
+            "title": f"{guide['title']}: what the {copy['item']} covers",
             "format": "Markdown lesson using writing guide + UX outline",
         },
         "learning_path": {
             "title": f"Learning path — {guide['title']}",
             "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-            "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+            "format_note": f"Built from the source {copy['item']} sections and grounded {copy['concept_noun_plural']}",
             "terms": [unit["title"] for unit in selected["concepts"]],
             "glossary_path": None,
         },
@@ -996,7 +774,7 @@ def cmd_discover(args):
         f"- Generated: {report['generated_at']}",
         "- Status: awaiting Gate 1 (report review)",
         "",
-        "## Trigger guide",
+        f"## Trigger {copy['item']}",
         "",
         f"**{guide['title']}**",
         "",
@@ -1028,7 +806,7 @@ def cmd_discover(args):
         f"- Writing guide: `{report['writing_plan']['guides']['writing_guide']['path']}`",
         f"- UX outline: `{report['writing_plan']['guides']['ux_outline']['path']}`",
         "",
-        "## Related services and agencies",
+        f"## Related {copy['concept_noun_plural']}",
         "",
     ]
     for unit in selected["concepts"]:
@@ -1243,12 +1021,13 @@ def write_glossary_pages(published):
     glossary_root.mkdir(parents=True)
 
     slugs = sorted(uses, key=lambda slug: concepts[slug]["title"].lower())
+    copy = sourcegen.copy_config(load_workspace())
     lines = [
         "# Glossary",
         "",
-        f"Short references for the {count(len(slugs), 'service or agency', 'services or agencies')} used by the published guides.",
+        f"Short references for the {count(len(slugs), copy['concept_noun'], copy['concept_noun_plural'])} used by the published {copy['items']}.",
         "",
-        "## Services and agencies",
+        f"## {copy['glossary_heading']}",
         "",
     ]
     for slug in slugs:
@@ -1262,7 +1041,7 @@ def write_glossary_pages(published):
         lines = [
             f"# {unit['title']}",
             "",
-            f"**Type:** {meta.get('type', unit['kind'].title())} · **Category:** {meta.get('category') or 'Government'} · **Area:** {meta.get('subcategory') or 'Directory'} · **Source:** [Official page]({unit['url']})",
+            f"**Type:** {meta.get('type', unit['kind'].title())} · **Category:** {meta.get('category') or 'Government'} · **Area:** {meta.get('subcategory') or 'Directory'} · **Source:** [{copy['glossary_source_label']}]({unit['url']})",
             "",
             "## Definition",
             "",
@@ -1270,7 +1049,7 @@ def write_glossary_pages(published):
             "",
             "## Used in",
             "",
-            "### Guides",
+            f"### {copy['used_in_label']}",
             "",
         ]
         for entry in uses[slug]:
@@ -1282,10 +1061,12 @@ def write_glossary_pages(published):
 
 
 def write_library_index(published):
+    workspace = load_workspace()
+    copy = sourcegen.copy_config(workspace)
     lines = [
-        "# BetterGov.ph — Published Library",
+        f"# {workspace.get('hub_title') or 'Published Library'}",
         "",
-        "Each approved guide has three Markdown pages: a lesson, a learning path, and a knowledge check. "
+        f"Each approved {copy['item']} has three Markdown pages: a lesson, a learning path, and a knowledge check. "
         "The site pages are built from those files.",
         "",
     ]
@@ -1297,7 +1078,7 @@ def write_library_index(published):
             "",
             f"{entry['source_update']['platform']} · {entry['source_update']['date']} · run `{entry['run_id']}`",
             "",
-            f"[Source guide]({entry['source_update']['url']})",
+            f"[{copy['source_label']}]({entry['source_update']['url']})",
             "",
             f"- [Instructional material]({entry['products']['instructional-material']['url']})",
             f"- [Learning path]({entry['products']['learning-path']['url']})",

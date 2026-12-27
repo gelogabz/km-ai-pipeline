@@ -57,19 +57,19 @@
    }
   ]
  },
- "rationale": "Selected “Getting a Philippine passport” (Travel & ID, bettergov.ph). Its score is 8/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Getting a Philippine passport” (Travel & ID, bettergov.ph). Its score is 8/8, routing it as recommend. 4 related services and agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
   "content_type": "How-to guide",
   "persona": "First-time or renewing applicant",
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -98,17 +98,17 @@
    "slug": "department-of-foreign-affairs",
    "id": "agency:department-of-foreign-affairs",
    "name": "Department of Foreign Affairs",
-   "def": "Government agency: Department of Foreign Affairs. Address: 2330 Roxas Boulevard, Pasay City. Website: www.dfa.gov.ph. Email: osec@dfa.gov.ph.",
+   "def": "Address: 2330 Roxas Boulevard, Pasay City. Website: www.dfa.gov.ph. Email: osec@dfa.gov.ph.",
    "url": "/glossary/department-of-foreign-affairs/",
    "match_score": null,
    "title_overlap": true
   },
   {
-   "slug": "apply-for-recognition-as-filipino-citizen",
-   "id": "service:apply-for-recognition-as-filipino-citizen",
-   "name": "Apply for Recognition as Filipino Citizen",
-   "def": "Apply for Recognition as Filipino Citizen is a Passport and Travel service under Visa and Citizenship listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
-   "url": "/glossary/apply-for-recognition-as-filipino-citizen/",
+   "slug": "request-a-birth-certificate-via-psa-serbilis",
+   "id": "service:request-a-birth-certificate-via-psa-serbilis",
+   "name": "Request A Birth Certificate Via PSA Serbilis",
+   "def": "Request A Birth Certificate Via PSA Serbilis is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/request-a-birth-certificate-via-psa-serbilis/",
    "match_score": null,
    "title_overlap": true
   }
@@ -122,12 +122,12 @@
   "learning_path": {
    "title": "Learning path — Getting a Philippine passport",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "format_note": "Built from the source guide sections and grounded services and agencies",
    "terms": [
     "Schedule Passport Application Appointment",
     "Apply Travel Clearance for Minors",
     "Department of Foreign Affairs",
-    "Apply for Recognition as Filipino Citizen"
+    "Request A Birth Certificate Via PSA Serbilis"
    ],
    "glossary_path": null
   },

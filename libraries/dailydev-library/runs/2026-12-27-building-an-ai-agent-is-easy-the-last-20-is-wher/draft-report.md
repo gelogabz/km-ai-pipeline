@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher
 
-- Generated: 2026-12-27T02:19:04+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: AI engineer · Audience: Public
+- Content type: Explainer · Persona: AI engineer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.
 - Lead: A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…
 - Objectives:
-  - Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.
+  - Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.
   - Identify 3 key concepts: AI Agents, Agentic AI, Observability.
-  - Apply the guide to a AI engineer scenario by naming the right next step.
-- Practice task: You are helping a AI engineer prepare for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for an AI engineer by naming one idea to try next.
+- Practice task: You are helping an AI engineer apply “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard. · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A AI engineer asks what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”?
 - Options: A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…, A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale., CSS-in-JS is having a rough day., A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…
 - Answer: A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…
-- Feedback: The source guide says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”
+- Feedback: The source says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”
 
 ## Alignment
 

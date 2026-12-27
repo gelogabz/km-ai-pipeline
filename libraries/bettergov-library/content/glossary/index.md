@@ -1,12 +1,11 @@
 # Glossary
 
-Short references for the 35 services or agencies used by the published guides.
+Short references for the 36 services and agencies used by the published guides.
 
 ## Services and agencies
 
 - [Apply for BIR Tax Clearance Certificate](/glossary/apply-for-bir-tax-clearance-certificate/)
 - [Apply for NBI Multipurpose Clearance](/glossary/apply-for-nbi-multipurpose-clearance/)
-- [Apply for Recognition as Filipino Citizen](/glossary/apply-for-recognition-as-filipino-citizen/)
 - [Apply Travel Clearance for Minors](/glossary/apply-travel-clearance-for-minors/)
 - [Bureau of Internal Revenue](/glossary/bureau-of-internal-revenue/)
 - [Calculate Possible Retirement Benefit With SSS](/glossary/calculate-possible-retirement-benefit-with-sss/)
@@ -17,6 +16,7 @@ Short references for the 35 services or agencies used by the published guides.
 - [Foreign Driver's License Conversion](/glossary/foreign-license-conversion-philippines/)
 - [Get A Driver's License](/glossary/get-a-drivers-license/)
 - [Get A Mysss Card](/glossary/get-a-mysss-card/)
+- [Get A Postal ID](/glossary/get-a-postal-id/)
 - [Locate Philhealth Accredited Health Care Institutions](/glossary/locate-philhealth-accredited-health-care-institutions/)
 - [Pay Pag-IBIG MP2 Savings (voluntary Savings) Online](/glossary/pay-pag-ibig-mp2-savings-voluntary-savings-online/)
 - [Pay Pag-IBIG Regular Savings (mandatory Contribution) Online](/glossary/pay-pag-ibig-regular-savings-mandatory-contribution-online/)
@@ -24,6 +24,7 @@ Short references for the 35 services or agencies used by the published guides.
 - [Register A Business Name](/glossary/register-a-business-name/)
 - [Register A Sole Proprietorship Business](/glossary/register-a-sole-proprietorship-business/)
 - [Register for A Taxpayer Identification Number (TIN)](/glossary/register-for-a-taxpayer-identification-number-tin/)
+- [Register to the Philippine Identification System (philsys) or National ID](/glossary/register-to-the-philippine-identification-system-philsys-or-national-id/)
 - [Register Your Pag-IBIG Member's Information](/glossary/register-your-pag-ibig-members-information/)
 - [Renew NBI Multipurpose Clearance](/glossary/renew-nbi-multipurpose-clearance/)
 - [Renew Your Driver's License](/glossary/renew-your-drivers-license/)

@@ -1,6 +1,6 @@
 # Glossary
 
-Short references for the 31 concepts used by the published guides.
+Short references for the 31 concepts used by the published posts.
 
 ## Concepts
 

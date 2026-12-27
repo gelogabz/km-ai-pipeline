@@ -14,7 +14,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
   "read_minutes": 4,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” (AI Agents). Its score is 6/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” (AI Agents, daily.dev). Its score is 6/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "AI engineer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.: what the guide covers",
+   "title": "Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "AI Agents",
     "Agentic AI",

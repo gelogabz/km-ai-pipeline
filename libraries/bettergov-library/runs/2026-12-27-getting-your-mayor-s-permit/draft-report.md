@@ -1,14 +1,14 @@
 # Draft review report — 2026-12-27-getting-your-mayor-s-permit
 
-- Generated: 2026-12-27T01:16:34+00:00
+- Generated: 2026-12-27T03:12:51+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
 ## Guides applied
 
-- Writing guide: `km-ai-pipeline-proj/poc-2/style/writing-guide.md` (`bcd7a9f6302f`)
-- UX outline: `km-ai-pipeline-proj/poc-2/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: Taxpayer or business owner · Audience: Public
+- Writing guide: `km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md` (`bcd7a9f6302f`)
+- UX outline: `km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md` (`3ea5f1e2c538`)
+- Content type: How-to guide · Persona: Business owner · Audience: Public
 
 ## Trigger
 
@@ -22,25 +22,25 @@
 - Lead: Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.
 - Objectives:
   - Describe what the “Getting your Mayor's Permit” guide covers, who it is for, and what it costs.
-  - Identify 3 key services or agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.
-  - Apply the guide to a Taxpayer or business owner scenario by naming the right next step.
-- Practice task: You are helping a Taxpayer or business owner prepare for “Getting your Mayor's Permit”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Identify 3 key services and agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.
+  - Apply the guide to a task for a business owner by naming the right next step.
+- Practice task: You are helping a business owner prepare for “Getting your Mayor's Permit”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
 
 - Title: Learning path — Getting your Mayor's Permit
 - Format: custom lesson sequence for this topic (7 steps, about 21 minutes)
-- Concepts: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers, Request A Business Name Certificate
+- Services and agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers, Request A Business Name Certificate
 - Markdown: `draft/learning-path/index.md`
 
 ### Quiz
 
 - Title: Knowledge check — Getting your Mayor's Permit · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Taxpayer or business owner asks what the “Getting your Mayor's Permit” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source guide “Getting your Mayor's Permit”?
 - Options: Eligibility, documents and application routes for retirement, disability, and death or survivor benefits., Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission., The MySSS Card replaces new UMID applications., Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.
 - Answer: Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.
-- Feedback: The source guide says: “Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.”
+- Feedback: The source says: “Prepare your business permit application, with Quezon City as a worked example and guidance on fees that vary by LGU.”
 
 ## Alignment
 

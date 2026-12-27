@@ -1,15 +1,15 @@
 # Getting your TIN for the first time
 
 **Category:** Taxes · **Type:** How-to guide · **Audience:** Public · **Persona:** Taxpayer or business owner
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/tin)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●● · **Source:** [Source guide](https://bettergov.ph/guides/tin)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.
-- Apply the guide to a Taxpayer or business owner scenario by naming the right next step.
+- Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.
+- Apply the guide to a task for a taxpayer or business owner by naming the right next step.
 
 ## What this guide covers
 
@@ -33,11 +33,11 @@ Check the “Before you start” list and the official BIR link before acting. F
 
 ## Try it
 
-You are helping a Taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+You are helping a taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/tin) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/tin) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Register for A Taxpayer Identification Number (TIN).
 3. Walk the [aligned learning path](/updates/2026-12-27-getting-your-tin-for-the-first-time/learning-path/) and use the [knowledge check](/updates/2026-12-27-getting-your-tin-for-the-first-time/quiz/) to test your understanding.
 

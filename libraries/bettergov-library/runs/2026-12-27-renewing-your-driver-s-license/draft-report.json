@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-renewing-your-driver-s-license",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:32+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
-   "Apply the guide to a Licensed driver scenario by naming the right next step."
+   "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+   "Apply the guide to a task for a licensed driver by naming the right next step."
   ],
   "instructional_material_lead": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
-  "practice_task": "You are helping a Licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping a licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Renew Your Driver's License",
-   "Get A Driver's License",
-   "Foreign Driver's License Conversion",
-   "Check If One Has Committed A Traffic Violation"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps 1–2",
+   "Steps 3–4",
+   "Steps 5–6",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A Licensed driver asks what the “Renewing your driver's license” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Renewing your driver's license”?",
    "options": [
     "Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission.",
     "The MySSS Card replaces new UMID applications.",
@@ -62,7 +65,7 @@
     "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment."
    ],
    "answer": "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
-   "explanation": "The source guide says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”"
+   "explanation": "The source says: “Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
-   "Apply the guide to a Licensed driver scenario by naming the right next step."
+   "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+   "Apply the guide to a task for a licensed driver by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:drivers",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "renew-your-drivers-license",
     "term_name": "Renew Your Driver's License"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "get-a-drivers-license",
     "term_name": "Get A Driver's License"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "foreign-license-conversion-philippines",
-    "term_name": "Foreign Driver's License Conversion"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "renew-your-drivers-license",
-    "term_name": "Renew Your Driver's License"
+    "term_slug": "guide:drivers",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-renewing-your-driver-s-license/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:32+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

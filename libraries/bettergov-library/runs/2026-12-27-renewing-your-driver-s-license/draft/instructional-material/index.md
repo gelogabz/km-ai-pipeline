@@ -1,15 +1,15 @@
 # Renewing your driver's license
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** Licensed driver
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/drivers)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source guide](https://bettergov.ph/guides/drivers)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.
-- Apply the guide to a Licensed driver scenario by naming the right next step.
+- Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.
+- Apply the guide to a task for a licensed driver by naming the right next step.
 
 ## What this guide covers
 
@@ -33,11 +33,11 @@ Check the “Before you start” list and the official LTO link before acting. F
 
 ## Try it
 
-You are helping a Licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+You are helping a licensed driver prepare for “Renewing your driver's license”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/drivers) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/drivers) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Renew Your Driver's License.
 3. Walk the [aligned learning path](/updates/2026-12-27-renewing-your-driver-s-license/learning-path/) and use the [knowledge check](/updates/2026-12-27-renewing-your-driver-s-license/quiz/) to test your understanding.
 

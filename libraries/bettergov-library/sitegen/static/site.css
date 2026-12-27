@@ -1284,6 +1284,19 @@ a:hover {
   margin: 0;
 }
 
+.footer-brand {
+  display: inline-flex;
+  align-items: center;
+  text-decoration: none;
+}
+
+.footer-logo {
+  display: block;
+  width: auto;
+  height: 28px;
+  mix-blend-mode: multiply;
+}
+
 .footer-links a {
   font-weight: 700;
 }
@@ -1385,7 +1398,12 @@ a:hover {
 
   .footer-inner {
     flex-direction: column;
-    gap: 0.3rem;
+    align-items: flex-start;
+    gap: 0.55rem;
+  }
+
+  .footer-logo {
+    height: 24px;
   }
 
   .doc-body > div > h1 {

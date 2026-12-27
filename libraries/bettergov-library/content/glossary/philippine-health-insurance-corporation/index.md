@@ -4,7 +4,7 @@
 
 ## Definition
 
-Government agency: Philippine Health Insurance Corporation. Address: 22/F-24/F BPI Philam Life Makati, 6811 Ayala Avenue, Makati City. Website: www.philhealth.gov.ph. Email: actioncenter@philhealth.gov.ph.
+Address: 22/F-24/F BPI Philam Life Makati, 6811 Ayala Avenue, Makati City. Website: www.philhealth.gov.ph. Email: actioncenter@philhealth.gov.ph.
 
 ## Used in
 

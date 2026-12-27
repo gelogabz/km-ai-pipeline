@@ -57,19 +57,19 @@
    }
   ]
  },
- "rationale": "Selected “Apply for NBI Clearance online” (Travel & ID, bettergov.ph). Its score is 6/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Apply for NBI Clearance online” (Travel & ID, bettergov.ph). Its score is 6/8, routing it as recommend. 4 related services and agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
   "content_type": "How-to guide",
   "persona": "Clearance applicant",
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -95,20 +95,20 @@
    "title_overlap": true
   },
   {
-   "slug": "get-a-mysss-card",
-   "id": "service:get-a-mysss-card",
-   "name": "Get A Mysss Card",
-   "def": "Get A Mysss Card is a Certificates and IDs service under ID listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
-   "url": "/glossary/get-a-mysss-card/",
+   "slug": "register-to-the-philippine-identification-system-philsys-or-national-id",
+   "id": "service:register-to-the-philippine-identification-system-philsys-or-national-id",
+   "name": "Register to the Philippine Identification System (philsys) or National ID",
+   "def": "Register to the Philippine Identification System (philsys) or National ID is a Certificates and IDs service under ID listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/register-to-the-philippine-identification-system-philsys-or-national-id/",
    "match_score": null,
    "title_overlap": true
   },
   {
-   "slug": "request-a-birth-certificate-via-psa-serbilis",
-   "id": "service:request-a-birth-certificate-via-psa-serbilis",
-   "name": "Request A Birth Certificate Via PSA Serbilis",
-   "def": "Request A Birth Certificate Via PSA Serbilis is a Certificates and IDs service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
-   "url": "/glossary/request-a-birth-certificate-via-psa-serbilis/",
+   "slug": "get-a-postal-id",
+   "id": "service:get-a-postal-id",
+   "name": "Get A Postal ID",
+   "def": "Get A Postal ID is a Certificates and IDs service under ID listed in the bettergov.ph directory. Open the official service page to check requirements and apply.",
+   "url": "/glossary/get-a-postal-id/",
    "match_score": null,
    "title_overlap": true
   }
@@ -122,12 +122,12 @@
   "learning_path": {
    "title": "Learning path — Apply for NBI Clearance online",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "format_note": "Built from the source guide sections and grounded services and agencies",
    "terms": [
     "Apply for NBI Multipurpose Clearance",
     "Renew NBI Multipurpose Clearance",
-    "Get A Mysss Card",
-    "Request A Birth Certificate Via PSA Serbilis"
+    "Register to the Philippine Identification System (philsys) or National ID",
+    "Get A Postal ID"
    ],
    "glossary_path": null
   },

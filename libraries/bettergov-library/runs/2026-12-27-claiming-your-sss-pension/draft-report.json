@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-claiming-your-sss-pension",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:33+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Claiming your SSS pension” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
-   "Apply the guide to a SSS member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
+   "Apply the guide to a task for a SSS member by naming the right next step."
   ],
   "instructional_material_lead": "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
   "practice_task": "You are helping a SSS member prepare for “Claiming your SSS pension”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Calculate Possible Retirement Benefit With SSS",
-   "Update SSS Information",
-   "Get A Mysss Card",
-   "Social Security System"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps: retirement (online)",
+   "Steps: disability",
+   "Steps: death and survivor pension",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A SSS member asks what the “Claiming your SSS pension” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Claiming your SSS pension”?",
    "options": [
     "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
     "Request a Certificate of No Marriage Record at an outlet or online, and check the receiving office’s recency requirements.",
@@ -62,7 +65,7 @@
     "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits."
    ],
    "answer": "Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.",
-   "explanation": "The source guide says: “Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.”"
+   "explanation": "The source says: “Eligibility, documents and application routes for retirement, disability, and death or survivor benefits.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Claiming your SSS pension” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
-   "Apply the guide to a SSS member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
+   "Apply the guide to a task for a SSS member by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:sss-claim",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "calculate-possible-retirement-benefit-with-sss",
     "term_name": "Calculate Possible Retirement Benefit With SSS"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "update-sss-information",
     "term_name": "Update SSS Information"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "get-a-mysss-card",
-    "term_name": "Get A Mysss Card"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "calculate-possible-retirement-benefit-with-sss",
-    "term_name": "Calculate Possible Retirement Benefit With SSS"
+    "term_slug": "guide:sss-claim",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-claiming-your-sss-pension/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:33+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

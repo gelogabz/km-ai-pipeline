@@ -1,7 +1,7 @@
 {
  "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
  "created_at": "2026-12-27T02:19:05+00:00",
- "updated_at": "2026-12-27T02:19:05+00:00",
+ "updated_at": "2026-12-27T03:12:49+00:00",
  "status": "published",
  "trigger": {
   "id": "guide:react-and-vue-s-compilers-converge",
@@ -13,7 +13,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-09-29",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
   "read_minutes": 4,
@@ -46,6 +46,42 @@
   },
   {
    "at": "2026-12-27T02:19:05+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:10:59+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:10:59+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:24+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:24+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
+   "stage": "content",
+   "action": "regenerated",
+   "note": "Content refined from the source sections."
+  },
+  {
+   "at": "2026-12-27T03:12:49+00:00",
    "stage": "publishing",
    "action": "published",
    "note": "Markdown products published; site rebuilt; bot index updated."

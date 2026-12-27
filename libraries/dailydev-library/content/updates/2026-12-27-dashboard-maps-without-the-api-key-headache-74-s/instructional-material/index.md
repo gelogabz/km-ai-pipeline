@@ -1,19 +1,19 @@
 # Dashboard maps without the API key headache: 74 shadcn-style Vue examples
 
-**Category:** Web Development · **Type:** How-to guide · **Audience:** Public · **Persona:** Frontend developer
-**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [source guide](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
+**Category:** Web Development · **Type:** Explainer · **Audience:** Public · **Persona:** Frontend developer
+**Reviewed:** 2026-09-28 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
-- Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.
+- Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.
 - Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.
-- Apply the guide to a Frontend developer scenario by naming the right next step.
+- Apply the post to a task for a frontend developer by naming one idea to try next.
 
-## What this guide covers
+## What this post covers
 
-A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.
+A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds. Components install as source code via the shadcn-vue CLI, allowing customization of markers, clustering, popups, and sidebar sync without package lock-in. A React version is also available.
 
 ## At a glance
 
@@ -23,7 +23,7 @@ A component library called UIPKGE offers 74 editable, shadcn-style map component
 
 ## What this means for Frontend developer
 
-Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.
+Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.
 
 ## Key concepts
 
@@ -33,17 +33,17 @@ Check the “Before you start” list and the official daily.dev link before act
 
 ## Try it
 
-You are helping a Frontend developer prepare for “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+You are helping a frontend developer apply “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 
 ## What to do next
 
-1. Open the [source guide](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw) and confirm fees, requirements, and appointment details.
+1. Open the [Source post](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw) and check the examples and links in the original post.
 2. Check the concepts above, starting with Vue.js.
 3. Walk the [aligned learning path](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/learning-path/) and use the [knowledge check](/updates/2026-12-27-dashboard-maps-without-the-api-key-headache-74-s/quiz/) to test your understanding.
 
 ## Sources
 
-- [Dashboard maps without the API key headache: 74 shadcn-style Vue examples](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw) · source · 2026-09-28
+- [Dashboard maps without the API key headache: 74 shadcn-style Vue examples](https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw) · daily.dev · 2026-09-28
 - [Vue.js](/glossary/vuejs/)
 - [Nuxt](/glossary/nuxt/)
 - [shadcn/ui](/glossary/shadcn/)

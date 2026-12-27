@@ -3,7 +3,7 @@
  "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T02:19:04+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
@@ -27,7 +27,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
   "read_minutes": 4,
@@ -35,17 +35,20 @@
  },
  "samples": {
   "objectives": [
-   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
    "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "instructional_material_lead": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…",
-  "practice_task": "You are helping a AI engineer prepare for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping an AI engineer apply “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
   "learning_path_steps": [
-   "AI Agents",
-   "Agentic AI",
-   "Observability",
-   "Large Language Models (LLMs)"
+   "See what this post covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A AI engineer asks what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source post “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”?",
    "options": [
     "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…",
     "A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.",
@@ -62,7 +65,7 @@
     "A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…"
    ],
    "answer": "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…",
-   "explanation": "The source guide says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”"
+   "explanation": "The source says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”"
   }
  },
  "evaluation": {
@@ -78,9 +81,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+   "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
    "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -114,35 +117,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:building-an-ai-agent-is-easy",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:building-an-ai-agent-is-easy",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "ai-agents",
     "term_name": "AI Agents"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "agentic-ai",
     "term_name": "Agentic AI"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "observability",
-    "term_name": "Observability"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "ai-agents",
-    "term_name": "AI Agents"
+    "term_slug": "guide:building-an-ai-agent-is-easy",
+    "term_name": "Source post"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T02:19:04+00:00",
-  "note": "Approved for Daily.dev library demo."
- }
+ "decision": null
 }

@@ -1,13 +1,13 @@
 # Draft review report — 2026-12-27-philhealth-member-registration
 
-- Generated: 2026-12-27T01:16:32+00:00
+- Generated: 2026-12-27T03:12:50+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
 ## Guides applied
 
-- Writing guide: `km-ai-pipeline-proj/poc-2/style/writing-guide.md` (`bcd7a9f6302f`)
-- UX outline: `km-ai-pipeline-proj/poc-2/style/ux-outline.md` (`3ea5f1e2c538`)
+- Writing guide: `km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md` (`bcd7a9f6302f`)
+- UX outline: `km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md` (`3ea5f1e2c538`)
 - Content type: How-to guide · Persona: PhilHealth member · Audience: Public
 
 ## Trigger
@@ -22,8 +22,8 @@
 - Lead: Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.
 - Objectives:
   - Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.
-  - Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
-  - Apply the guide to a PhilHealth member scenario by naming the right next step.
+  - Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
+  - Apply the guide to a task for a PhilHealth member by naming the right next step.
 - Practice task: You are helping a PhilHealth member prepare for “PhilHealth Member Registration”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 - Markdown: `draft/instructional-material/index.md`
 
@@ -31,16 +31,16 @@
 
 - Title: Learning path — PhilHealth Member Registration
 - Format: custom lesson sequence for this topic (7 steps, about 21 minutes)
-- Concepts: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions, Check Patient's Philhealth Eligibility Status Upon Admission
+- Services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions, Check Patient's Philhealth Eligibility Status Upon Admission
 - Markdown: `draft/learning-path/index.md`
 
 ### Quiz
 
 - Title: Knowledge check — PhilHealth Member Registration · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A PhilHealth member asks what the “PhilHealth Member Registration” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source guide “PhilHealth Member Registration”?
 - Options: Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment., Request a Certificate of No Marriage Record at an outlet or online, and check the receiving office’s recency requirements., Understand assessed value, payment deadlines and penalties, with a Quezon City online payment walkthrough., Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.
 - Answer: Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.
-- Feedback: The source guide says: “Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.”
+- Feedback: The source says: “Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.”
 
 ## Alignment
 

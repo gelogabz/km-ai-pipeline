@@ -32,6 +32,7 @@ DEFAULT_COPY = {
     "source_label": "Source guide",
     "source_desc": "What this guide covers and why it matters.",
     "part_desc": "Open this part of the guide.",
+    "path_desc": "A custom lesson sequence built for this guide.",
     "filter_aria": "Filter guides by category",
     "categories": "categories",
 }
@@ -46,6 +47,7 @@ def workspace_context():
         "tag": workspace.get("tag") or "Library",
         "tagline": workspace.get("tagline") or "Reviewed guides for the library",
         "copy": json.dumps(copy, ensure_ascii=False).replace("</", "<\\/"),
+        "all_items": f"All {copy['items']}",
     }
 
 
@@ -149,6 +151,7 @@ def generate_page(from_path, template_path, dest_path, basepath, content_root, s
         .replace("{{ LibraryTag }}", html.escape(context["tag"]))
         .replace("{{ LibraryTagline }}", html.escape(context["tagline"]))
         .replace("{{ LibraryCopy }}", context["copy"])
+        .replace("{{ AllItems }}", html.escape(context["all_items"]))
         .replace("{{ Content }}", markdown_to_html_node(markdown).to_html())
         .replace('href="/"', f'href="{root_href}"')
         .replace('href="/', f'href="{prefix}')

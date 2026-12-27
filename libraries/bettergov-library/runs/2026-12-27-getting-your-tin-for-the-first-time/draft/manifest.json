@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-getting-your-tin-for-the-first-time",
- "generated_at": "2026-12-27T01:16:31+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:tin",
@@ -20,12 +20,12 @@
  },
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,12 +36,12 @@
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -55,12 +55,12 @@
  },
  "objectives": [
   "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
-  "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
-  "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+  "Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+  "Apply the guide to a task for a taxpayer or business owner by naming the right next step."
  ],
  "persona_action": "Check the “Before you start” list and the official BIR link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
  "deadline": null,
- "practice_task": "You are helping a Taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+ "practice_task": "You are helping a taxpayer or business owner prepare for “Getting your TIN for the first time”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
  "evaluation": {
   "L1": "Informal reaction check after reading; no gate.",
   "L2": "5 questions knowledge check with explanatory feedback.",
@@ -95,8 +95,8 @@
   },
   "objectives": [
    "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
-   "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+   "Apply the guide to a task for a taxpayer or business owner by naming the right next step."
   ],
   "path_terms": [
    {
@@ -135,30 +135,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:tin",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-for-a-taxpayer-identification-number-tin",
     "term_name": "Register for A Taxpayer Identification Number (TIN)"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "file-tax-returns-and-pay-taxes-online",
     "term_name": "File Tax Returns and Pay Taxes Online"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "apply-for-bir-tax-clearance-certificate",
-    "term_name": "Apply for BIR Tax Clearance Certificate"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "register-for-a-taxpayer-identification-number-tin",
-    "term_name": "Register for A Taxpayer Identification Number (TIN)"
+    "term_slug": "guide:tin",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”",
+   "explanation": "The source says: “Choose the right registration route for employment, self-employment, mixed income, or a one-time transaction.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Walk-in, 6 hours (Form 1902 or 1904).",
+   "answer_index": 3,
+   "explanation": "The source says: “Walk-in, 6 hours (Form 1902 or 1904). Online through your employer on ORUS, 2 days, 7 hours and 55 minutes. Online for business, 3 days. (BIR Citizen's Charter 2025)”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Register for A Taxpayer Identification Number (TIN)",
    "answer_index": 1,
@@ -180,7 +188,7 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
+   "question": "q4",
    "type": "SINGLE_CHOICE",
    "answer": "File Tax Returns and Pay Taxes Online",
    "answer_index": 3,
@@ -188,24 +196,16 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q4",
-   "type": "SINGLE_CHOICE",
-   "answer": "Apply for BIR Tax Clearance Certificate",
-   "answer_index": 2,
-   "explanation": "Apply for BIR Tax Clearance Certificate: Apply for BIR Tax Clearance Certificate is a Tax service under Certificates listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/apply-for-bir-tax-clearance-certificate/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Register for A Taxpayer Identification Number (TIN)",
-    "File Tax Returns and Pay Taxes Online",
-    "Apply for BIR Tax Clearance Certificate",
-    "Bureau of Internal Revenue"
+    "Give your new employer your personal details and ID within your first days at work.",
+    "Ask your employer to apply for your TIN through the Employer Service Link on ORUS.",
+    "New hires without a TIN are registered by their employer online (RR 7-2024; BIR Citizen's Charter 2025).",
+    "Wait for the TIN, which arrives in about 2 days, 7 hours and 55 minutes."
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Register for A Taxpayer Identification Number (TIN) → File Tax Returns and Pay Taxes Online → Apply for BIR Tax Clearance Certificate → Bureau of Internal Revenue.",
+   "explanation": "The source lists them in this order: Give your new employer your personal details and ID within your first days at work. → Ask your employer to apply for your TIN through the Employer Service Link on ORUS. → New hires without a TIN are registered by their employer online (RR 7-2024; BIR Citizen's Charter 2025). → Wait for the TIN, which arrives in about 2 days, 7 hours and 55 minutes..",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T01:16:32+00:00"
+ "published_at": "2026-12-27T03:12:50+00:00"
 }

@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-apply-for-nbi-clearance-online",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:31+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
-   "Apply the guide to a Clearance applicant scenario by naming the right next step."
+   "Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.",
+   "Apply the guide to a task for a clearance applicant by naming the right next step."
   ],
   "instructional_material_lead": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
-  "practice_task": "You are helping a Clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping a clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Apply for NBI Multipurpose Clearance",
-   "Renew NBI Multipurpose Clearance",
-   "Get A Mysss Card",
-   "Request A Birth Certificate Via PSA Serbilis"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps 1–3",
+   "Steps 4–6",
+   "Steps 7–8",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A Clearance applicant asks what the “Apply for NBI Clearance online” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “Apply for NBI Clearance online”?",
    "options": [
     "For purely self-employed earners using the 8% option or graduated rates with OSD.",
     "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
@@ -62,7 +65,7 @@
     "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”."
    ],
    "answer": "Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.",
-   "explanation": "The source guide says: “Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.”"
+   "explanation": "The source says: “Prepare your IDs, book and pay online, and understand what happens if your application has a name match or “hit”.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
-   "Apply the guide to a Clearance applicant scenario by naming the right next step."
+   "Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.",
+   "Apply the guide to a task for a clearance applicant by naming the right next step."
   ],
   "path_terms": [
    {
@@ -96,14 +99,14 @@
     "grounded": true
    },
    {
-    "slug": "get-a-mysss-card",
-    "name": "Get A Mysss Card",
+    "slug": "register-to-the-philippine-identification-system-philsys-or-national-id",
+    "name": "Register to the Philippine Identification System (philsys) or National ID",
     "is_update": false,
     "grounded": true
    },
    {
-    "slug": "request-a-birth-certificate-via-psa-serbilis",
-    "name": "Request A Birth Certificate Via PSA Serbilis",
+    "slug": "get-a-postal-id",
+    "name": "Get A Postal ID",
     "is_update": false,
     "grounded": true
    }
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:nbi",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "apply-for-nbi-multipurpose-clearance",
     "term_name": "Apply for NBI Multipurpose Clearance"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "renew-nbi-multipurpose-clearance",
     "term_name": "Renew NBI Multipurpose Clearance"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "get-a-mysss-card",
-    "term_name": "Get A Mysss Card"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "apply-for-nbi-multipurpose-clearance",
-    "term_name": "Apply for NBI Multipurpose Clearance"
+    "term_slug": "guide:nbi",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-apply-for-nbi-clearance-online/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:31+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

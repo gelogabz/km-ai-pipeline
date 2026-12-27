@@ -20,6 +20,7 @@ BOILERPLATE = MAIN_ROOT / "boilerplate"
 LIBRARIES = PROJECT_ROOT / "libraries"
 
 SHARED_FILES = (
+    "pipeline/sourcegen.py",
     "bot/assistant.py",
     "bot/providers.py",
     "bot/retrieval.py",
@@ -30,6 +31,9 @@ SHARED_FILES = (
     "sitegen/blockmarkdown.py",
     "sitegen/build.py",
     "sitegen/template.html",
+    "sitegen/static/favicon.svg",
+    "sitegen/static/gelo-baring-logo.webp",
+    "sitegen/static/gb-icon.webp",
     "sitegen/static/site.css",
     "sitegen/static/site.js",
     "sitegen/static/chat.css",

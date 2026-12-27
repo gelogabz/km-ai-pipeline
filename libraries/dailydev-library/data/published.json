@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T02:19:06+00:00",
+ "updated_at": "2026-12-27T03:12:49+00:00",
  "runs": [
   {
    "run_id": "2026-12-27-dashboard-maps-without-the-api-key-headache-74-s",
-   "published_at": "2026-12-27T02:19:06+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:dashboard-maps-without-the-api-key-headache",
     "slug": "dashboard-maps-without-the-api-key-headache",
@@ -14,7 +14,7 @@
     "category": "Web Development",
     "agency": "daily.dev",
     "date": "2026-09-28",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/dashboard-maps-without-the-api-key-headache-74-shadcn-style-vue-examples-otxuzeyyw",
     "read_minutes": 1,
@@ -33,7 +33,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "Frontend developer",
     "ux_audience": "Public",
     "guides": {
@@ -73,13 +73,13 @@
     "glossary_path": null,
     "learning_path": {
      "kind": "custom-lesson-sequence",
-     "steps": 7,
-     "estimated_minutes": 21
+     "steps": 6,
+     "estimated_minutes": 18
     },
     "objectives": [
-     "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.",
+     "Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.",
      "Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.",
-     "Apply the guide to a Frontend developer scenario by naming the right next step."
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -113,35 +113,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "vuejs",
       "term_name": "Vue.js"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "nuxt",
       "term_name": "Nuxt"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "shadcn",
-      "term_name": "shadcn/ui"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "vuejs",
-      "term_name": "Vue.js"
+      "term_slug": "guide:dashboard-maps-without-the-api-key-headache",
+      "term_name": "Source post"
      }
     ]
    },
@@ -149,7 +149,7 @@
   },
   {
    "run_id": "2026-12-27-linear-ditches-css-in-js-for-stylex-github-s-mig",
-   "published_at": "2026-12-27T02:19:05+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:linear-ditches-css-in-js",
     "slug": "linear-ditches-css-in-js",
@@ -160,7 +160,7 @@
     "category": "Web Development",
     "agency": "daily.dev",
     "date": "2026-10-01",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
     "read_minutes": 3,
@@ -179,7 +179,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "Frontend developer",
     "ux_audience": "Public",
     "guides": {
@@ -223,9 +223,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” guide covers, who it is for, and what it costs.",
+     "Describe what the “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” post argues and who it is for.",
      "Identify 3 key concepts: CSS, Next.js, SvelteKit.",
-     "Apply the guide to a Frontend developer scenario by naming the right next step."
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -259,35 +259,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:linear-ditches-css-in-js",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:linear-ditches-css-in-js",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "css",
       "term_name": "CSS"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "nextjs",
       "term_name": "Next.js"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "sveltekit",
-      "term_name": "SvelteKit"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "css",
-      "term_name": "CSS"
+      "term_slug": "guide:linear-ditches-css-in-js",
+      "term_name": "Source post"
      }
     ]
    },
@@ -295,7 +295,7 @@
   },
   {
    "run_id": "2026-12-27-react-and-vue-s-compilers-converge-linear-finish",
-   "published_at": "2026-12-27T02:19:05+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:react-and-vue-s-compilers-converge",
     "slug": "react-and-vue-s-compilers-converge",
@@ -306,7 +306,7 @@
     "category": "Web Development",
     "agency": "daily.dev",
     "date": "2026-09-29",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl",
     "read_minutes": 4,
@@ -325,7 +325,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "Frontend developer",
     "ux_audience": "Public",
     "guides": {
@@ -369,9 +369,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.",
+     "Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.",
      "Identify 3 key concepts: React, Vue.js, CSS.",
-     "Apply the guide to a Frontend developer scenario by naming the right next step."
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -405,35 +405,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:react-and-vue-s-compilers-converge",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:react-and-vue-s-compilers-converge",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "react",
       "term_name": "React"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "vuejs",
       "term_name": "Vue.js"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "css",
-      "term_name": "CSS"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "react",
-      "term_name": "React"
+      "term_slug": "guide:react-and-vue-s-compilers-converge",
+      "term_name": "Source post"
      }
     ]
    },
@@ -441,7 +441,7 @@
   },
   {
    "run_id": "2026-12-27-angular-tutorial-for-beginners-build-modern-web-",
-   "published_at": "2026-12-27T02:19:05+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:angular-tutorial-for-beginners",
     "slug": "angular-tutorial-for-beginners",
@@ -452,7 +452,7 @@
     "category": "Web Development",
     "agency": "daily.dev",
     "date": "2026-09-29",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/angular-tutorial-for-beginners-build-modern-web-apps-with-angular-complete-guide-fullstack-web-09nin8ls4",
     "read_minutes": 3,
@@ -471,7 +471,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "Web developer",
     "ux_audience": "Public",
     "guides": {
@@ -515,9 +515,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers, who it is for, and what it costs.",
+     "Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” post argues and who it is for.",
      "Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.",
-     "Apply the guide to a Web developer scenario by naming the right next step."
+     "Apply the post to a task for a web developer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -551,35 +551,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:angular-tutorial-for-beginners",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:angular-tutorial-for-beginners",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "angular",
       "term_name": "Angular"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "typescript",
       "term_name": "TypeScript"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "tailwind-css",
-      "term_name": "Tailwind CSS"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "angular",
-      "term_name": "Angular"
+      "term_slug": "guide:angular-tutorial-for-beginners",
+      "term_name": "Source post"
      }
     ]
    },
@@ -587,7 +587,7 @@
   },
   {
    "run_id": "2026-12-27-context-api-zustand-or-redux-which-one-actually-",
-   "published_at": "2026-12-27T02:19:05+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:context-api-zustand-or-redux",
     "slug": "context-api-zustand-or-redux",
@@ -598,7 +598,7 @@
     "category": "Web Development",
     "agency": "daily.dev",
     "date": "2026-09-30",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-your-app--iyhqpw5fk",
     "read_minutes": 2,
@@ -617,7 +617,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "Frontend developer",
     "ux_audience": "Public",
     "guides": {
@@ -661,9 +661,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” guide covers, who it is for, and what it costs.",
+     "Describe what the “Context API, Zustand, or Redux — which one actually deserves a spot in your app?” post argues and who it is for.",
      "Identify 3 key concepts: React, Redux, Zustand.",
-     "Apply the guide to a Frontend developer scenario by naming the right next step."
+     "Apply the post to a task for a frontend developer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -697,35 +697,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:context-api-zustand-or-redux",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "react",
       "term_name": "React"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "redux",
       "term_name": "Redux"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "zustand",
-      "term_name": "Zustand"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "react",
-      "term_name": "React"
+      "term_slug": "guide:context-api-zustand-or-redux",
+      "term_name": "Source post"
      }
     ]
    },
@@ -733,7 +733,7 @@
   },
   {
    "run_id": "2026-12-27-keep-the-test-when-you-change-the-agent",
-   "published_at": "2026-12-27T02:19:04+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:keep-the-test-when-you-change-the-agent",
     "slug": "keep-the-test-when-you-change-the-agent",
@@ -744,7 +744,7 @@
     "category": "AI Agents",
     "agency": "daily.dev",
     "date": "2026-09-29",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/keep-the-test-when-you-change-the-agent-7elk0d54a",
     "read_minutes": 3,
@@ -763,7 +763,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
@@ -807,9 +807,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.",
+     "Describe what the “Keep the Test When You Change the Agent” post argues and who it is for.",
      "Identify 3 key concepts: AI Agents, Software Testing, AI Evals.",
-     "Apply the guide to a AI engineer scenario by naming the right next step."
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -843,35 +843,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:keep-the-test-when-you-change-the-agent",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "ai-agents",
       "term_name": "AI Agents"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "testing",
       "term_name": "Software Testing"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "evals",
-      "term_name": "AI Evals"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "ai-agents",
-      "term_name": "AI Agents"
+      "term_slug": "guide:keep-the-test-when-you-change-the-agent",
+      "term_name": "Source post"
      }
     ]
    },
@@ -879,7 +879,7 @@
   },
   {
    "run_id": "2026-12-27-rag-s-dirty-secret-your-retrieval-isn-t-the-prob",
-   "published_at": "2026-12-27T02:19:04+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:rag-s-dirty-secret",
     "slug": "rag-s-dirty-secret",
@@ -890,7 +890,7 @@
     "category": "AI Agents",
     "agency": "daily.dev",
     "date": "2026-09-29",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/rag-s-dirty-secret-your-retrieval-isn-t-the-problem-your-prompt-is--wuhmq5xaw",
     "read_minutes": 1,
@@ -909,7 +909,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
@@ -953,9 +953,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” guide covers, who it is for, and what it costs.",
+     "Describe what the “RAG's dirty secret: your retrieval isn't the problem, your prompt is.” post argues and who it is for.",
      "Identify 3 key concepts: Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), Prompt Engineering.",
-     "Apply the guide to a AI engineer scenario by naming the right next step."
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -989,35 +989,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:rag-s-dirty-secret",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:rag-s-dirty-secret",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "rag",
       "term_name": "Retrieval-Augmented Generation (RAG)"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "llm",
       "term_name": "Large Language Models (LLMs)"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "prompt-engineering",
-      "term_name": "Prompt Engineering"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "rag",
-      "term_name": "Retrieval-Augmented Generation (RAG)"
+      "term_slug": "guide:rag-s-dirty-secret",
+      "term_name": "Source post"
      }
     ]
    },
@@ -1025,7 +1025,7 @@
   },
   {
    "run_id": "2026-12-27-building-an-ai-agent-is-easy-the-last-20-is-wher",
-   "published_at": "2026-12-27T02:19:04+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:building-an-ai-agent-is-easy",
     "slug": "building-an-ai-agent-is-easy",
@@ -1036,7 +1036,7 @@
     "category": "AI Agents",
     "agency": "daily.dev",
     "date": "2026-10-01",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/building-an-ai-agent-is-easy-the-last-20-is-where-it-gets-hard--jny5of6tc",
     "read_minutes": 4,
@@ -1055,7 +1055,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
@@ -1099,9 +1099,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.",
+     "Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.",
      "Identify 3 key concepts: AI Agents, Agentic AI, Observability.",
-     "Apply the guide to a AI engineer scenario by naming the right next step."
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -1135,35 +1135,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:building-an-ai-agent-is-easy",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "ai-agents",
       "term_name": "AI Agents"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "agentic-ai",
       "term_name": "Agentic AI"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "observability",
-      "term_name": "Observability"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "ai-agents",
-      "term_name": "AI Agents"
+      "term_slug": "guide:building-an-ai-agent-is-easy",
+      "term_name": "Source post"
      }
     ]
    },
@@ -1171,7 +1171,7 @@
   },
   {
    "run_id": "2026-12-27-your-ai-agent-works-but-is-it-actually-ready-for",
-   "published_at": "2026-12-27T02:19:04+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
     "slug": "your-ai-agent-works-but-is-it-actually-ready-for-production",
@@ -1182,7 +1182,7 @@
     "category": "AI Agents",
     "agency": "daily.dev",
     "date": "2026-10-02",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/your-ai-agent-works-but-is-it-actually-ready-for-production--shtmreqv9",
     "read_minutes": 5,
@@ -1201,7 +1201,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
@@ -1245,9 +1245,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” guide covers, who it is for, and what it costs.",
+     "Describe what the “Your AI Agent Works. But Is It Actually Ready for Production?” post argues and who it is for.",
      "Identify 3 key concepts: AI Agents, AI Governance, Observability.",
-     "Apply the guide to a AI engineer scenario by naming the right next step."
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -1281,35 +1281,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "ai-agents",
       "term_name": "AI Agents"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "ai-governance",
       "term_name": "AI Governance"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "observability",
-      "term_name": "Observability"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "ai-agents",
-      "term_name": "AI Agents"
+      "term_slug": "guide:your-ai-agent-works-but-is-it-actually-ready-for-production",
+      "term_name": "Source post"
      }
     ]
    },
@@ -1317,7 +1317,7 @@
   },
   {
    "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",
-   "published_at": "2026-12-27T02:19:03+00:00",
+   "published_at": "2026-12-27T03:12:49+00:00",
    "source_update": {
     "id": "guide:mcp-crash-course",
     "slug": "mcp-crash-course",
@@ -1328,7 +1328,7 @@
     "category": "AI Agents",
     "agency": "daily.dev",
     "date": "2026-09-28",
-    "type": "How-to guide",
+    "type": "Explainer",
     "impact": "reference",
     "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
     "read_minutes": 6,
@@ -1347,7 +1347,7 @@
     }
    },
    "writing_plan": {
-    "content_type": "How-to guide",
+    "content_type": "Explainer",
     "persona": "AI engineer",
     "ux_audience": "Public",
     "guides": {
@@ -1391,9 +1391,9 @@
      "estimated_minutes": 21
     },
     "objectives": [
-     "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.",
+     "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.",
      "Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.",
-     "Apply the guide to a AI engineer scenario by naming the right next step."
+     "Apply the post to a task for an AI engineer by naming one idea to try next."
     ],
     "path_terms": [
      {
@@ -1427,35 +1427,35 @@
       "type": "SINGLE_CHOICE",
       "objective_id": "obj1",
       "term_slug": "guide:mcp-crash-course",
-      "term_name": "Source guide"
+      "term_name": "Source post"
      },
      {
       "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:mcp-crash-course",
+      "term_name": "Source post"
+     },
+     {
+      "question": "q3",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "mcp",
       "term_name": "Model Context Protocol (MCP)"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "ai-agents",
       "term_name": "AI Agents"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "claude",
-      "term_name": "Claude"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "mcp",
-      "term_name": "Model Context Protocol (MCP)"
+      "term_slug": "guide:mcp-crash-course",
+      "term_name": "Source post"
      }
     ]
    },

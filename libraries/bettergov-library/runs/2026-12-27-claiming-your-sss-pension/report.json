@@ -57,19 +57,19 @@
    }
   ]
  },
- "rationale": "Selected “Claiming your SSS pension” (Benefits, bettergov.ph). Its score is 7/8, routing it as recommend. 4 related services or agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Claiming your SSS pension” (Benefits, bettergov.ph). Its score is 7/8, routing it as recommend. 4 related services and agencies support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
   "content_type": "How-to guide",
   "persona": "SSS member",
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -107,7 +107,7 @@
    "slug": "social-security-system",
    "id": "agency:social-security-system",
    "name": "Social Security System",
-   "def": "Government agency: Social Security System. Address: SSS Bldg., East Avenue, Diliman, Quezon City. Website: www.sss.gov.ph. Email: usssaptayo@sss.gov.ph.",
+   "def": "Address: SSS Bldg., East Avenue, Diliman, Quezon City. Website: www.sss.gov.ph. Email: usssaptayo@sss.gov.ph.",
    "url": "/glossary/social-security-system/",
    "match_score": null,
    "title_overlap": true
@@ -122,7 +122,7 @@
   "learning_path": {
    "title": "Learning path — Claiming your SSS pension",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded bettergov.ph services or agencies",
+   "format_note": "Built from the source guide sections and grounded services and agencies",
    "terms": [
     "Calculate Possible Retirement Benefit With SSS",
     "Update SSS Information",

@@ -1,6 +1,6 @@
 # Learning path — PhilHealth Member Registration
 
-**Audience:** Public · **Persona:** PhilHealth member · **Estimated time:** 21 minutes · **Concepts:** 4
+**Audience:** Public · **Persona:** PhilHealth member · **Estimated time:** 21 minutes · **Services and agencies:** 4
 **Starts from:** [PhilHealth Member Registration](https://bettergov.ph/guides/philhealth) · Health · 2026-10-09
 **Outcome:** Use the “PhilHealth Member Registration” guide to choose the right next step as a PhilHealth member.
 
@@ -9,12 +9,12 @@
 By the end, you'll be able to:
 
 - Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
-- Apply the guide to a PhilHealth member scenario by naming the right next step.
+- Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.
+- Apply the guide to a task for a PhilHealth member by naming the right next step.
 
 ## How this path works
 
-Start with what this guide covers, check the services that support it, review what to prepare, then apply the guide to a PhilHealth member task. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-philhealth-member-registration/quiz/).
+Start with what this guide covers, get ready, work through the source's own steps or key ideas, then check the services and agencies and apply it to a task for a PhilHealth member. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-philhealth-member-registration/quiz/).
 
 ## Steps
 
@@ -24,45 +24,54 @@ Start with what this guide covers, check the services that support it, review wh
 
 **Why it matters.** Check the “Before you start” list and the official PHILHEALTH link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.
 
-**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the description above.
+**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the overview above.
 
-### 2. Philippine Health Insurance Corporation
+### 2. Prepare before you start
 
-**What you need to know.** Government agency: Philippine Health Insurance Corporation. [Full reference](/glossary/philippine-health-insurance-corporation/)
+**What to prepare.**
 
-**Why it matters here.** Use this entry to confirm the official contact details and website for “PhilHealth Member Registration”.
+- Download and fill in the PhilHealth Member Registration Form (PMRF).
+- Prepare your PSA birth certificate or a valid ID.
+- Online applications need a scan.
+- List your dependents with their birth or marriage certificates, if you are declaring any.
+- Use an email address that has not been used for another PIN application.
+- Only one application is allowed per email.
 
-**Pause and check.** Explain what Philippine Health Insurance Corporation helps you do and when a PhilHealth member would use it. Compare with the description above and revisit the full reference if you need more detail.
+**Pause and check.** Name two things you need ready before you start. Compare with the list above and the source guide.
 
-### 3. Report Philhealth Premium Contributions of Your Employees
+### 3. Steps: online
 
-**What you need to know.** Report Philhealth Premium Contributions of Your Employees is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/report-philhealth-premium-contributions-of-your-employees/)
+1. Open the PhilHealth PIN application page.
+2. Enter your details as they appear on your PMRF.
+3. Upload your birth certificate or valid ID.
+4. Submit, and wait 3 to 5 working days for your PIN by email.
 
-**Why it matters here.** Use this entry when a PhilHealth member needs the official service page or route connected to “PhilHealth Member Registration”.
+**Pause and check.** Explain in one sentence what steps 1–4 ask you to do. Compare with the numbered list above.
 
-**Pause and check.** Explain what Report Philhealth Premium Contributions of Your Employees helps you do and when a PhilHealth member would use it. Compare with the description above and revisit the full reference if you need more detail.
+### 4. Steps: employees
 
-### 4. Locate Philhealth Accredited Health Care Institutions
+1. Give two completed PMRF copies to your employer's HR.
+2. Check that your employer reports you and deducts your half of the premium from your pay.
 
-**What you need to know.** Locate Philhealth Accredited Health Care Institutions is a Social Services service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/locate-philhealth-accredited-health-care-institutions/)
+**Pause and check.** Explain in one sentence what steps 1–2 ask you to do. Compare with the numbered list above.
 
-**Why it matters here.** Use this entry when a PhilHealth member needs the official service page or route connected to “PhilHealth Member Registration”.
+### 5. Steps: self-earning, voluntary or informal-sector members
 
-**Pause and check.** Explain what Locate Philhealth Accredited Health Care Institutions helps you do and when a PhilHealth member would use it. Compare with the description above and revisit the full reference if you need more detail.
+1. Bring two PMRF copies and your supporting document to a Local Health Insurance Office (LHIO) or PhilHealth Express.
+2. Receive your PIN and Member Data Record (MDR).
+3. Pay your first premium monthly, quarterly, semi-annually or annually through PhilHealth, accredited collecting agents, the Member Portal or the eGov PH app.
+4. Pay on time: the deadline is the last working day of the month or quarter you are paying for.
 
-### 5. Check Patient's Philhealth Eligibility Status Upon Admission
+**Pause and check.** Explain in one sentence what steps 1–4 ask you to do. Compare with the numbered list above.
 
-**What you need to know.** Check Patient's Philhealth Eligibility Status Upon Admission is a Social Services service under Contributions listed in the bettergov.ph directory. [Full reference](/glossary/check-patients-philhealth-eligibility-status-upon-admission/)
+### 6. Services and agencies to know
 
-**Why it matters here.** Use this entry when a PhilHealth member needs the official service page or route connected to “PhilHealth Member Registration”.
+- **Philippine Health Insurance Corporation** — Address: 22/F-24/F BPI Philam Life Makati, 6811 Ayala Avenue, Makati City. [Full reference](/glossary/philippine-health-insurance-corporation/)
+- **Report Philhealth Premium Contributions of Your Employees** — Report Philhealth Premium Contributions of Your Employees is a Contributions service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/report-philhealth-premium-contributions-of-your-employees/)
+- **Locate Philhealth Accredited Health Care Institutions** — Locate Philhealth Accredited Health Care Institutions is a Social Services service under Benefits Registration listed in the bettergov.ph directory. [Full reference](/glossary/locate-philhealth-accredited-health-care-institutions/)
+- **Check Patient's Philhealth Eligibility Status Upon Admission** — Check Patient's Philhealth Eligibility Status Upon Admission is a Social Services service under Contributions listed in the bettergov.ph directory. [Full reference](/glossary/check-patients-philhealth-eligibility-status-upon-admission/)
 
-**Pause and check.** Explain what Check Patient's Philhealth Eligibility Status Upon Admission helps you do and when a PhilHealth member would use it. Compare with the description above and revisit the full reference if you need more detail.
-
-### 6. Check what you need before you start
-
-**What to prepare.** Download and fill in the PhilHealth Member Registration Form (PMRF).
-
-**Check your understanding.** Name the first two items you need before starting. Compare with the list above and the source guide.
+**Pause and check.** Pick one service or agency and explain how it connects to “PhilHealth Member Registration”.
 
 ### 7. Apply it to your work
 

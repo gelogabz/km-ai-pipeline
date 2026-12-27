@@ -13,7 +13,7 @@ This repo brings together four areas of my work. Knowledge management sets the v
 | Path | Purpose |
 |---|---|
 | `main/` | Generator and boilerplate. `python3 main/generate.py --spec <source.json>` creates `libraries/<name>-library/`. |
-| `libraries/bettergov-library/` | BetterGov.ph library built from the ai-bot snapshot. 10 published guides, 67 pages, local glossary and chat. |
+| `libraries/bettergov-library/` | BetterGov.ph library built from the ai-bot snapshot. 10 published guides, 68 pages, local glossary and chat. |
 | `libraries/dailydev-library/` | daily.dev library filtered to web development and AI agents. 10 published posts, 63 pages, local glossary and chat. |
 | `index.html` | Bookshelf landing page linking all libraries for GitHub Pages. |
 | `SITE-DETAILS.md` | Architecture, data model, design system, and operations. |

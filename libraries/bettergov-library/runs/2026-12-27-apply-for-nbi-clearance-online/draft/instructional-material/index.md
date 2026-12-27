@@ -1,15 +1,15 @@
 # Apply for NBI Clearance online
 
 **Category:** Travel & ID · **Type:** How-to guide · **Audience:** Public · **Persona:** Clearance applicant
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/nbi)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/nbi)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.
-- Apply the guide to a Clearance applicant scenario by naming the right next step.
+- Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.
+- Apply the guide to a task for a clearance applicant by naming the right next step.
 
 ## What this guide covers
 
@@ -29,15 +29,15 @@ Check the “Before you start” list and the official NBI link before acting. F
 
 - Apply for NBI Multipurpose Clearance — Apply for NBI Multipurpose Clearance is a Certificates and IDs service under Clearances listed in the bettergov.ph directory. [Full reference](/glossary/apply-for-nbi-multipurpose-clearance/)
 - Renew NBI Multipurpose Clearance — Renew NBI Multipurpose Clearance is a Certificates and IDs service under Clearances listed in the bettergov.ph directory. [Full reference](/glossary/renew-nbi-multipurpose-clearance/)
-- Get A Mysss Card — Get A Mysss Card is a Certificates and IDs service under ID listed in the bettergov.ph directory. [Full reference](/glossary/get-a-mysss-card/)
+- Register to the Philippine Identification System (philsys) or National ID — Register to the Philippine Identification System (philsys) or National ID is a Certificates and IDs service under ID listed in the bettergov.ph directory. [Full reference](/glossary/register-to-the-philippine-identification-system-philsys-or-national-id/)
 
 ## Try it
 
-You are helping a Clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+You are helping a clearance applicant prepare for “Apply for NBI Clearance online”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/nbi) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/nbi) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Apply for NBI Multipurpose Clearance.
 3. Walk the [aligned learning path](/updates/2026-12-27-apply-for-nbi-clearance-online/learning-path/) and use the [knowledge check](/updates/2026-12-27-apply-for-nbi-clearance-online/quiz/) to test your understanding.
 
@@ -46,4 +46,4 @@ You are helping a Clearance applicant prepare for “Apply for NBI Clearance onl
 - [Apply for NBI Clearance online](https://bettergov.ph/guides/nbi) · bettergov.ph · 2026-10-09
 - [Apply for NBI Multipurpose Clearance](/glossary/apply-for-nbi-multipurpose-clearance/)
 - [Renew NBI Multipurpose Clearance](/glossary/renew-nbi-multipurpose-clearance/)
-- [Get A Mysss Card](/glossary/get-a-mysss-card/)
+- [Register to the Philippine Identification System (philsys) or National ID](/glossary/register-to-the-philippine-identification-system-philsys-or-national-id/)

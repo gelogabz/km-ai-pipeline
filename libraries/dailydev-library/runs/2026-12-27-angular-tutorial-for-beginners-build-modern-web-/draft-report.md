@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-angular-tutorial-for-beginners-build-modern-web-
 
-- Generated: 2026-12-27T02:19:05+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: Web developer · Audience: Public
+- Content type: Explainer · Persona: Web developer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web
 - Lead: A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…
 - Objectives:
-  - Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers, who it is for, and what it costs.
+  - Describe what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” post argues and who it is for.
   - Identify 3 key concepts: Angular, TypeScript, Tailwind CSS.
-  - Apply the guide to a Web developer scenario by naming the right next step.
-- Practice task: You are helping a Web developer prepare for “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for a web developer by naming one idea to try next.
+- Practice task: You are helping a web developer apply “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Web developer asks what the “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “Angular Tutorial for Beginners: Build Modern Web Apps with Angular | Complete Guide #fullstack #web”?
 - Options: A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…, As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done., A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…, A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…
 - Answer: A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…
-- Feedback: The source guide says: “A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…”
+- Feedback: The source says: “A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based dynamic routes, and fetching data…”
 
 ## Alignment
 

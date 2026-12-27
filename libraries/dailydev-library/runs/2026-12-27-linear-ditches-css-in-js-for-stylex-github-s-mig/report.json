@@ -14,7 +14,7 @@
   "category": "Web Development",
   "agency": "daily.dev",
   "date": "2026-10-01",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kdbw9",
   "read_minutes": 3,
@@ -57,9 +57,9 @@
    }
   ]
  },
- "rationale": "Selected “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” (Web Development). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "rationale": "Selected “Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off” (Web Development, daily.dev). Its score is 5/8, routing it as recommend. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
  "writing_plan": {
-  "content_type": "How-to guide",
+  "content_type": "Explainer",
   "persona": "Frontend developer",
   "ux_audience": "Public",
   "guides": {
@@ -116,13 +116,13 @@
  "glossary_path": null,
  "proposed_products": {
   "instructional_material": {
-   "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off: what the guide covers",
+   "title": "Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off: what the post covers",
    "format": "Markdown lesson using writing guide + UX outline"
   },
   "learning_path": {
    "title": "Learning path — Linear ditches CSS-in-JS for StyleX, GitHub's migration pays off",
    "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
-   "format_note": "Built from the source guide sections and grounded concepts",
+   "format_note": "Built from the source post sections and grounded concepts",
    "terms": [
     "CSS",
     "Next.js",

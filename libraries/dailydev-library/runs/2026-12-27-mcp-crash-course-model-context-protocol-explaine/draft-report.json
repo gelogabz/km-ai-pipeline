@@ -3,7 +3,7 @@
  "run_id": "2026-12-27-mcp-crash-course-model-context-protocol-explaine",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T02:19:03+00:00",
+ "generated_at": "2026-12-27T03:12:49+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
@@ -27,7 +27,7 @@
   "category": "AI Agents",
   "agency": "daily.dev",
   "date": "2026-09-28",
-  "type": "How-to guide",
+  "type": "Explainer",
   "impact": "reference",
   "url": "https://daily.dev/posts/mcp-crash-course-model-context-protocol-explained-simply--h1xmldlfb",
   "read_minutes": 6,
@@ -35,17 +35,20 @@
  },
  "samples": {
   "objectives": [
-   "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.",
+   "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.",
    "Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "instructional_material_lead": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.",
-  "practice_task": "You are helping a AI engineer prepare for “MCP Crash Course: Model Context Protocol Explained (Simply)”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.",
+  "practice_task": "You are helping an AI engineer apply “MCP Crash Course: Model Context Protocol Explained (Simply)”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.",
   "learning_path_steps": [
-   "Model Context Protocol (MCP)",
-   "AI Agents",
-   "Claude",
-   "Python"
+   "See what this post covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A AI engineer asks what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source post “MCP Crash Course: Model Context Protocol Explained (Simply)”?",
    "options": [
     "A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…",
     "A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…",
@@ -62,7 +65,7 @@
     "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…"
    ],
    "answer": "A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…",
-   "explanation": "The source guide says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”"
+   "explanation": "The source says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”"
   }
  },
  "evaluation": {
@@ -78,9 +81,9 @@
    "estimated_minutes": 21
   },
   "objectives": [
-   "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.",
+   "Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.",
    "Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.",
-   "Apply the guide to a AI engineer scenario by naming the right next step."
+   "Apply the post to a task for an AI engineer by naming one idea to try next."
   ],
   "path_terms": [
    {
@@ -114,35 +117,35 @@
     "type": "SINGLE_CHOICE",
     "objective_id": "obj1",
     "term_slug": "guide:mcp-crash-course",
-    "term_name": "Source guide"
+    "term_name": "Source post"
    },
    {
     "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:mcp-crash-course",
+    "term_name": "Source post"
+   },
+   {
+    "question": "q3",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "mcp",
     "term_name": "Model Context Protocol (MCP)"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "ai-agents",
     "term_name": "AI Agents"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "claude",
-    "term_name": "Claude"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "mcp",
-    "term_name": "Model Context Protocol (MCP)"
+    "term_slug": "guide:mcp-crash-course",
+    "term_name": "Source post"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-mcp-crash-course-model-context-protocol-explaine/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T02:19:03+00:00",
-  "note": "Approved for Daily.dev library demo."
- }
+ "decision": null
 }

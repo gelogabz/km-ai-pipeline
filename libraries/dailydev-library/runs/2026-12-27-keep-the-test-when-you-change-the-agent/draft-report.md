@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-keep-the-test-when-you-change-the-agent
 
-- Generated: 2026-12-27T02:19:04+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: AI engineer · Audience: Public
+- Content type: Explainer · Persona: AI engineer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: Keep the Test When You Change the Agent
 - Lead: As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.
 - Objectives:
-  - Describe what the “Keep the Test When You Change the Agent” guide covers, who it is for, and what it costs.
+  - Describe what the “Keep the Test When You Change the Agent” post argues and who it is for.
   - Identify 3 key concepts: AI Agents, Software Testing, AI Evals.
-  - Apply the guide to a AI engineer scenario by naming the right next step.
-- Practice task: You are helping a AI engineer prepare for “Keep the Test When You Change the Agent”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for an AI engineer by naming one idea to try next.
+- Practice task: You are helping an AI engineer apply “Keep the Test When You Change the Agent”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — Keep the Test When You Change the Agent · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A AI engineer asks what the “Keep the Test When You Change the Agent” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “Keep the Test When You Change the Agent”?
 - Options: A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale., Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt., A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…, As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.
 - Answer: As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.
-- Feedback: The source guide says: “As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.”
+- Feedback: The source says: “As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done.”
 
 ## Alignment
 

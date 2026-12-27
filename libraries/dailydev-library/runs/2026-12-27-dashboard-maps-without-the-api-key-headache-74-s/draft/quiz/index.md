@@ -7,7 +7,7 @@
 
 ### Question 1
 
-A Frontend developer asks what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers. Which summary matches the source guide?
+Which summary best matches the source post “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”?
 
 - a) A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.
 - b) A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…
@@ -16,51 +16,41 @@ A Frontend developer asks what the “Dashboard maps without the API key headach
 
 ### Question 2
 
-Your Frontend developer teammate needs the right concept for “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Which entry matches this description?
+Who is “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” for, according to the source post?
+
+- a) Frontend developers who want a practical briefing on React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration.
+- b) AI engineers who want a practical briefing on RAG's dirty secret: your retrieval isn't the problem, your prompt is..
+- c) AI engineers who want a practical briefing on Keep the Test When You Change the Agent.
+- d) Frontend developers who want a practical briefing on Dashboard maps without the API key headache: 74 shadcn-style Vue examples.
+
+### Question 3
+
+Which concept linked to “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” matches this description?
 
 “A JavaScript framework for building user interfaces with reactive components and templates.”
-
-Which concept should you point them to?
 
 - a) Vue.js
 - b) Web Development
 - c) Web Development
 - d) React
 
-### Question 3
+### Question 4
 
-Your Frontend developer teammate needs the right concept for “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Which entry matches this description?
+Imagine you are a frontend developer working through “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Which concept described below do you need?
 
 “A framework for building Vue applications with routing, rendering, and server helpers.”
-
-Which concept should you point them to?
 
 - a) SvelteKit
 - b) Next.js
 - c) Nuxt
 - d) Web Development
 
-### Question 4
-
-Your Frontend developer teammate needs the right concept for “Dashboard maps without the API key headache: 74 shadcn-style Vue examples”. Which entry matches this description?
-
-“Copy-in UI components built with accessible primitives that you own and style in your app.”
-
-Which concept should you point them to?
-
-- a) Zustand
-- b) CSS
-- c) shadcn/ui
-- d) React
-
 ### Question 5 — ordering
 
-Put these concepts in the order they appear in the learning path.
+Put these key ideas from “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” in the order they appear in the post.
 
-- Web Development
-- shadcn/ui
-- Vue.js
-- Nuxt
+- Components install as source code via the shadcn-vue CLI, allowing customization of markers, clustering, popups, and sidebar sync without…
+- Our team added 74 editable map components to UIPKGE, designed specifically for Vue & Nuxt dashboards with shadcn-vue integration.
 
 ## Answers and feedback
 
@@ -68,39 +58,37 @@ Put these concepts in the order they appear in the learning path.
 
 **Correct answer:** b) A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D…
 
-**Feedback:** The source guide says: “A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.”
+**Feedback:** The source says: “A component library called UIPKGE offers 74 editable, shadcn-style map components for Vue and Nuxt dashboards: 34 Leaflet examples requiring no API keys (using OpenStreetMap and Esri presets) and 40 Mapbox examples for vector rendering, 3D terrain, and telemetry feeds.”
 
 ### Question 2
+
+**Correct answer:** d) Frontend developers who want a practical briefing on Dashboard maps without the API key headache: 74 shadcn-style Vue examples.
+
+**Feedback:** The source says: “Frontend developers who want a practical briefing on Dashboard maps without the API key headache: 74 shadcn-style Vue examples.”
+
+### Question 3
 
 **Correct answer:** a) Vue.js
 
 **Feedback:** Vue.js: A JavaScript framework for building user interfaces with reactive components and templates. [Glossary reference](/glossary/vuejs/)
 
-### Question 3
+### Question 4
 
 **Correct answer:** c) Nuxt
 
 **Feedback:** Nuxt: A framework for building Vue applications with routing, rendering, and server helpers. [Glossary reference](/glossary/nuxt/)
 
-### Question 4
-
-**Correct answer:** c) shadcn/ui
-
-**Feedback:** shadcn/ui: Copy-in UI components built with accessible primitives that you own and style in your app. [Glossary reference](/glossary/shadcn/)
-
 ### Question 5
 
 Correct order:
 
-1. Vue.js
-2. Nuxt
-3. shadcn/ui
-4. Web Development
+1. Our team added 74 editable map components to UIPKGE, designed specifically for Vue & Nuxt dashboards with shadcn-vue integration.
+2. Components install as source code via the shadcn-vue CLI, allowing customization of markers, clustering, popups, and sidebar sync without…
 
-**Feedback:** The learning path orders them as: Vue.js → Nuxt → shadcn/ui → Web Development.
+**Feedback:** The source lists them in this order: Our team added 74 editable map components to UIPKGE, designed specifically for Vue & Nuxt dashboards with shadcn-vue integration. → Components install as source code via the shadcn-vue CLI, allowing customization of markers, clustering, popups, and sidebar sync without….
 
 ## Alignment
 
 - Each question maps to an objective and the aligned learning path.
-- Objectives: Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” guide covers, who it is for, and what it costs.; Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.; Apply the guide to a Frontend developer scenario by naming the right next step.
-- Learning path: 7 steps, about 21 minutes, generated for this topic.
+- Objectives: Describe what the “Dashboard maps without the API key headache: 74 shadcn-style Vue examples” post argues and who it is for.; Identify 3 key concepts: Vue.js, Nuxt, shadcn/ui.; Apply the post to a task for a frontend developer by naming one idea to try next.
+- Learning path: 6 steps, about 18 minutes, generated for this topic.

@@ -7,7 +7,7 @@
 
 ### Question 1
 
-A AI engineer asks what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers. Which summary matches the source guide?
+Which summary best matches the source post “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”?
 
 - a) A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…
 - b) A comparison of three React state management approaches — Context API, Zustand, and Redux (with Toolkit) — weighing their tradeoffs in re-renders, boilerplate, devtools, and team scale.
@@ -16,51 +16,42 @@ A AI engineer asks what the “Building an AI Agent Is Easy. The Last 20% Is Whe
 
 ### Question 2
 
-Your AI engineer teammate needs the right concept for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Which entry matches this description?
+How long does “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” take, according to the source post?
+
+- a) 4 minutes.
+- b) 1 minutes.
+- c) 3 minutes.
+- d) 5 minutes.
+
+### Question 3
+
+Which concept linked to “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” matches this description?
 
 “AI systems that plan and use tools to complete tasks, often with a language model at the center.”
-
-Which concept should you point them to?
 
 - a) AI Agents
 - b) Python
 - c) Observability
 - d) Model Context Protocol (MCP)
 
-### Question 3
+### Question 4
 
-Your AI engineer teammate needs the right concept for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Which entry matches this description?
+Imagine you are an AI engineer working through “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Which concept described below do you need?
 
 “AI systems built to reason through multi-step goals, choose actions, and adapt as results come back.”
-
-Which concept should you point them to?
 
 - a) Human in the Loop
 - b) AI Governance
 - c) Claude
 - d) Agentic AI
 
-### Question 4
-
-Your AI engineer teammate needs the right concept for “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.”. Which entry matches this description?
-
-“Logs, traces, and metrics that show what an AI system did, how long it took, and where it failed.”
-
-Which concept should you point them to?
-
-- a) Observability
-- b) AI Evals
-- c) Human in the Loop
-- d) AI Governance
-
 ### Question 5 — ordering
 
-Put these concepts in the order they appear in the learning path.
+Put these key ideas from “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” in the order they appear in the post.
 
-- Agentic AI
-- Observability
-- Large Language Models (LLMs)
-- AI Agents
+- The agent needs a predictable failure path. What happens when confidence is low?
+- Getting an AI agent to work for the first time can feel surprisingly easy. And suddenly, you have something impressive.
+- Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable…
 
 ## Answers and feedback
 
@@ -68,39 +59,38 @@ Put these concepts in the order they appear in the learning path.
 
 **Correct answer:** a) A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…
 
-**Feedback:** The source guide says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”
+**Feedback:** The source says: “A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability — is what actually determines whether…”
 
 ### Question 2
+
+**Correct answer:** a) 4 minutes.
+
+**Feedback:** The source says: “4 minutes.”
+
+### Question 3
 
 **Correct answer:** a) AI Agents
 
 **Feedback:** AI Agents: AI systems that plan and use tools to complete tasks, often with a language model at the center. [Glossary reference](/glossary/ai-agents/)
 
-### Question 3
+### Question 4
 
 **Correct answer:** d) Agentic AI
 
 **Feedback:** Agentic AI: AI systems built to reason through multi-step goals, choose actions, and adapt as results come back. [Glossary reference](/glossary/agentic-ai/)
 
-### Question 4
-
-**Correct answer:** a) Observability
-
-**Feedback:** Observability: Logs, traces, and metrics that show what an AI system did, how long it took, and where it failed. [Glossary reference](/glossary/observability/)
-
 ### Question 5
 
 Correct order:
 
-1. AI Agents
-2. Agentic AI
-3. Observability
-4. Large Language Models (LLMs)
+1. Getting an AI agent to work for the first time can feel surprisingly easy. And suddenly, you have something impressive.
+2. The agent needs a predictable failure path. What happens when confidence is low?
+3. Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable…
 
-**Feedback:** The learning path orders them as: AI Agents → Agentic AI → Observability → Large Language Models (LLMs).
+**Feedback:** The source lists them in this order: Getting an AI agent to work for the first time can feel surprisingly easy. And suddenly, you have something impressive. → The agent needs a predictable failure path. What happens when confidence is low? → Production systems therefore need budgets, limits and routing policies, not just token monitoring. And then someone asks the uncomfortable….
 
 ## Alignment
 
 - Each question maps to an objective and the aligned learning path.
-- Objectives: Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” guide covers, who it is for, and what it costs.; Identify 3 key concepts: AI Agents, Agentic AI, Observability.; Apply the guide to a AI engineer scenario by naming the right next step.
+- Objectives: Describe what the “Building an AI Agent Is Easy. The Last 20% Is Where It Gets Hard.” post argues and who it is for.; Identify 3 key concepts: AI Agents, Agentic AI, Observability.; Apply the post to a task for an AI engineer by naming one idea to try next.
 - Learning path: 7 steps, about 21 minutes, generated for this topic.

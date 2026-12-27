@@ -3,16 +3,16 @@
  "run_id": "2026-12-27-philhealth-member-registration",
  "type": "draft-review-report",
  "status": "awaiting_products_review",
- "generated_at": "2026-12-27T01:16:32+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,16 +36,19 @@
  "samples": {
   "objectives": [
    "Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
-   "Apply the guide to a PhilHealth member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
+   "Apply the guide to a task for a PhilHealth member by naming the right next step."
   ],
   "instructional_material_lead": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
   "practice_task": "You are helping a PhilHealth member prepare for “PhilHealth Member Registration”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.",
   "learning_path_steps": [
-   "Philippine Health Insurance Corporation",
-   "Report Philhealth Premium Contributions of Your Employees",
-   "Locate Philhealth Accredited Health Care Institutions",
-   "Check Patient's Philhealth Eligibility Status Upon Admission"
+   "See what this guide covers",
+   "Prepare before you start",
+   "Steps: online",
+   "Steps: employees",
+   "Steps: self-earning, voluntary or informal-sector members",
+   "Services and agencies to know",
+   "Apply it to your work"
   ],
   "quiz_questions": 5,
   "quiz_types": [
@@ -54,7 +57,7 @@
   ],
   "quiz_sample": {
    "type": "SINGLE_CHOICE",
-   "prompt": "A PhilHealth member asks what the “PhilHealth Member Registration” guide covers. Which summary matches the source guide?",
+   "prompt": "Which summary best matches the source guide “PhilHealth Member Registration”?",
    "options": [
     "Check five- or ten-year eligibility, renewal requirements and fees, and prepare for your LTO appointment.",
     "Request a Certificate of No Marriage Record at an outlet or online, and check the receiving office’s recency requirements.",
@@ -62,7 +65,7 @@
     "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents."
    ],
    "answer": "Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.",
-   "explanation": "The source guide says: “Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.”"
+   "explanation": "The source says: “Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents.”"
   }
  },
  "evaluation": {
@@ -79,8 +82,8 @@
   },
   "objectives": [
    "Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
-   "Apply the guide to a PhilHealth member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
+   "Apply the guide to a task for a PhilHealth member by naming the right next step."
   ],
   "path_terms": [
    {
@@ -119,30 +122,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:philhealth",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "philippine-health-insurance-corporation",
     "term_name": "Philippine Health Insurance Corporation"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "report-philhealth-premium-contributions-of-your-employees",
     "term_name": "Report Philhealth Premium Contributions of Your Employees"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "locate-philhealth-accredited-health-care-institutions",
-    "term_name": "Locate Philhealth Accredited Health Care Institutions"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "philippine-health-insurance-corporation",
-    "term_name": "Philippine Health Insurance Corporation"
+    "term_slug": "guide:philhealth",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -230,9 +233,5 @@
   "content/updates/2026-12-27-philhealth-member-registration/quiz/index.md"
  ],
  "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
- "decision": {
-  "decision": "approved",
-  "at": "2026-12-27T01:16:32+00:00",
-  "note": "Approved for POC-2 demo."
- }
+ "decision": null
 }

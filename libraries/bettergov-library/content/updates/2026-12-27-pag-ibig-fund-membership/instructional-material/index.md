@@ -1,15 +1,15 @@
 # Pag-IBIG Fund Membership
 
 **Category:** Benefits · **Type:** How-to guide · **Audience:** Public · **Persona:** Pag-IBIG member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/pagibig)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●○○ · **Source:** [Source guide](https://bettergov.ph/guides/pagibig)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
-- Apply the guide to a Pag-IBIG member scenario by naming the right next step.
+- Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.
+- Apply the guide to a task for a Pag-IBIG member by naming the right next step.
 
 ## What this guide covers
 
@@ -36,7 +36,7 @@ You are helping a Pag-IBIG member prepare for “Pag-IBIG Fund Membership”. Us
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/pagibig) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/pagibig) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Register Your Pag-IBIG Member's Information.
 3. Walk the [aligned learning path](/updates/2026-12-27-pag-ibig-fund-membership/learning-path/) and use the [knowledge check](/updates/2026-12-27-pag-ibig-fund-membership/quiz/) to test your understanding.
 

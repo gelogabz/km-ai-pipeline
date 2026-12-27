@@ -5,7 +5,7 @@ State as of 2026-12-27.
 ## Current state
 
 - Published libraries under `libraries/` (public portfolio snapshot):
-  - `bettergov-library`: 10 guides, 67 Markdown files, 67 site pages, 35 glossary concept pages. Vault: 1,158 units (19 guides, 139 guide sections, 190 services, 320 offices, 490 agencies).
+  - `bettergov-library`: 10 guides, 68 Markdown files, 68 site pages, 36 glossary concept pages. Vault: 1,158 units (19 guides, 139 guide sections, 190 services, 320 offices, 490 agencies).
   - `dailydev-library`: 10 posts across Web Development and AI Agents, 63 Markdown files, 63 site pages, 31 glossary concept pages. Vault: 98 units (10 posts, 57 guide sections, 31 concepts).
 - `main/` generates new libraries from a normalized `source.json` spec using a standalone boilerplate.
 - Each library runs the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
@@ -17,7 +17,7 @@ State as of 2026-12-27.
 ### Two-gate pipeline
 
 - `./run.sh ingest` builds `data/vault.jsonl` from the library's source.
-- `./run.sh discover --query ...` (or `--update-id` in fours, `--guide` in bettergov, `--default`) creates a Gate 1 report and run state.
+- `./run.sh discover --guide ...` (bettergov, dailydev) or `--query ...` (generated libraries), or `--default`, creates a Gate 1 report and run state.
 - Gate 1 approve generates drafts and the Gate 2 draft report. Gate 1 reject stops before drafting.
 - Gate 2 approve publishes Markdown, rebuilds the local glossary and site, and updates the bot index. Gate 2 reject keeps drafts and leaves the library unchanged.
 - Gate 2 checklist checks source metadata, objectives, persona action, practice, path generation, step checks, local glossary links, quiz mix, feedback, evaluation, and Markdown parsing.

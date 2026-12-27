@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-mcp-crash-course-model-context-protocol-explaine
 
-- Generated: 2026-12-27T02:19:03+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: AI engineer · Audience: Public
+- Content type: Explainer · Persona: AI engineer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: MCP Crash Course: Model Context Protocol Explained (Simply)
 - Lead: A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.
 - Objectives:
-  - Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.
+  - Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.
   - Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.
-  - Apply the guide to a AI engineer scenario by naming the right next step.
-- Practice task: You are helping a AI engineer prepare for “MCP Crash Course: Model Context Protocol Explained (Simply)”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for an AI engineer by naming one idea to try next.
+- Practice task: You are helping an AI engineer apply “MCP Crash Course: Model Context Protocol Explained (Simply)”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — MCP Crash Course: Model Context Protocol Explained (Simply) · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A AI engineer asks what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “MCP Crash Course: Model Context Protocol Explained (Simply)”?
 - Options: A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…, A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…, Building a RAG assistant over dozens of scraped company pages revealed that the real source of hallucinations wasn't retrieval quality but the system prompt., A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…
 - Answer: A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…
-- Feedback: The source guide says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”
+- Feedback: The source says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”
 
 ## Alignment
 

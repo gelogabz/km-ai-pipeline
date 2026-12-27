@@ -4,7 +4,7 @@
 
 ## Definition
 
-Government agency: Department of Foreign Affairs. Address: 2330 Roxas Boulevard, Pasay City. Website: www.dfa.gov.ph. Email: osec@dfa.gov.ph.
+Address: 2330 Roxas Boulevard, Pasay City. Website: www.dfa.gov.ph. Email: osec@dfa.gov.ph.
 
 ## Used in
 

@@ -1,6 +1,6 @@
 # Draft review report — 2026-12-27-react-and-vue-s-compilers-converge-linear-finish
 
-- Generated: 2026-12-27T02:19:05+00:00
+- Generated: 2026-12-27T03:12:49+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
@@ -8,7 +8,7 @@
 
 - Writing guide: `km-ai-pipeline-proj/libraries/dailydev-library/style/writing-guide.md` (`bcd7a9f6302f`)
 - UX outline: `km-ai-pipeline-proj/libraries/dailydev-library/style/ux-outline.md` (`3ea5f1e2c538`)
-- Content type: How-to guide · Persona: Frontend developer · Audience: Public
+- Content type: Explainer · Persona: Frontend developer · Audience: Public
 
 ## Trigger
 
@@ -21,10 +21,10 @@
 - Title: React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration
 - Lead: The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.
 - Objectives:
-  - Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.
+  - Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.
   - Identify 3 key concepts: React, Vue.js, CSS.
-  - Apply the guide to a Frontend developer scenario by naming the right next step.
-- Practice task: You are helping a Frontend developer prepare for “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Apply the post to a task for a frontend developer by naming one idea to try next.
+- Practice task: You are helping a frontend developer apply “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
@@ -37,10 +37,10 @@
 ### Quiz
 
 - Title: Knowledge check — React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Frontend developer asks what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source post “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”?
 - Options: As editors add support for swapping AI coding agents (Android Studio's bring-your-own-agent preview, JetBrains Air), the challenge shifts from choosing an agent to preserving a shared definition of done., A framework is laid out for evaluating whether an AI agent is truly production-ready, going beyond whether a demo succeeds., A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…, The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.
 - Answer: The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.
-- Feedback: The source guide says: “The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.”
+- Feedback: The source says: “The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.”
 
 ## Alignment
 

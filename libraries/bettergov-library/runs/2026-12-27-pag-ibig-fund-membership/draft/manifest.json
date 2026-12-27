@@ -1,6 +1,6 @@
 {
  "run_id": "2026-12-27-pag-ibig-fund-membership",
- "generated_at": "2026-12-27T01:16:33+00:00",
+ "generated_at": "2026-12-27T03:12:50+00:00",
  "status": "published",
  "source_update": {
   "id": "guide:pagibig",
@@ -20,12 +20,12 @@
  },
  "guides": {
   "writing_guide": {
-   "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
    "title": "Writing guide",
    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
   },
   "ux_outline": {
-   "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+   "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
    "title": "UX outline",
    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
   }
@@ -36,12 +36,12 @@
   "ux_audience": "Public",
   "guides": {
    "writing_guide": {
-    "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
     "title": "Writing guide",
     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
    },
    "ux_outline": {
-    "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+    "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
     "title": "UX outline",
     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
    }
@@ -55,8 +55,8 @@
  },
  "objectives": [
   "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
-  "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
-  "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+  "Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+  "Apply the guide to a task for a Pag-IBIG member by naming the right next step."
  ],
  "persona_action": "Check the “Before you start” list and the official PAG-IBIG link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.",
  "deadline": null,
@@ -95,8 +95,8 @@
   },
   "objectives": [
    "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
-   "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
-   "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+   "Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+   "Apply the guide to a task for a Pag-IBIG member by naming the right next step."
   ],
   "path_terms": [
    {
@@ -135,30 +135,30 @@
    {
     "question": "q2",
     "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:pagibig",
+    "term_name": "Source guide"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "register-your-pag-ibig-members-information",
     "term_name": "Register Your Pag-IBIG Member's Information"
    },
    {
-    "question": "q3",
+    "question": "q4",
     "type": "SINGLE_CHOICE",
     "objective_id": "obj2",
     "term_slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
     "term_name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online"
    },
    {
-    "question": "q4",
-    "type": "SINGLE_CHOICE",
-    "objective_id": "obj2",
-    "term_slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
-    "term_name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online"
-   },
-   {
     "question": "q5",
     "type": "ORDERING",
     "objective_id": "obj2",
-    "term_slug": "register-your-pag-ibig-members-information",
-    "term_name": "Register Your Pag-IBIG Member's Information"
+    "term_slug": "guide:pagibig",
+    "term_name": "Source guide"
    }
   ]
  },
@@ -168,11 +168,19 @@
    "type": "SINGLE_CHOICE",
    "answer": "Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.",
    "answer_index": 3,
-   "explanation": "The source guide says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”",
+   "explanation": "The source says: “Register for a MID number, set up Virtual Pag-IBIG, and understand member savings and employer contributions.”",
    "objective_id": "obj1"
   },
   {
    "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Registration is free.",
+   "answer_index": 3,
+   "explanation": "The source says: “Registration is free. Monthly savings are 2% of your monthly fund salary from you and 2% from your employer, or 1% from you if you earn ₱1,500 or less. The fund salary is capped at ₱10,000 since February 2024, so the most required is ₱200 from you and ₱200 from your employer. You may save more. Self-employed members pay both shares. Registration: Register online for a permanent Membership ID (MID) number. Contact Pag-IBIG for help with your application status.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
    "type": "SINGLE_CHOICE",
    "answer": "Register Your Pag-IBIG Member's Information",
    "answer_index": 2,
@@ -180,32 +188,24 @@
    "objective_id": "obj2"
   },
   {
-   "question": "q3",
-   "type": "SINGLE_CHOICE",
-   "answer": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
-   "answer_index": 1,
-   "explanation": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online: Submit Your Pag-IBIG Monthly Remittance (esrs) Online is a Contributions service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/submit-your-pag-ibig-monthly-remittance-esrs-online/)",
-   "objective_id": "obj2"
-  },
-  {
    "question": "q4",
    "type": "SINGLE_CHOICE",
-   "answer": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
+   "answer": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
    "answer_index": 0,
-   "explanation": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online: Pay Pag-IBIG MP2 Savings (voluntary Savings) Online is a Housing service under Housing Loans listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/pay-pag-ibig-mp2-savings-voluntary-savings-online/)",
+   "explanation": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online: Submit Your Pag-IBIG Monthly Remittance (esrs) Online is a Contributions service under Benefits Registration listed in the bettergov.ph directory. Open the official service page to check requirements and apply. [Glossary reference](/glossary/submit-your-pag-ibig-monthly-remittance-esrs-online/)",
    "objective_id": "obj2"
   },
   {
    "question": "q5",
    "type": "ORDERING",
    "answer": [
-    "Register Your Pag-IBIG Member's Information",
-    "Submit Your Pag-IBIG Monthly Remittance (esrs) Online",
-    "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online",
-    "Pay Pag-IBIG Regular Savings (mandatory Contribution) Online"
+    "Go to Pag-IBIG online membership registration.",
+    "Fill in your personal, address and employment details, then submit to get a Registration Tracking Number (RTN).",
+    "Get your permanent MID number.",
+    "Create a Virtual Pag-IBIG account with your MID, name, birth date and mobile number, then verify with the OTP."
    ],
    "answer_index": null,
-   "explanation": "The learning path orders them as: Register Your Pag-IBIG Member's Information → Submit Your Pag-IBIG Monthly Remittance (esrs) Online → Pay Pag-IBIG MP2 Savings (voluntary Savings) Online → Pay Pag-IBIG Regular Savings (mandatory Contribution) Online.",
+   "explanation": "The source lists them in this order: Go to Pag-IBIG online membership registration. → Fill in your personal, address and employment details, then submit to get a Registration Tracking Number (RTN). → Get your permanent MID number. → Create a Virtual Pag-IBIG account with your MID, name, birth date and mobile number, then verify with the OTP..",
    "objective_id": "obj2"
   }
  ],
@@ -287,5 +287,5 @@
    "status": "pass"
   }
  ],
- "published_at": "2026-12-27T01:16:33+00:00"
+ "published_at": "2026-12-27T03:12:50+00:00"
 }

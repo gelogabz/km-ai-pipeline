@@ -1,15 +1,15 @@
 # Claiming your SSS pension
 
 **Category:** Benefits · **Type:** How-to guide · **Audience:** Public · **Persona:** SSS member
-**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [bettergov.ph guide](https://bettergov.ph/guides/sss-claim)
+**Reviewed:** 2026-10-09 · **Status:** CURRENT · **Relevancy:** ●●●●○ · **Source:** [Source guide](https://bettergov.ph/guides/sss-claim)
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
 - Describe what the “Claiming your SSS pension” guide covers, who it is for, and what it costs.
-- Identify 3 key services or agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.
-- Apply the guide to a SSS member scenario by naming the right next step.
+- Identify 3 key services and agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.
+- Apply the guide to a task for a SSS member by naming the right next step.
 
 ## What this guide covers
 
@@ -36,7 +36,7 @@ You are helping a SSS member prepare for “Claiming your SSS pension”. Using 
 
 ## What to do next
 
-1. Open the [source guide](https://bettergov.ph/guides/sss-claim) and confirm fees, requirements, and appointment details.
+1. Open the [Source guide](https://bettergov.ph/guides/sss-claim) and confirm fees, requirements, and appointment details.
 2. Check the services and agencies above, starting with Calculate Possible Retirement Benefit With SSS.
 3. Walk the [aligned learning path](/updates/2026-12-27-claiming-your-sss-pension/learning-path/) and use the [knowledge check](/updates/2026-12-27-claiming-your-sss-pension/quiz/) to test your understanding.
 

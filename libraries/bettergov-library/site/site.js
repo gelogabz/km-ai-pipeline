@@ -8,6 +8,7 @@
       source_label: "Source guide",
       source_desc: "What this guide covers and why it matters.",
       part_desc: "Open this part of the guide.",
+      path_desc: "A custom lesson sequence built for this guide.",
       filter_aria: "Filter guides by category",
       categories: "categories",
     },
@@ -74,7 +75,7 @@
           if (lower.includes("instructional")) {
             desc = COPY.source_desc;
           } else if (lower.includes("learning path")) {
-            desc = "A custom lesson sequence built for this guide.";
+            desc = COPY.path_desc || "A custom lesson sequence built for this guide.";
           } else if (lower.includes("quiz") || lower.includes("knowledge")) {
             desc = "Five questions with explanatory feedback.";
           }
@@ -192,7 +193,7 @@
   function roleFor(title) {
     const t = title.toLowerCase();
     if (t.startsWith("what you'll be able to do")) return "objectives";
-    if (t.startsWith("what changed") || t.startsWith("what this guide covers")) return "changed";
+    if (t.startsWith("what changed") || t.startsWith("what this guide covers") || t.startsWith("what this post covers")) return "changed";
     if (t.startsWith("what this means")) return "action";
     if (t === "key concepts" || t === "key services and agencies") return "concepts";
     if (t === "try it") return "practice";

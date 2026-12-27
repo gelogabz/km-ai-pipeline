@@ -7,7 +7,7 @@
 
 ### Question 1
 
-A AI engineer asks what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers. Which summary matches the source guide?
+Which summary best matches the source post “MCP Crash Course: Model Context Protocol Explained (Simply)”?
 
 - a) A beginner-focused video tutorial walks through building a blog website with Angular from scratch, covering Angular CLI setup, project structure, reusable components (header, footer, blog list, blog details), Angular Router with slug-based…
 - b) A conceptual breakdown of why getting an AI agent demo working is the easy 80%, while the remaining 20% — handling tool failures, low-confidence outputs, permission boundaries, human-in-the-loop approvals, cost controls, and auditability —…
@@ -16,51 +16,42 @@ A AI engineer asks what the “MCP Crash Course: Model Context Protocol Explaine
 
 ### Question 2
 
-Your AI engineer teammate needs the right concept for “MCP Crash Course: Model Context Protocol Explained (Simply)”. Which entry matches this description?
+How long does “MCP Crash Course: Model Context Protocol Explained (Simply)” take, according to the source post?
+
+- a) 4 minutes.
+- b) 5 minutes.
+- c) 3 minutes.
+- d) 6 minutes.
+
+### Question 3
+
+Which concept linked to “MCP Crash Course: Model Context Protocol Explained (Simply)” matches this description?
 
 “Model Context Protocol: an open standard for connecting AI tools to external data sources and developer tools.”
-
-Which concept should you point them to?
 
 - a) Model Context Protocol (MCP)
 - b) Human in the Loop
 - c) Agentic AI
 - d) AI Governance
 
-### Question 3
+### Question 4
 
-Your AI engineer teammate needs the right concept for “MCP Crash Course: Model Context Protocol Explained (Simply)”. Which entry matches this description?
+Imagine you are an AI engineer working through “MCP Crash Course: Model Context Protocol Explained (Simply)”. Which concept described below do you need?
 
 “AI systems that plan and use tools to complete tasks, often with a language model at the center.”
-
-Which concept should you point them to?
 
 - a) AI Agents
 - b) Python
 - c) Observability
 - d) Model Context Protocol (MCP)
 
-### Question 4
-
-Your AI engineer teammate needs the right concept for “MCP Crash Course: Model Context Protocol Explained (Simply)”. Which entry matches this description?
-
-“Anthropic's family of AI models and assistants used for coding, writing, and agent workflows.”
-
-Which concept should you point them to?
-
-- a) Prompt Engineering
-- b) Observability
-- c) Large Language Models (LLMs)
-- d) Claude
-
 ### Question 5 — ordering
 
-Put these concepts in the order they appear in the learning path.
+Put these key ideas from “MCP Crash Course: Model Context Protocol Explained (Simply)” in the order they appear in the post.
 
-- Claude
-- AI Agents
-- Model Context Protocol (MCP)
-- Python
+- Once this server is running and connected to your AI, you can ask things like: "What is 95 plus 107?"; "What's the current time?"; "Greet…
+- Having to manually copy-paste context between your code environments (like IDEs) and Claude Desktop, or build fragmented, one-off custom…
+- That became messy fast. With MCP, you (or someone else) create an MCP server. Once that server exists, any compatible AI can use it.
 
 ## Answers and feedback
 
@@ -68,39 +59,38 @@ Put these concepts in the order they appear in the learning path.
 
 **Correct answer:** d) A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom…
 
-**Feedback:** The source guide says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”
+**Feedback:** The source says: “A beginner-friendly walkthrough of Model Context Protocol (MCP), the open standard introduced by Anthropic in November 2024 that lets AI tools like Claude and Cursor connect to external data sources and developer tools without custom one-off integrations.”
 
 ### Question 2
+
+**Correct answer:** d) 6 minutes.
+
+**Feedback:** The source says: “6 minutes.”
+
+### Question 3
 
 **Correct answer:** a) Model Context Protocol (MCP)
 
 **Feedback:** Model Context Protocol (MCP): Model Context Protocol: an open standard for connecting AI tools to external data sources and developer tools. [Glossary reference](/glossary/mcp/)
 
-### Question 3
+### Question 4
 
 **Correct answer:** a) AI Agents
 
 **Feedback:** AI Agents: AI systems that plan and use tools to complete tasks, often with a language model at the center. [Glossary reference](/glossary/ai-agents/)
 
-### Question 4
-
-**Correct answer:** d) Claude
-
-**Feedback:** Claude: Anthropic's family of AI models and assistants used for coding, writing, and agent workflows. [Glossary reference](/glossary/claude/)
-
 ### Question 5
 
 Correct order:
 
-1. Model Context Protocol (MCP)
-2. AI Agents
-3. Claude
-4. Python
+1. Having to manually copy-paste context between your code environments (like IDEs) and Claude Desktop, or build fragmented, one-off custom…
+2. That became messy fast. With MCP, you (or someone else) create an MCP server. Once that server exists, any compatible AI can use it.
+3. Once this server is running and connected to your AI, you can ask things like: "What is 95 plus 107?"; "What's the current time?"; "Greet…
 
-**Feedback:** The learning path orders them as: Model Context Protocol (MCP) → AI Agents → Claude → Python.
+**Feedback:** The source lists them in this order: Having to manually copy-paste context between your code environments (like IDEs) and Claude Desktop, or build fragmented, one-off custom… → That became messy fast. With MCP, you (or someone else) create an MCP server. Once that server exists, any compatible AI can use it. → Once this server is running and connected to your AI, you can ask things like: "What is 95 plus 107?"; "What's the current time?"; "Greet….
 
 ## Alignment
 
 - Each question maps to an objective and the aligned learning path.
-- Objectives: Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” guide covers, who it is for, and what it costs.; Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.; Apply the guide to a AI engineer scenario by naming the right next step.
+- Objectives: Describe what the “MCP Crash Course: Model Context Protocol Explained (Simply)” post argues and who it is for.; Identify 3 key concepts: Model Context Protocol (MCP), AI Agents, Claude.; Apply the post to a task for an AI engineer by naming one idea to try next.
 - Learning path: 7 steps, about 21 minutes, generated for this topic.

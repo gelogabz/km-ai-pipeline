@@ -2,71 +2,68 @@
 
 **Audience:** Public · **Persona:** Frontend developer · **Estimated time:** 21 minutes · **Concepts:** 4
 **Starts from:** [React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration](https://daily.dev/posts/react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-migration-mktc1autl) · Web Development · 2026-09-29
-**Outcome:** Use the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide to choose the right next step as a Frontend developer.
+**Outcome:** Use the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post to choose the right next step as a frontend developer.
 
 ## What you'll be able to do
 
 By the end, you'll be able to:
 
-- Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” guide covers, who it is for, and what it costs.
+- Describe what the “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration” post argues and who it is for.
 - Identify 3 key concepts: React, Vue.js, CSS.
-- Apply the guide to a Frontend developer scenario by naming the right next step.
+- Apply the post to a task for a frontend developer by naming one idea to try next.
 
 ## How this path works
 
-Start with what this guide covers, check the concepts that support it, review what to prepare, then apply the guide to a Frontend developer task. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/quiz/).
+Start with what this post covers, get ready, work through the source's own steps or key ideas, then check the concepts and apply it to a task for a frontend developer. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/quiz/).
 
 ## Steps
 
-### 1. See what this guide covers
+### 1. See what this post covers
 
-**What this guide covers.** The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions.
+**What this post covers.** The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions. Linear closed out a five-month, 1,000-PR migration off styled-components with real numbers to show for it. Cloudflare had a busy day shipping a CMS, a Vite-powered Next.js runtime, and an open dataset of real-user web performance. And a plugin teardown is a good reminder that AI-generated code ships to production more than any of us would like.
 
-**Why it matters.** Check the “Before you start” list and the official daily.dev link before acting. Fees, requirements, and appointment slots can change; confirm them on the source guide.
+**Why it matters.** Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.
 
-**Check your understanding.** In one sentence, say who this guide is for and what it covers. Compare with the description above.
+**Check your understanding.** In one sentence, say who this post is for and what it covers. Compare with the overview above.
 
-### 2. React
+### 2. Get ready to read
 
-**What you need to know.** A JavaScript library for building user interfaces from reusable components. [Full reference](/glossary/react/)
+**Before you read.**
 
-**Why it matters here.** Use this concept when a Frontend developer works through “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”.
+- Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.
 
-**Pause and check.** Explain what React helps you do and when a Frontend developer would use it. Compare with the description above and revisit the full reference if you need more detail.
+**Pause and check.** Name what you will check first in the post and why. Compare with the list above.
 
-### 3. Vue.js
+### 3. Key idea 1
 
-**What you need to know.** A JavaScript framework for building user interfaces with reactive components and templates. [Full reference](/glossary/vuejs/)
+**Key idea.** The framework story of the day is convergence: React and Vue are independently arriving at the same build-time compiler strategy, just from opposite directions. Linear closed out a five-month, 1,000-PR migration off styled-components with real numbers to show for it.
 
-**Why it matters here.** Use this concept when a Frontend developer works through “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”.
+**Pause and check.** Summarize key idea 1 in your own words. Compare your sentence with the key idea above.
 
-**Pause and check.** Explain what Vue.js helps you do and when a Frontend developer would use it. Compare with the description above and revisit the full reference if you need more detail.
+### 4. Key idea 2
 
-### 4. CSS
+**Key idea.** And BEACON is a newly open-sourced dataset of billions of real-user Core Web Vitals measurements from 10,000 top sites, already surfacing findings like WebKit underperforming Blink in many countries.
 
-**What you need to know.** Cascading Style Sheets: the language used to style and lay out web pages. [Full reference](/glossary/css/)
+**Pause and check.** Summarize key idea 2 in your own words. Compare your sentence with the key idea above.
 
-**Why it matters here.** Use this concept when a Frontend developer works through “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”.
+### 5. Key idea 3
 
-**Pause and check.** Explain what CSS helps you do and when a Frontend developer would use it. Compare with the description above and revisit the full reference if you need more detail.
+**Key idea.** Linear closed out a five-month, 1,000-PR migration off styled-components with real numbers to show for it.
 
-### 5. Web Performance
+**Pause and check.** Summarize key idea 3 in your own words. Compare your sentence with the key idea above.
 
-**What you need to know.** Practices for making web pages load, render, and respond faster for users. [Full reference](/glossary/web-performance/)
+### 6. Concepts to know
 
-**Why it matters here.** Use this concept when a Frontend developer works through “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”.
+- **React** — A JavaScript library for building user interfaces from reusable components. [Full reference](/glossary/react/)
+- **Vue.js** — A JavaScript framework for building user interfaces with reactive components and templates. [Full reference](/glossary/vuejs/)
+- **CSS** — Cascading Style Sheets: the language used to style and lay out web pages. [Full reference](/glossary/css/)
+- **Web Performance** — Practices for making web pages load, render, and respond faster for users. [Full reference](/glossary/web-performance/)
 
-**Pause and check.** Explain what Web Performance helps you do and when a Frontend developer would use it. Compare with the description above and revisit the full reference if you need more detail.
-
-### 6. Check what you need before you start
-
-**What to prepare.** Skim the summary, keep the original daily.dev post open for examples and links, and note which idea fits your current project.
-
-**Check your understanding.** Name the first two items you need before starting. Compare with the list above and the source guide.
+**Pause and check.** Pick one concept and explain how it connects to “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”.
 
 ### 7. Apply it to your work
 
-**Your task.** You are helping a Frontend developer prepare for “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the guide, name the first document or appointment they need and the concept that supports it. Compare your answer with the Before you start and Steps sections of the source guide.
+**Your task.** You are helping a frontend developer apply “React and Vue's compilers converge, Linear finishes its 1,000-PR CSS migration”. Using the post, name one idea you can try in their current project and the concept it connects to. Compare your answer with the Summary and Key points sections of the source post.
 
 **Next step.** Take the [knowledge check](/updates/2026-12-27-react-and-vue-s-compilers-converge-linear-finish/quiz/) to check what you remember. Revisit any step where you had to look back.
 

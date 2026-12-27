@@ -1,9 +1,9 @@
 {
- "updated_at": "2026-12-27T01:16:34+00:00",
+ "updated_at": "2026-12-27T03:12:51+00:00",
  "runs": [
   {
    "run_id": "2026-12-27-getting-your-mayor-s-permit",
-   "published_at": "2026-12-27T01:16:34+00:00",
+   "published_at": "2026-12-27T03:12:51+00:00",
    "source_update": {
     "id": "guide:mayors",
     "slug": "mayors",
@@ -22,28 +22,28 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
    },
    "writing_plan": {
     "content_type": "How-to guide",
-    "persona": "Taxpayer or business owner",
+    "persona": "Business owner",
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -78,8 +78,8 @@
     },
     "objectives": [
      "Describe what the “Getting your Mayor's Permit” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
-     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+     "Identify 3 key services and agencies: Register A Sole Proprietorship Business, Register A Business Name, Report Gross Monthly Sales of Business Taxpayers.",
+     "Apply the guide to a task for a business owner by naming the right next step."
     ],
     "path_terms": [
      {
@@ -118,30 +118,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:mayors",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "register-a-sole-proprietorship-business",
       "term_name": "Register A Sole Proprietorship Business"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "register-a-business-name",
       "term_name": "Register A Business Name"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "report-gross-monthly-sales-of-business-taxpayers",
-      "term_name": "Report Gross Monthly Sales of Business Taxpayers"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "register-a-sole-proprietorship-business",
-      "term_name": "Register A Sole Proprietorship Business"
+      "term_slug": "guide:mayors",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -149,7 +149,7 @@
   },
   {
    "run_id": "2026-12-27-registering-a-sole-proprietorship-dti",
-   "published_at": "2026-12-27T01:16:33+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:dti",
     "slug": "dti",
@@ -168,12 +168,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -184,12 +184,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -224,8 +224,8 @@
     },
     "objectives": [
      "Describe what the “Registering a sole proprietorship (DTI)” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name.",
-     "Apply the guide to a Business owner scenario by naming the right next step."
+     "Identify 3 key services and agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name.",
+     "Apply the guide to a task for a business owner by naming the right next step."
     ],
     "path_terms": [
      {
@@ -264,30 +264,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:dti",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "register-a-sole-proprietorship-business",
       "term_name": "Register A Sole Proprietorship Business"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "request-a-business-name-certificate",
       "term_name": "Request A Business Name Certificate"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "register-a-business-name",
-      "term_name": "Register A Business Name"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "register-a-sole-proprietorship-business",
-      "term_name": "Register A Sole Proprietorship Business"
+      "term_slug": "guide:dti",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -295,7 +295,7 @@
   },
   {
    "run_id": "2026-12-27-pag-ibig-fund-membership",
-   "published_at": "2026-12-27T01:16:33+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:pagibig",
     "slug": "pagibig",
@@ -314,12 +314,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -330,12 +330,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -370,8 +370,8 @@
     },
     "objectives": [
      "Describe what the “Pag-IBIG Fund Membership” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
-     "Apply the guide to a Pag-IBIG member scenario by naming the right next step."
+     "Identify 3 key services and agencies: Register Your Pag-IBIG Member's Information, Submit Your Pag-IBIG Monthly Remittance (esrs) Online, Pay Pag-IBIG MP2 Savings (voluntary Savings) Online.",
+     "Apply the guide to a task for a Pag-IBIG member by naming the right next step."
     ],
     "path_terms": [
      {
@@ -410,30 +410,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:pagibig",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "register-your-pag-ibig-members-information",
       "term_name": "Register Your Pag-IBIG Member's Information"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "submit-your-pag-ibig-monthly-remittance-esrs-online",
       "term_name": "Submit Your Pag-IBIG Monthly Remittance (esrs) Online"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "pay-pag-ibig-mp2-savings-voluntary-savings-online",
-      "term_name": "Pay Pag-IBIG MP2 Savings (voluntary Savings) Online"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "register-your-pag-ibig-members-information",
-      "term_name": "Register Your Pag-IBIG Member's Information"
+      "term_slug": "guide:pagibig",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -441,7 +441,7 @@
   },
   {
    "run_id": "2026-12-27-claiming-your-sss-pension",
-   "published_at": "2026-12-27T01:16:33+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:sss-claim",
     "slug": "sss-claim",
@@ -460,12 +460,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -476,12 +476,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -516,8 +516,8 @@
     },
     "objectives": [
      "Describe what the “Claiming your SSS pension” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
-     "Apply the guide to a SSS member scenario by naming the right next step."
+     "Identify 3 key services and agencies: Calculate Possible Retirement Benefit With SSS, Update SSS Information, Get A Mysss Card.",
+     "Apply the guide to a task for a SSS member by naming the right next step."
     ],
     "path_terms": [
      {
@@ -556,30 +556,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:sss-claim",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "calculate-possible-retirement-benefit-with-sss",
       "term_name": "Calculate Possible Retirement Benefit With SSS"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "update-sss-information",
       "term_name": "Update SSS Information"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "get-a-mysss-card",
-      "term_name": "Get A Mysss Card"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "calculate-possible-retirement-benefit-with-sss",
-      "term_name": "Calculate Possible Retirement Benefit With SSS"
+      "term_slug": "guide:sss-claim",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -587,7 +587,7 @@
   },
   {
    "run_id": "2026-12-27-philhealth-member-registration",
-   "published_at": "2026-12-27T01:16:32+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:philhealth",
     "slug": "philhealth",
@@ -606,12 +606,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -622,12 +622,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -662,8 +662,8 @@
     },
     "objectives": [
      "Describe what the “PhilHealth Member Registration” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
-     "Apply the guide to a PhilHealth member scenario by naming the right next step."
+     "Identify 3 key services and agencies: Philippine Health Insurance Corporation, Report Philhealth Premium Contributions of Your Employees, Locate Philhealth Accredited Health Care Institutions.",
+     "Apply the guide to a task for a PhilHealth member by naming the right next step."
     ],
     "path_terms": [
      {
@@ -702,30 +702,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:philhealth",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "philippine-health-insurance-corporation",
       "term_name": "Philippine Health Insurance Corporation"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "report-philhealth-premium-contributions-of-your-employees",
       "term_name": "Report Philhealth Premium Contributions of Your Employees"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "locate-philhealth-accredited-health-care-institutions",
-      "term_name": "Locate Philhealth Accredited Health Care Institutions"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "philippine-health-insurance-corporation",
-      "term_name": "Philippine Health Insurance Corporation"
+      "term_slug": "guide:philhealth",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -733,7 +733,7 @@
   },
   {
    "run_id": "2026-12-27-renewing-your-driver-s-license",
-   "published_at": "2026-12-27T01:16:32+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:drivers",
     "slug": "drivers",
@@ -752,12 +752,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -768,12 +768,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -808,8 +808,8 @@
     },
     "objectives": [
      "Describe what the “Renewing your driver's license” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
-     "Apply the guide to a Licensed driver scenario by naming the right next step."
+     "Identify 3 key services and agencies: Renew Your Driver's License, Get A Driver's License, Foreign Driver's License Conversion.",
+     "Apply the guide to a task for a licensed driver by naming the right next step."
     ],
     "path_terms": [
      {
@@ -848,30 +848,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:drivers",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "renew-your-drivers-license",
       "term_name": "Renew Your Driver's License"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "get-a-drivers-license",
       "term_name": "Get A Driver's License"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "foreign-license-conversion-philippines",
-      "term_name": "Foreign Driver's License Conversion"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "renew-your-drivers-license",
-      "term_name": "Renew Your Driver's License"
+      "term_slug": "guide:drivers",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -879,7 +879,7 @@
   },
   {
    "run_id": "2026-12-27-requesting-a-psa-birth-certificate",
-   "published_at": "2026-12-27T01:16:32+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:psa",
     "slug": "psa",
@@ -898,28 +898,28 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
    },
    "writing_plan": {
     "content_type": "How-to guide",
-    "persona": "Taxpayer or business owner",
+    "persona": "Record requester",
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -949,13 +949,13 @@
     "glossary_path": null,
     "learning_path": {
      "kind": "custom-lesson-sequence",
-     "steps": 7,
-     "estimated_minutes": 21
+     "steps": 6,
+     "estimated_minutes": 18
     },
     "objectives": [
      "Describe what the “Requesting a PSA Birth Certificate” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
-     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+     "Identify 3 key services and agencies: Request A Birth Certificate Via PSA Serbilis, Request A Birth Certificate Via Psahelpline.ph, Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis.",
+     "Apply the guide to a task for a record requester by naming the right next step."
     ],
     "path_terms": [
      {
@@ -994,30 +994,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:psa",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "request-a-birth-certificate-via-psa-serbilis",
       "term_name": "Request A Birth Certificate Via PSA Serbilis"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "request-a-birth-certificate-via-psahelplineph",
       "term_name": "Request A Birth Certificate Via Psahelpline.ph"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "request-a-certificate-of-no-marriage-record-cenomar-via-psa-serbilis",
-      "term_name": "Request A Certificate of No Marriage Record (cenomar) Via PSA Serbilis"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "request-a-birth-certificate-via-psa-serbilis",
-      "term_name": "Request A Birth Certificate Via PSA Serbilis"
+      "term_slug": "guide:psa",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -1025,7 +1025,7 @@
   },
   {
    "run_id": "2026-12-27-getting-your-tin-for-the-first-time",
-   "published_at": "2026-12-27T01:16:32+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:tin",
     "slug": "tin",
@@ -1044,12 +1044,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -1060,12 +1060,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -1100,8 +1100,8 @@
     },
     "objectives": [
      "Describe what the “Getting your TIN for the first time” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
-     "Apply the guide to a Taxpayer or business owner scenario by naming the right next step."
+     "Identify 3 key services and agencies: Register for A Taxpayer Identification Number (TIN), File Tax Returns and Pay Taxes Online, Apply for BIR Tax Clearance Certificate.",
+     "Apply the guide to a task for a taxpayer or business owner by naming the right next step."
     ],
     "path_terms": [
      {
@@ -1140,30 +1140,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:tin",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "register-for-a-taxpayer-identification-number-tin",
       "term_name": "Register for A Taxpayer Identification Number (TIN)"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "file-tax-returns-and-pay-taxes-online",
       "term_name": "File Tax Returns and Pay Taxes Online"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "apply-for-bir-tax-clearance-certificate",
-      "term_name": "Apply for BIR Tax Clearance Certificate"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "register-for-a-taxpayer-identification-number-tin",
-      "term_name": "Register for A Taxpayer Identification Number (TIN)"
+      "term_slug": "guide:tin",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -1171,7 +1171,7 @@
   },
   {
    "run_id": "2026-12-27-apply-for-nbi-clearance-online",
-   "published_at": "2026-12-27T01:16:31+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:nbi",
     "slug": "nbi",
@@ -1190,12 +1190,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -1206,12 +1206,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -1246,8 +1246,8 @@
     },
     "objectives": [
      "Describe what the “Apply for NBI Clearance online” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Get A Mysss Card.",
-     "Apply the guide to a Clearance applicant scenario by naming the right next step."
+     "Identify 3 key services and agencies: Apply for NBI Multipurpose Clearance, Renew NBI Multipurpose Clearance, Register to the Philippine Identification System (philsys) or National ID.",
+     "Apply the guide to a task for a clearance applicant by naming the right next step."
     ],
     "path_terms": [
      {
@@ -1263,14 +1263,14 @@
       "grounded": true
      },
      {
-      "slug": "get-a-mysss-card",
-      "name": "Get A Mysss Card",
+      "slug": "register-to-the-philippine-identification-system-philsys-or-national-id",
+      "name": "Register to the Philippine Identification System (philsys) or National ID",
       "is_update": false,
       "grounded": true
      },
      {
-      "slug": "request-a-birth-certificate-via-psa-serbilis",
-      "name": "Request A Birth Certificate Via PSA Serbilis",
+      "slug": "get-a-postal-id",
+      "name": "Get A Postal ID",
       "is_update": false,
       "grounded": true
      }
@@ -1286,30 +1286,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:nbi",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "apply-for-nbi-multipurpose-clearance",
       "term_name": "Apply for NBI Multipurpose Clearance"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "renew-nbi-multipurpose-clearance",
       "term_name": "Renew NBI Multipurpose Clearance"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "get-a-mysss-card",
-      "term_name": "Get A Mysss Card"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "apply-for-nbi-multipurpose-clearance",
-      "term_name": "Apply for NBI Multipurpose Clearance"
+      "term_slug": "guide:nbi",
+      "term_name": "Source guide"
      }
     ]
    },
@@ -1317,7 +1317,7 @@
   },
   {
    "run_id": "2026-12-27-getting-a-philippine-passport",
-   "published_at": "2026-12-27T01:16:31+00:00",
+   "published_at": "2026-12-27T03:12:50+00:00",
    "source_update": {
     "id": "guide:passport",
     "slug": "passport",
@@ -1336,12 +1336,12 @@
    },
    "guides": {
     "writing_guide": {
-     "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
      "title": "Writing guide",
      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
     },
     "ux_outline": {
-     "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+     "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
      "title": "UX outline",
      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
     }
@@ -1352,12 +1352,12 @@
     "ux_audience": "Public",
     "guides": {
      "writing_guide": {
-      "path": "km-ai-pipeline-proj/poc-2/style/writing-guide.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md",
       "title": "Writing guide",
       "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
      },
      "ux_outline": {
-      "path": "km-ai-pipeline-proj/poc-2/style/ux-outline.md",
+      "path": "km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md",
       "title": "UX outline",
       "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
      }
@@ -1392,8 +1392,8 @@
     },
     "objectives": [
      "Describe what the “Getting a Philippine passport” guide covers, who it is for, and what it costs.",
-     "Identify 3 key services or agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.",
-     "Apply the guide to a First-time or renewing applicant scenario by naming the right next step."
+     "Identify 3 key services and agencies: Schedule Passport Application Appointment, Apply Travel Clearance for Minors, Department of Foreign Affairs.",
+     "Apply the guide to a task for a first-time or renewing applicant by naming the right next step."
     ],
     "path_terms": [
      {
@@ -1415,8 +1415,8 @@
       "grounded": true
      },
      {
-      "slug": "apply-for-recognition-as-filipino-citizen",
-      "name": "Apply for Recognition as Filipino Citizen",
+      "slug": "request-a-birth-certificate-via-psa-serbilis",
+      "name": "Request A Birth Certificate Via PSA Serbilis",
       "is_update": false,
       "grounded": true
      }
@@ -1432,30 +1432,30 @@
      {
       "question": "q2",
       "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:passport",
+      "term_name": "Source guide"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "schedule-passport-application-appointment",
       "term_name": "Schedule Passport Application Appointment"
      },
      {
-      "question": "q3",
+      "question": "q4",
       "type": "SINGLE_CHOICE",
       "objective_id": "obj2",
       "term_slug": "apply-travel-clearance-for-minors",
       "term_name": "Apply Travel Clearance for Minors"
      },
      {
-      "question": "q4",
-      "type": "SINGLE_CHOICE",
-      "objective_id": "obj2",
-      "term_slug": "department-of-foreign-affairs",
-      "term_name": "Department of Foreign Affairs"
-     },
-     {
       "question": "q5",
       "type": "ORDERING",
       "objective_id": "obj2",
-      "term_slug": "schedule-passport-application-appointment",
-      "term_name": "Schedule Passport Application Appointment"
+      "term_slug": "guide:passport",
+      "term_name": "Source guide"
      }
     ]
    },

@@ -1,13 +1,13 @@
 # Draft review report — 2026-12-27-registering-a-sole-proprietorship-dti
 
-- Generated: 2026-12-27T01:16:33+00:00
+- Generated: 2026-12-27T03:12:50+00:00
 - Status: awaiting Gate 2 (final products review)
 - Apply order: writing guide → UX outline → sitegen Markdown parser check
 
 ## Guides applied
 
-- Writing guide: `km-ai-pipeline-proj/poc-2/style/writing-guide.md` (`bcd7a9f6302f`)
-- UX outline: `km-ai-pipeline-proj/poc-2/style/ux-outline.md` (`3ea5f1e2c538`)
+- Writing guide: `km-ai-pipeline-proj/libraries/bettergov-library/style/writing-guide.md` (`bcd7a9f6302f`)
+- UX outline: `km-ai-pipeline-proj/libraries/bettergov-library/style/ux-outline.md` (`3ea5f1e2c538`)
 - Content type: How-to guide · Persona: Business owner · Audience: Public
 
 ## Trigger
@@ -22,25 +22,25 @@
 - Lead: Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.
 - Objectives:
   - Describe what the “Registering a sole proprietorship (DTI)” guide covers, who it is for, and what it costs.
-  - Identify 3 key services or agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name.
-  - Apply the guide to a Business owner scenario by naming the right next step.
-- Practice task: You are helping a Business owner prepare for “Registering a sole proprietorship (DTI)”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
+  - Identify 3 key services and agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name.
+  - Apply the guide to a task for a business owner by naming the right next step.
+- Practice task: You are helping a business owner prepare for “Registering a sole proprietorship (DTI)”. Using the guide, name the first document or appointment they need and the service or agency that handles it. Compare your answer with the Before you start and Steps sections of the source guide.
 - Markdown: `draft/instructional-material/index.md`
 
 ### Learning path
 
 - Title: Learning path — Registering a sole proprietorship (DTI)
 - Format: custom lesson sequence for this topic (7 steps, about 21 minutes)
-- Concepts: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name, Request for Renewal of Business Name
+- Services and agencies: Register A Sole Proprietorship Business, Request A Business Name Certificate, Register A Business Name, Request for Renewal of Business Name
 - Markdown: `draft/learning-path/index.md`
 
 ### Quiz
 
 - Title: Knowledge check — Registering a sole proprietorship (DTI) · 5 questions · types: ORDERING, SINGLE_CHOICE
-- Sample question (SINGLE_CHOICE): A Business owner asks what the “Registering a sole proprietorship (DTI)” guide covers. Which summary matches the source guide?
+- Sample question (SINGLE_CHOICE): Which summary best matches the source guide “Registering a sole proprietorship (DTI)”?
 - Options: The MySSS Card replaces new UMID applications., Find out whether you need to file, collect your Forms 2316, and work through filing, payment and proof of submission., Get your PhilHealth Identification Number and understand direct and indirect membership, contributions, and dependents., Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.
 - Answer: Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.
-- Feedback: The source guide says: “Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.”
+- Feedback: The source says: “Choose a business name and territorial scope, pay through BNRS, and download your certificate before the next registrations.”
 
 ## Alignment
 

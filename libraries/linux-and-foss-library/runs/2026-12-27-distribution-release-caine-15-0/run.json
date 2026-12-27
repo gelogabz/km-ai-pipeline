@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-distribution-release-caine-15-0",
+ "created_at": "2026-12-27T06:01:29+00:00",
+ "updated_at": "2026-12-27T06:01:29+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:distribution-release-caine-15-0",
+  "slug": "distribution-release-caine-15-0",
+  "title": "Distribution Release: CAINE 15.0",
+  "summary": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+  "description": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+  "platform": "Ubuntu",
+  "category": "Ubuntu",
+  "agency": "DistroWatch",
+  "date": "2026-12-16",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13075",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "POC new entry from refreshed DistroWatch feed."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "POC new entry from refreshed DistroWatch feed."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:29+00:00",
+  "note": "POC new entry from refreshed DistroWatch feed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:29+00:00",
+  "note": "POC new entry from refreshed DistroWatch feed.",
+  "reviewer": ""
+ }
+}

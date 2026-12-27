@@ -1,0 +1,40 @@
+name: Refresh dailydev library
+
+on:
+  schedule:
+    # Daily at 6:10 AM UTC
+    - cron: "10 6 * * *"
+  workflow_dispatch:
+
+concurrency:
+  group: refresh-libraries
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Refresh snapshot
+        working-directory: libraries/dailydev-library
+        run: python3 scripts/refresh.py
+
+      - name: Rebuild vault
+        working-directory: libraries/dailydev-library
+        run: ./run.sh ingest
+
+      - name: Commit and push if data changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add libraries/dailydev-library/source.json libraries/dailydev-library/workspace.json libraries/dailydev-library/data/vault.jsonl libraries/dailydev-library/data/guides.json libraries/dailydev-library/data/source-map.json
+          git diff --staged --quiet || (git commit -m "chore: refresh dailydev-library snapshot [skip ci]" && git pull --rebase origin main && git push)

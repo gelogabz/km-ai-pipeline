@@ -1,0 +1,73 @@
+# Learning path — Distribution Release: Salix 2026.12
+
+**Audience:** Public · **Persona:** Linux user · **Estimated time:** 21 minutes · **Concepts:** 4
+**Starts from:** [Distribution Release: Salix 2026.12](https://distrowatch.com/13084) · Linux · 2026-12-24
+**Outcome:** Use the “Distribution Release: Salix 2026.12” entry to choose the right next step as a linux user.
+
+## What you'll be able to do
+
+By the end, you'll be able to:
+
+- Describe what the “Distribution Release: Salix 2026.12” entry covers, who it is for, and why it matters.
+- Identify 3 key concepts: Linux, Open Source, Linux Distribution.
+- Apply the entry to a task for a linux user by naming one fact or next step.
+
+## How this path works
+
+Start with what this entry covers, get ready, work through the source's own steps or key ideas, then check the concepts and apply it to a task for a linux user. Each step ends with a short check. Finish with the [knowledge check](/updates/2026-12-27-distribution-release-salix-2026-12/quiz/).
+
+## Steps
+
+### 1. See what this entry covers
+
+**What this entry covers.** The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. "This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,....
+
+**Why it matters.** Check the original article and official distribution or project pages before acting. Details can change; confirm them at the source.
+
+**Check your understanding.** In one sentence, say who this entry is for and what it covers. Compare with the overview above.
+
+### 2. Get ready to read
+
+**Before you read.**
+
+- Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use.
+
+**Pause and check.** Name what you will check first in the entry and why. Compare it with the source article.
+
+### 3. Key idea 1
+
+**Key idea.** The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance.
+
+**Pause and check.** Summarize key idea 1 in your own words. Compare your sentence with the key idea above.
+
+### 4. Key idea 2
+
+**Key idea.** The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance.
+
+**Pause and check.** Summarize key idea 2 in your own words. Compare your sentence with the key idea above.
+
+### 5. Key idea 3
+
+**Key idea.** "This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,....
+
+**Pause and check.** Summarize key idea 3 in your own words. Compare your sentence with the key idea above.
+
+### 6. Concepts to know
+
+- **Linux** — The open source operating system kernel and the wider ecosystem of distributions and desktop software built around it. [Full reference](/glossary/linux/)
+- **Open Source** — Software whose license lets people inspect, use, modify, and share the code, usually under an approved open source license. [Full reference](/glossary/open-source/)
+- **Linux Distribution** — A packaged Linux operating system assembled from a kernel, userland tools, desktop software, and a package manager. [Full reference](/glossary/linux-distribution/)
+- **Free Software** — Software that respects users' freedom to run, study, share, and improve it, as defined by the Free Software Foundation. [Full reference](/glossary/free-software/)
+
+**Pause and check.** Pick one concept and explain how it connects to “Distribution Release: Salix 2026.12”.
+
+### 7. Apply it to your work
+
+**Your task.** You are helping a linux user understand “Distribution Release: Salix 2026.12”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.
+
+**Next step.** Take the [knowledge check](/updates/2026-12-27-distribution-release-salix-2026-12/quiz/) to check what you remember. Revisit any step where you had to look back.
+
+## Continue
+
+- [Instructional material](/updates/2026-12-27-distribution-release-salix-2026-12/instructional-material/)
+- [Knowledge check](/updates/2026-12-27-distribution-release-salix-2026-12/quiz/)

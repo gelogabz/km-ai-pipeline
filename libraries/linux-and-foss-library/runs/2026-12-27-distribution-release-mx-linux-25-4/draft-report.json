@@ -1,0 +1,242 @@
+{
+ "id": "draft-report-2026-12-27-distribution-release-mx-linux-25-4",
+ "run_id": "2026-12-27-distribution-release-mx-linux-25-4",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T06:01:18+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:distribution-release-mx-linux-25-4",
+  "slug": "distribution-release-mx-linux-25-4",
+  "title": "Distribution Release: MX Linux 25.4",
+  "summary": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "description": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "platform": "Debian",
+  "category": "Debian",
+  "agency": "DistroWatch",
+  "date": "2026-12-24",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13083",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Distribution Release: MX Linux 25.4” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Debian, Linux, Open Source.",
+   "Apply the entry to a task for a debian user by naming one fact or next step."
+  ],
+  "instructional_material_lead": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "practice_task": "You are helping a debian user understand “Distribution Release: MX Linux 25.4”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+  "learning_path_steps": [
+   "See what this entry covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "Which summary best matches the source entry “Distribution Release: MX Linux 25.4”?",
+   "options": [
+    "Open source software are not limited to your Linux desktop.",
+    "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears.",
+    "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
+    "The MX Linux project has published a new update to the distribution's 25.x series."
+   ],
+   "answer": "The MX Linux project has published a new update to the distribution's 25.x series.",
+   "explanation": "The source says: “The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Distribution Release: MX Linux 25.4” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Debian, Linux, Open Source.",
+   "Apply the entry to a task for a debian user by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "debian",
+    "name": "Debian",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux-distribution",
+    "name": "Linux Distribution",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-mx-linux-25-4",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-mx-linux-25-4",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "debian",
+    "term_name": "Debian"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux",
+    "term_name": "Linux"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:distribution-release-mx-linux-25-4",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-distribution-release-mx-linux-25-4/instructional-material/index.md",
+  "content/updates/2026-12-27-distribution-release-mx-linux-25-4/learning-path/index.md",
+  "content/updates/2026-12-27-distribution-release-mx-linux-25-4/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:18+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

@@ -171,6 +171,10 @@ on:
     - cron: "0 6 * * *"
   workflow_dispatch:
 
+concurrency:
+  group: refresh-libraries
+  cancel-in-progress: false
+
 jobs:
   refresh:
     runs-on: ubuntu-latest
@@ -210,9 +214,8 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add {library_path}/source.json {library_path}/data
-          git diff --staged --quiet || \
-            (git commit -m "chore: refresh {slug} library snapshot [skip ci]" && git push)
+          git add {library_path}/source.json {library_path}/workspace.json {library_path}/data
+          git diff --staged --quiet || (git commit -m "chore: refresh {slug} library snapshot [skip ci]" && git pull --rebase origin main && git push)
 """
     path = workflows_root / f"refresh-{slug}-library.yml"
     path.write_text(workflow, encoding="utf-8")

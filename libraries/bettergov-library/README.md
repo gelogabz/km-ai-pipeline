@@ -84,7 +84,7 @@ python3 scripts/refresh.py
 ./run.sh ingest
 ```
 
-`scripts/refresh.py` fetches the services index and renders the guide pages from `data/guides.txt` with Playwright. GitHub Actions runs it daily through `.github/workflows/refresh-libraries.yml`.
+`scripts/refresh.py` fetches the services index and renders the guide pages from `data/guides.txt` with Playwright. GitHub Actions runs it daily through `.github/workflows/refresh-bettergov-library.yml`.
 
 ## Source snapshot
 

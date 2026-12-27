@@ -22,6 +22,7 @@ km-ai-pipeline-proj/
   libraries/
     bettergov-library/       bettergov.ph library
     dailydev-library/        daily.dev web development and AI agents library
+    linux-and-foss-library/  Linux and FOSS news library (new-entry POC)
 ```
 
 A library follows the template `{term or topic}-library/`. Each library is self-contained: its own pipeline, bot, site builder, data, runs, content, site, and tests. Libraries do not import from each other or from `main/`. You can copy any `libraries/<name>-library/` folder elsewhere and deploy or run it without `main/`.
@@ -127,6 +128,7 @@ Each source has its own ingest adapter. The pipeline flow and site code work fro
 |---|---|---|
 | `bettergov-library` | `data/snapshots/services.json` and `guides.json` (fallback: `bootdev-projs/ai-bot/data/`) | Parses guide metadata and sections, splits guides into section units, and normalizes directory records into services, offices, and agencies. |
 | `dailydev-library` | `source.json` refreshed from daily.dev public sitemaps and markdown post pages | Keeps only posts tagged in web development or AI agent topics, balances 5 web and 5 AI posts by default, and builds guide, section, and concept units. |
+| `linux-and-foss-library` | `source.json` refreshed from It's FOSS RSS and DistroWatch news RSS | Matches existing entries by URL, updates them in place, appends new feed items, tags focus distributions (Fedora, Ubuntu, Linux Mint, Pop OS, Debian), and syncs `workspace.json` topic concepts. |
 | Generated from `main/` | Library `source.json` | Builds guide, guide-section, and concept units directly from the normalized spec. |
 
 `bettergov-library/workspace.json` maps the 10 demo guide slugs to 4 concept slugs each. Guides without a mapping fall back to BM25 search over the concept vault. The generator requires at least 4 concepts per topic so the quiz has 5 questions.
@@ -227,7 +229,7 @@ Publishing stages the site build in `.site-next/` and swaps it into `site/` only
 
 Both published libraries are independent fan projects, unaffiliated with their sources. Each library site footer renders a `disclaimer` string from `workspace.json` `copy`, and the shelf page repeats the note in its colophon.
 
-`.github/workflows/refresh-libraries.yml` runs daily at 06:00 UTC and on manual dispatch. It refreshes each library snapshot, rebuilds the vault, and commits changed data. BetterGov installs Playwright for client-rendered guides; daily.dev uses the public sitemap and markdown endpoints.
+Refresh automation uses one workflow per library under `.github/workflows/`: `refresh-bettergov-library.yml` (daily 06:00 UTC, installs Playwright for client-rendered guides), `refresh-dailydev-library.yml` (daily 06:10 UTC, public sitemap and markdown endpoints), and `refresh-linux-and-foss-library.yml` (daily 06:15 UTC, additive feed refresh; new source entries still need Gate 1 and Gate 2 approval before publishing). Each runs on manual dispatch, rebuilds its vault, commits changed snapshot data, and shares the `refresh-libraries` concurrency group so pushes serialize.
 
 ## Limits and open work
 

@@ -1,0 +1,219 @@
+{
+ "id": "report-2026-12-27-this-open-source-android-auto-alternative-ditche",
+ "run_id": "2026-12-27-this-open-source-android-auto-alternative-ditche",
+ "type": "topic-discovery-report",
+ "status": "awaiting_report_review",
+ "generated_at": "2026-12-27T06:01:17+00:00",
+ "trigger": {
+  "id": "guide:this-open-source-android-auto-alternative-ditches-google-except-for-on",
+  "slug": "this-open-source-android-auto-alternative-ditches-google-except-for-on",
+  "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+  "summary": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+  "description": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-24",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/aare-android-auto-alternative/",
+  "read_minutes": 3,
+  "steps_count": 5
+ },
+ "pipeline": [
+  "Discovery: read the source snapshot and selected the trigger guide.",
+  "Snap/diff: compared the guide against the concept vault.",
+  "Mediation: scored guide depth, step coverage, concept coverage, and freshness.",
+  "Report: prepared rationale, alternatives, and proposed products for Gate 1."
+ ],
+ "score": {
+  "total": 4,
+  "max": 8,
+  "route": "hold",
+  "breakdown": [
+   {
+    "factor": "Guide depth",
+    "points": 1,
+    "max": 3,
+    "reason": "Guide is 3 minutes to read."
+   },
+   {
+    "factor": "Step coverage",
+    "points": 0,
+    "max": 2,
+    "reason": "Guide lists 5 steps across its routes."
+   },
+   {
+    "factor": "Concept coverage",
+    "points": 2,
+    "max": 2,
+    "reason": "4 related concepts support the path."
+   },
+   {
+    "factor": "Freshness",
+    "points": 1,
+    "max": 1,
+    "reason": "Guide last reviewed 2026-12-24."
+   }
+  ]
+ },
+ "rationale": "Selected “This Open Source Android Auto Alternative Ditches Google, Except for One Certificate” (Open Source). Its score is 4/8, routing it as hold. 4 related concepts support a custom learning path for this topic. Gate 1 must approve this report before any draft is generated.",
+ "writing_plan": {
+  "content_type": "Briefing",
+  "persona": "Open source enthusiast",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "related_terms": [
+  {
+   "slug": "linux",
+   "id": "concept:linux",
+   "name": "Linux",
+   "def": "The open source operating system kernel and the wider ecosystem of distributions and desktop software built around it.",
+   "url": "/glossary/linux/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "open-source",
+   "id": "concept:open-source",
+   "name": "Open Source",
+   "def": "Software whose license lets people inspect, use, modify, and share the code, usually under an approved open source license.",
+   "url": "/glossary/open-source/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "linux-distribution",
+   "id": "concept:linux-distribution",
+   "name": "Linux Distribution",
+   "def": "A packaged Linux operating system assembled from a kernel, userland tools, desktop software, and a package manager.",
+   "url": "/glossary/linux-distribution/",
+   "match_score": null,
+   "title_overlap": true
+  },
+  {
+   "slug": "free-software",
+   "id": "concept:free-software",
+   "name": "Free Software",
+   "def": "Software that respects users' freedom to run, study, share, and improve it, as defined by the Free Software Foundation.",
+   "url": "/glossary/free-software/",
+   "match_score": null,
+   "title_overlap": true
+  }
+ ],
+ "glossary_path": null,
+ "proposed_products": {
+  "instructional_material": {
+   "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate: what the entry covers",
+   "format": "Markdown lesson using writing guide + UX outline"
+  },
+  "learning_path": {
+   "title": "Learning path — This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+   "format": "Custom lesson sequence generated for this topic; no reused LMS lessons",
+   "format_note": "Built from the source sections and grounded concepts",
+   "terms": [
+    "Linux",
+    "Open Source",
+    "Linux Distribution",
+    "Free Software"
+   ],
+   "glossary_path": null
+  },
+  "quiz": {
+   "title": "Knowledge check — This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+   "questions": 5,
+   "traces_to": "aligned learning path concepts"
+  }
+ },
+ "alternatives": [
+  {
+   "id": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+   "slug": "8-open-source-projects-that-were-discontinued-in-2026",
+   "title": "8 Open Source Projects That Were Discontinued in 2026",
+   "summary": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+   "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+   "platform": "Open Source",
+   "category": "Open Source",
+   "agency": "It's FOSS",
+   "date": "2026-12-26",
+   "type": "Briefing",
+   "impact": "reference",
+   "url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
+   "read_minutes": 6,
+   "steps_count": 5,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+   "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+   "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+   "summary": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+   "description": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+   "platform": "Linux",
+   "category": "Linux",
+   "agency": "It's FOSS",
+   "date": "2026-12-26",
+   "type": "Briefing",
+   "impact": "reference",
+   "url": "https://itsfoss.com/interview/slax-comeback/",
+   "read_minutes": 7,
+   "steps_count": 5,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+   "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+   "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+   "summary": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+   "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+   "platform": "Open Source",
+   "category": "Open Source",
+   "agency": "It's FOSS",
+   "date": "2026-12-25",
+   "type": "Briefing",
+   "impact": "reference",
+   "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+   "read_minutes": 8,
+   "steps_count": 5,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  },
+  {
+   "id": "guide:foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+   "slug": "foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+   "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+   "summary": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
+   "description": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
+   "platform": "Open Source",
+   "category": "Open Source",
+   "agency": "It's FOSS",
+   "date": "2026-12-24",
+   "type": "Briefing",
+   "impact": "reference",
+   "url": "https://itsfoss.com/newsletter/foss-weekly-26-52/",
+   "read_minutes": 5,
+   "steps_count": 5,
+   "score": 6,
+   "reason": "Higher score (6), but the human supplied this trigger."
+  }
+ ],
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed."
+ }
+}

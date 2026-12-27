@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-13-open-source-android-apps-i-discovered-this-ye",
+ "created_at": "2026-12-27T06:01:18+00:00",
+ "updated_at": "2026-12-27T06:01:18+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+  "slug": "13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+  "title": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+  "summary": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+  "description": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-23",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/best-foss-android-apps-2026-27/",
+  "read_minutes": 8,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:18+00:00",
+  "note": "Initial Linux and FOSS seed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:18+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-distribution-release-mx-linux-25-4",
+ "created_at": "2026-12-27T06:01:18+00:00",
+ "updated_at": "2026-12-27T06:01:18+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:distribution-release-mx-linux-25-4",
+  "slug": "distribution-release-mx-linux-25-4",
+  "title": "Distribution Release: MX Linux 25.4",
+  "summary": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "description": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "platform": "Debian",
+  "category": "Debian",
+  "agency": "DistroWatch",
+  "date": "2026-12-24",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13083",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:18+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:18+00:00",
+  "note": "Initial Linux and FOSS seed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:18+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

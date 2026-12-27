@@ -55,7 +55,7 @@ def _backup_library(cls):
     tmp = tempfile.TemporaryDirectory()
     root = Path(tmp.name)
     dirs = ("runs", "content", "site")
-    files = ("data/published.json", "data/published-vault.jsonl")
+    files = ("data/published.json", "data/published-vault.jsonl", "data/vault.jsonl", "data/guides.json", "data/source-map.json")
     for rel in dirs:
         source = POC_ROOT / rel
         if source.exists():
@@ -66,6 +66,10 @@ def _backup_library(cls):
             target = root / rel
             target.parent.mkdir(parents=True, exist_ok=True)
             shutil.copy2(source, target)
+    review_log = POC_ROOT.parents[1] / "contexts" / "review-log.md"
+    review_log_backup = root / "review-log.md"
+    if review_log.exists():
+        shutil.copy2(review_log, review_log_backup)
 
     def restore():
         for rel in dirs:
@@ -77,10 +81,16 @@ def _backup_library(cls):
                 shutil.copytree(source, target)
         for rel in files:
             source = root / rel
+            target = POC_ROOT / rel
+            if target.exists():
+                target.unlink()
             if source.exists():
-                target = POC_ROOT / rel
                 target.parent.mkdir(parents=True, exist_ok=True)
                 shutil.copy2(source, target)
+        if review_log.exists() and review_log_backup.exists():
+            shutil.copy2(review_log_backup, review_log)
+        elif review_log.exists() and not review_log_backup.exists():
+            review_log.unlink()
         tmp.cleanup()
 
     cls.addClassCleanup(restore)

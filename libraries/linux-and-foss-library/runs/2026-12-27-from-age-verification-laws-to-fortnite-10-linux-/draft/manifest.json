@@ -1,0 +1,285 @@
+{
+ "run_id": "2026-12-27-from-age-verification-laws-to-fortnite-10-linux-",
+ "generated_at": "2026-12-27T06:01:17+00:00",
+ "status": "published",
+ "source_update": {
+  "id": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+  "summary": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-25",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+  "read_minutes": 8,
+  "steps_count": 5
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "writing_plan": {
+  "content_type": "Briefing",
+  "persona": "Open source enthusiast",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "status_label": "CURRENT",
+ "objectives": [
+  "Describe what the “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026” entry covers, who it is for, and why it matters.",
+  "Identify 3 key concepts: Arch Linux, Linux, Open Source.",
+  "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+ ],
+ "persona_action": "Check the original article and official distribution or project pages before acting. Details can change; confirm them at the source.",
+ "deadline": null,
+ "practice_task": "You are helping an open source enthusiast understand “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+   "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+   "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+   "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Arch Linux, Linux, Open Source.",
+   "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "arch-linux",
+    "name": "Arch Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux-distribution",
+    "name": "Linux Distribution",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "arch-linux",
+    "term_name": "Arch Linux"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux",
+    "term_name": "Linux"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "What a year 2026 has been.",
+   "answer_index": 1,
+   "explanation": "The source says: “What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "8 minutes.",
+   "answer_index": 1,
+   "explanation": "The source says: “8 minutes.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Arch Linux",
+   "answer_index": 1,
+   "explanation": "Arch Linux: A lightweight rolling-release Linux distribution known for the Arch User Repository and user-centered configuration. [Glossary reference](/glossary/arch-linux/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "Linux",
+   "answer_index": 0,
+   "explanation": "Linux: The open source operating system kernel and the wider ecosystem of distributions and desktop software built around it. [Glossary reference](/glossary/linux/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "Someone asks what happened with Linux this year, and you realize the answer needs more than a minute. You start with one story, remember a…",
+    "The project has written down what happens if that stops. Speed comes first. The person who organized the last Maintainers Summit has three…",
+    "There are four bands, running from under 13 to 18 and over. App stores and developers can ask your system which one you’re in."
+   ],
+   "answer_index": null,
+   "explanation": "The source lists them in this order: Someone asks what happened with Linux this year, and you realize the answer needs more than a minute. You start with one story, remember a… → The project has written down what happens if that stops. Speed comes first. The person who organized the last Maintainers Summit has three… → There are four bands, running from under 13 to 18 and over. App stores and developers can ask your system which one you’re in..",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "manual"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T06:01:17+00:00"
+}

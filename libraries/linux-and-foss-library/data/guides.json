@@ -1,0 +1,1202 @@
+[
+ {
+  "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+  "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+  "url": "https://itsfoss.com/interview/slax-comeback/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+  "last_reviewed": "2026-12-26",
+  "read_minutes": 7,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 7 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Slax is one of the oldest names in the \"Linux on a USB stick\" world. It's a small, modular distro that you can carry in your pocket, boot on almost any PC and take your desktop with you. Tomas Matejicek has been building it for over two decades, switching its base between Slackware and Debian more than once. After going quiet for several years, Slax came back to life in November'26. And it didn't stop there. Within weeks, Tomas shipped saved states, snapshots, an AI assistant and, most recently, encryption for the USB stick. That's the kind of development you rarely see from a one-person project, let alone one that had been dormant. So I reached out to Tomas to find out what's going on with Slax, what to expect from it, and why there's an AI assistant in the desktop now. The short version: AI is a big reason Slax is back, and OpenAI Codex now does the vast majority of the work. Here's what he had to say. A comeback powered by AI You"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "took a break of several years, came back, and are now shipping features at lightning speed. What changed, and was there a moment you knew you'd return? Nothing really changed. I was simply in the mood to work on Slax again. :) I also had a feeling that with the help of AI, I could do things much more efficiently than before, and that turned out to be true. In fact, AI is pretty much the reason I was able to get back into Slax development in the first place. AI is pretty much the reason I was able to get back into Slax development in the first place. When development picks up this fast, people suspect AI is involved. Absolutely. I use OpenAI Codex, and AI does the vast majority of the work. My role these days is more that of a project manager. I decide what needs to be done, explain how I want things to work, and review the code changes it makes. It still needs quite a bit of guidance, though. It often tends to make things unnecessarily"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "complicated, so a significant part of my job is to keep things simple. AI does the vast majority of the work. My role these days is more that of a project manager. The AI assistant in Slax You also offer an AI assistant in the desktop, with credits to buy. Why add it, which model runs behind it, and does anything leave the user's machine? From my own experience, I know just how incredibly helpful AI can be. I simply describe a problem I'm having, and it gets to work and quite often actually solves it. I think this is an absolute game changer for users. You can have AI do things for you directly on your computer. It can run commands, analyze your system, search the internet, and take the steps necessary to solve your problem. Of course, it's not for everyone. Quite a few users have protested against its inclusion in Slax, often because they assume that some AI is running in the background and watching what they do from the moment they"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "8-open-source-projects-that-were-discontinued-in-2026",
+  "title": "8 Open Source Projects That Were Discontinued in 2026",
+  "url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+  "last_reviewed": "2026-12-26",
+  "read_minutes": 6,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following 8 Open Source Projects That Were Discontinued in 2026. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 6 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Have you ever gone looking for an update and found a goodbye notice instead? It stings a bit more when that tool has been doing its job on your system without giving you any trouble. The good thing about open source is that the code usually stays around for anyone to fork. Finding someone who actually wants to maintain it is the harder part, of course. This year saw plenty of those notices, from storage servers and embedded platforms to web browsers. Before you step into the new year, take a look and see if something you depend on made the cut. 1. Siemens OpenRadioss License: AGPL-3.0 Status: Public repository removed on October 1, 2026 Fork: OpenCourant OpenRadioss let engineers and researchers simulate car crashes, impacts, and explosions before anything real got wrecked. Altair created it in 2022 by opening up Radioss, its own finite element solver. Siemens bought Altair in 2025, and in October this year, it took the OpenRadioss"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "code offline without much warning. Its transition page now steers people towards the commercial Simcenter Radioss, and researchers can apply to a partner program for source access. The AGPL gave the code a way out. Rocky Linux co-founder Brian Clemens has set up OpenCourant, a community fork that carries over every commit and continues the solver’s work on crash and impact simulation. It is now an incubator project at the Rocky Enterprise Software Foundation, with ready-made builds for Linux and Windows on x86-64 and arm64. Take note that a few proprietary build-time pieces still need open replacements. 2. MinIO License: AGPL-3.0 Status: Archived and read-only since April 25, 2026 If you wanted your own take on Amazon S3 at home or at work, MinIO was an easy one to recommend. It stored data as objects, spoke the S3 API, and came as a single program you hosted yourself. The community edition shrank in stages during 2025. Most management"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "tools left the web interface in May, ready-made Docker images and binaries stopped in October, and MinIO stepped away from open source, going into maintenance mode in December. The GitHub repository was archived in February, reopened for a while, and then locked again in April. Its README now says outright that the project is no longer maintained, and it points people to the proprietary AIStor. For an open source replacement, try SeaweedFS for huge piles of small files or Garage for storage spread across locations. 3. Mbed OS License: Apache-2.0 Status: End of life since July 2026 Fork: Mbed CE Arm gave people two years of warning on this one. Mbed OS ran on its Cortex-M microcontrollers and gave developers an open source base for building connected gadgets and other internet of things hardware. The end-of-life notice went out in 2024, and Arm had already stopped maintaining the code by then. July 2026 was also the date set for"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+  "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "last_reviewed": "2026-12-25",
+  "read_minutes": 8,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Someone asks what happened with Linux this year, and you realize the answer needs more than a minute. You start with one story, remember a bigger one, and keep going long after they stopped being curious. The trouble is that 2026 refused to stick to one subject. Lawmakers took an interest in what happens when you set up your computer. Security problems kept maintainers busy, and game companies had plans of their own. Some of it was welcome news for anyone who has spent years recommending Linux to friends. Other parts sent people off to update their systems and check what they had installed. Some of these will surely follow us into next year. Not every release or mailing list fight made the cut. These are the stories that changed what you can run or play or gave your distro something serious to think about. 1. Linux has a plan for a very bad day Ever wondered who would ship your next kernel if Linus Torvalds suddenly couldn’t? He is"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "normally the one who pulls everyone’s work into the main repository. The project has written down what happens if that stops. Speed comes first. The person who organized the last Maintainers Summit has three days to get the conversation going. The Technical Advisory Board’s chair at the Linux Foundation is the backup. Nobody has been named as the heir. Last summit’s guest list gets together with the board and discusses how the top-level tree should be run. The goal is to keep both the kernel and its people in good shape for years. You won’t be left guessing for long either. The group has two weeks to say what comes next on the public ksummit mailing list. 2. California lets open source skip the age question Setting up a computer in California is about to get more personal. A state law that starts on January 1, 2027, tells operating system providers to ask how old you are while you create your account. Apps are meant to receive an age"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "group rather than your birthday. There are four bands, running from under 13 to 18 and over. App stores and developers can ask your system which one you’re in. Linux distros started working out their response back in March. Canonical opened a legal review, and System76 weighed small changes. Adenix and Omarchy made it clear they would not play along. Relief arrived on September 10 with AB 1856. Neither chamber cast a single vote against it at the final stage. Distributing a system under a license that lets people copy, share, and change it doesn’t make you a provider. Proprietary systems still have to comply. Computers set up before 2027 aren’t skipped either, because their providers have until July 1, 2027, to put the question to whoever holds the account. 3. France’s digital agency is leaving Windows You may have seen claims that France dumped Windows. The real story is smaller and more interesting. DINUM, the government’s digital"
+   }
+  ],
+  "concept_slugs": [
+   "arch-linux",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "this-open-source-android-auto-alternative-ditches-google-except-for-on",
+  "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+  "url": "https://itsfoss.com/aare-android-auto-alternative/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+  "last_reviewed": "2026-12-24",
+  "read_minutes": 3,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following This Open Source Android Auto Alternative Ditches Google, Except for One Certificate. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 3 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Android Auto puts your phone's apps on the car screen, but only the ones that fit a short list of categories decided by Google. Navigation, audio, and messaging apps are on it, along with weather, points of interest, and IoT apps, while games are allowed only while parked. Privacy has been a sore spot too, since Google once had to deny claims that Android Auto asks carmakers for far more vehicle data than it needs. AARE rebuilds that as an open source project with fewer limitations, and the problems that do exist are usually tied to hardware not playing nice with it. Led by Jason F. (prototux) and licensed under GPL 3.0, it does the job Android Auto is known for: connecting to the infotainment system (or head unit) on cars via USB or wirelessly. It doesn't need a Google account, though most factory-fitted head units will only accept it with a certificate taken from Google's own Android Auto app. It also lets you open a web browser and"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "change how everything looks with eight styles and a dashboard you arrange yourself. I would've loved testing it, but I am a carless gearhead 🤷. Apps and extras on the car screen Navigation works with CoMaps, Organic Maps, and OsmAnd, and any other app built on Android's car app library shows up as well. Music apps appear when they offer a media library. The car screen can open a browser typed on the car's own keyboard, and ordinary phone apps can be added, but both work only while parked; the phone apps need root or Shizuku. Mirroring the phone's screen lets you use any app from the car, but the phone has to stay unlocked, and while the car is moving, it shows only navigation apps. Three of the eight interface styles are named after Android Auto and CarPlay. Incoming calls appear over whatever screen is open, and the latest messages can be read aloud. Lapin, a voice assistant from the same developer, takes your voice from the car's mic"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "and can start navigation or read out your messages. There's also a Passenger mode that lets whoever sits next to you type a destination while the car is moving. What still depends on Google Most head units fitted at the factory accept a phone only if the certificate it shows the car was issued by Google, and they refuse the one AARE comes with. This is handled by AARE downloading the certificate from a separate GitHub project that takes Android Auto's certificate out of Google's app. That certificate does have an expiry date, and head units stop accepting it once it does. Luckily, AARE warns you two weeks before the end date and can fetch a new one automatically. Also, Waze, Spotify, Google Maps, and YouTube Music expect Google's Android Auto as the host. So on AARE they need a rooted phone plus an optional Xposed module. Without root Maps and Waze can still show their directions on the dashboard. Sound depends on the phone, and root"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+  "title": "Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+  "url": "https://itsfoss.com/news/holiday-hackathons-2026/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays.",
+  "last_reviewed": "2026-12-24",
+  "read_minutes": 7,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 7 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The holidays are here. If you're into DIY electronics, 3D printing, Raspberry Pi or AI, you probably have a project idea sitting in a personal knowledge base somewhere. This is a good time to actually build it. You likely have free time at hand so why not put those ideas into action and win something in the process? Several companies and maker communities are running hackathons and contests through the holiday period, and some of them give away hardware just for applying. I've listed the ones I came across, with details on what it is, whether it is online and what you stand to win. Most important of all, you should see the deadlines. Please check the rules on the official page before you start building. Eligibility, especially country restrictions, can be there. 1. Virtax Hackathon by Boxd.sh (Linux, developer tools) Virtax offers composable Linux computers for developers and AI agents. The hackathon asks you to build on top of it:"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "SDKs, eBPF tooling, managed services, installers and so on. This one is for Linux folks who like infrastructure work. You'll need your own Linux server, and you can work alone or in a team of up to 4. With $15,000 in cash prizes, it's one of the better paying contests on this list. Field: Linux, infrastructure, developer tools Dates: 21 December 2026 to 2 January 2027 Mode: Online, teams of up to 4 Prizes: $15,000 cash ($10,000 first, $3,000 second, $2,000 third) Requirements: A Linux server Visit Virtax Hackathon 2. Fly.io Hack-mas 2026 (AI agents, cloud) Fly.io wants you to build a personal AI agent that runs on a Sprite. A Sprite is a hardware-isolated Linux computer on Fly.io's platform, and your agent must use at least one Sprites connector. It's a short one, running from 26 December to 1 January. The compute is free, so you don't spend anything to take part. There's also a $1,000 \"Ugliest Sweater\" prize, which I assume is as"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "silly as it sounds. Field: AI agents, cloud Dates: 26 December 2026 to 1 January 2027 Mode: Online, free compute provided Prizes: $2,500 grand prize, $1,500 second prize, $1,000 \"Ugliest Sweater\" prize, partner prizes (AirPods and more), stickers Requirements: Agent must run on a Sprite and use at least one Sprites connector Visit Fly.io Hack-mas 3. Infineon Boss Battle in the AI Arena (edge AI, electronics) Hosted on Hackster, this contest wants a cyberpunk-style edge AI project built with Infineon's PSOC Edge AI Kit. Think on-device AI with a bit of style. The prize pool is $2,000 in total. You'll need the PSOC Edge AI Kit, so factor in getting the hardware if you don't already have it. Field: Edge AI, electronics Deadline: 3 January 2027 Mode: Online Prizes: $2,000 total Requirements: Infineon PSOC Edge AI Kit Visit Infineon Boss Battle 4. Autonomous Labs Lamp Hackathon (AI, robotics) Autonomous Labs makes Lamp, a desk lamp robot."
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+  "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+  "url": "https://itsfoss.com/newsletter/foss-weekly-26-52/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
+  "last_reviewed": "2026-12-24",
+  "read_minutes": 5,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 5 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Merry Christmas. We have a little gift for you to celebrate the holiday season."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "I wish you and your family a merry Christmas. I hope you're on Santa's nice list and your wishes come true ;) I have a little gift for you too. After Tuxdle and Tuxword, you can now play Tuxmaze. It may remind you of a legendary game from the 80s and 90s. It's best played on a desktop. These games are fun and addictive. I know a few readers who start their day with them, and I'm one of those people. I hope you like your gift. Now, can I tell you our Christmas wish? We want 100 new Plus members before the year ends. 55 have joined so far, so we need 45 more. Will you be one of them? Your membership helps us start the new year strong and keep helping people use and enjoy Linux and open source. You also get an ad-free website and a Plus badge in comments and the community. For the holidays, yearly membership is $44 instead of $49. That's less than $4 a month. Become a Plus member for $44/year Prefer to pay once? Lifetime membership is"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "$129 instead of $149. Help us get to 100 💚 Become Plus Member and Support It's FOSS Thank you for being a Plus member. Your support gives us hope and the strength to keep going 💚 As long as readers like you stand with us, we'll keep doing this with full force and enthusiasm. You already did your bit. If you'd like to do more this Christmas, you can gift someone a Plus membership or make a one-time donation. You can also check our deals page where we list interesting offers on cloud storage, VPNs, courses and more. Forwarding this newsletter to a Linux-loving friend helps too. Donate to It's FOSS 📰 This Week's Linux News Linux 7.4 is out and turns on HDMI 2.1 by default for AMD GPUs, bringing FreeSync, VRR, and Auto Low Latency Mode over HDMI. Hardware support came along too, including early Snapdragon X2 Elite and Pixel 10 work. KDE Eco is backing Own Your Phone, an EU campaign that wants a legal right to unlock phone bootloaders."
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Session wants to replace its SESH token with FOLD, while the app stays free and its code stays open. The plan is not final yet as a few legal and regulatory hurdles still need clearing. Filip Fila's Oxygen Labs mockups could give KDE Plasma a fresher look someday, but nothing's planned yet. And Linux Foundation's certification and training programs have offers when you buy them in bundles. I recommend this to people who want to work in the devops or cybersecurity. Because these two fields are going to see more jobs, even when AI is impacting other roles. ❇️ Linux Mint 27 Linux Mint 27 \"Adrien\" is the latest stable Linux Mint release, and it's the first to use a new naming convention with boys' names. It's an LTS release supported until 2031 and built on Ubuntu 26.04 LTS. If you're on Mint 22.3, you can move over with the Upgrade Tool and skip a fresh install. Velocitty is the new default terminal, and it adds colored tabs that turn red"
+   }
+  ],
+  "concept_slugs": [
+   "linux-kernel",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "distribution-release-salix-2026-12",
+  "title": "Distribution Release: Salix 2026.12",
+  "url": "https://distrowatch.com/13084",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. \"This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,....",
+  "last_reviewed": "2026-12-24",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Salix 2026.12. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. \"This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. \"This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,...."
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-mx-linux-25-4",
+  "title": "Distribution Release: MX Linux 25.4",
+  "url": "https://distrowatch.com/13083",
+  "agency": "DistroWatch",
+  "category": "Debian",
+  "description": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+  "last_reviewed": "2026-12-24",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Debian user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: MX Linux 25.4. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,...."
+   }
+  ],
+  "concept_slugs": [
+   "debian",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+  "title": "Local AI Weekly #15: Frontier AI Gets a Guest List",
+  "url": "https://itsfoss.com/newsletter/local-ai-weekly-15/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.",
+  "last_reviewed": "2026-12-23",
+  "read_minutes": 3,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Local AI Weekly #15: Frontier AI Gets a Guest List. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 3 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Let me start with an apology. I couldn't write the next chapter of the local AI series this week. It's the holiday season, and I spent my time with family and extended family. The jargon chapter will most likely come out in the new year. So this one is a short edition. 🚪 Frontier AI now has a guest list Two things happened at Anthropic this month. First, it restricted Claude from being used to build attacks on widely used cryptography. More than 200 cryptographers signed an open letter asking for supervised research access. Then it said its next Opus model would refuse to help with LLM pretraining research, even though its internal models have no such limit. OpenAI went another way with Voyager. The program gives a few selected companies and research groups access to models the rest of us can't use. Axios reports that OpenAI and Anthropic have talked about deals worth up to nine figures for early access. You can see the pattern. A few"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "companies decide who gets the best AI, at what price, and which questions are allowed. Mistral answered with Mistral Discovery, a new research team of about a dozen scientists. Its goal is AI that speeds up science, built in the open. Mistral calls it \"The ambition of Bell Labs, the openness of CERN, for the AI era.\" Its partners include CERN, CNRS, INRIA, ASML and Samsung, and it plans to release its methods, datasets and thinking traces. I'll believe the openness when the datasets actually ship (no release dates yet). Still, it's good to see an AI company argue for open science. This is also why local, open models matter. Nobody can take back a model that's already on your disk. 📰 Local AI news Hermes Agent now has official mobile apps. To be clear, the agent doesn't run on your phone. The app connects to Hermes running on your own machine or in Hermes Cloud, so you can check on your agent and approve its actions while you're away"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "from your desk. The team behind the Pi coding agent launched Pi Roam. It's an open source space, still in alpha, for building multiplayer agent apps: a coding agent tuned to how you work, a shared calendar, or a game you build with your kids. You can run it on an always-on machine at home and open it from any browser. You can also invite people and control exactly what each of them can do. Neuphonic released NeuTTS Mini 1, a tiny text-to-speech model that runs on your device's CPU. It has 53.8M parameters, takes 81MB as a Q8 GGUF, speaks 9 languages, and can clone voices with an optional encoder. It is open weight but not open source. 🌟 Discover Local AI Tools Tyaicoon turns a real city into a 3D world you can explore in your browser. You name a place, and a coding agent researches it. It pulls streets from OpenStreetMap, terrain and roof heights from public LiDAR data, and bus timetables from local transit operators. Then it builds"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "linux-foundation-s-year-end-sale-gives-you-up-to-75-off-certification",
+  "title": "Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles",
+  "url": "https://itsfoss.com/news/lf-holiday-deals-26/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS. Offer ends December 31. So hurry up.",
+  "last_reviewed": "2026-12-23",
+  "read_minutes": 8,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Linux Foundation's Year-End Sale Gives You Up to 75% Off Certification Bundles. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Is getting certified your New Year resolution? Linux Foundation bundles are up to 75% off, including CKA, CKAD and CKS. Offer ends December 31. So hurry up."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "If getting certified is on your bucket list, the Linux Foundation has made that first step a little cheaper. Its year-end \"12 Deals for the Holidays\" promo takes up to 75% off on 12 certification bundles. You won't see it on the Linux Foundation website because it is offered via partners like us and you have to use the mentioned coupon codes at checkout to avail the discount. The offer ends on December 31, 2026. Discount Bundle Code Price 75% off Cloud Native Super Bundle 12SUPERFOSS $2,239 $560 75% off Cybersecurity Super Bundle 12SUPERFOSS $3,129 $782 75% off Cloud Native Developer Super Bundle 12SUPERFOSS $2,140 $535 50% off Golden Kubestronaut Bundle 12KUBEFOSS $4,595 $2,298 50% off Golden Kubestronaut Upgrade 12KUBEFOSS $2,995 $1,498 50% off CKA + CKAD + CKS Exam Bundle 12KUBEFOSS $1,245 $623 50% off PTCA Certification Pathway 12PATHFOSS $299 $150 50% off CKNE Certification Pathway 12PATHFOSS $645 $323 50% off MCPA Certification"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "Pathway 12PATHFOSS $299 $150 60% off LFS258 + CKA Bundle 12BUNFOSS $645 $258 60% off LFD259 + CKAD Bundle 12BUNFOSS $645 $258 60% off LFS260 + CKS Bundle 12BUNFOSS $645 $258 I think it's a good deal for anyone who is looking to build a career in Linux sysadmin, DevOps or as AI engineer. Not interested in these bundles? Use the code GLIDE26FOSS to get 40% off on any other certification or course in the Linux Foundation catalog until December 31. Even if the offer ends, you can always get 30% off with our special coupon code: ITSFOSS. 💡 Apply the code on the checkout page. The discount is for new, individual purchases only and cannot be combined with other offers. This article contains affiliate links. Please read our affiliate policy. Why a Linux Foundation certification matters The Linux Foundation is the official organization behind the Linux kernel. It employs Linus Torvalds, the creator of Linux, so that he can work on the kernel"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "full time. It is also the home of the Cloud Native Computing Foundation (CNCF), which hosts Kubernetes, Prometheus and many other projects that run modern cloud infrastructure. More recently, it has become the home for AI projects like PyTorch and the Model Context Protocol (MCP). So when the Linux Foundation certifies you in Kubernetes or Linux administration, the certificate comes from the people who maintain these technologies. That's why recruiters recognize CKA or LFCS on a resume, and why these certifications carry weight in the IT, DevOps and AI engineering job market. Buy now, take the exam later in the year This is what makes it a good New Year resolution. You only need to buy before December 31. You don't need to take the exam right away. Linux Foundation certifications come with 12 months of exam eligibility, and the exams include one free retake. So you save money today, set yourself a goal for 2027, prepare at your own"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+  "title": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+  "url": "https://itsfoss.com/best-foss-android-apps-2026-27/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+  "last_reviewed": "2026-12-23",
+  "read_minutes": 8,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following 13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "2026 has been an eventful year for both open source and Android. The worrying part is Google’s developer verification. Since September 30, Google has checked developer identity for apps from participating stores in Brazil, Indonesia, Singapore, and Thailand. A global rollout is planned for 2027. Google says the checks target malware and scams. Even though unregistered apps can still be installed through an extended flow with extra steps, many fear that this is them essentially gatekeeping the platform. Still, not everything looks gloomy. Android apps come from Google Play, F-Droid, IzzyOnDroid, smartphone manufacturer's stores, and plain APKs. In comparison, Apple’s iOS opens to alternative marketplaces only in the EU, Japan, and Brazil. Anyhow, a few good apps came my way this year. Some have become permanent installs on my phone, while others made me wonder how they would gel into my daily life if I installed them. Each of the apps"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "below is open source and actively developed. ⚙️💪 📋 These apps are not ranked, so read them in any order. 1. Obtainium - FOSS App Store Android apps usually leave updating to an app store. Apps grabbed from a developer’s release page have no store behind them. Obtainium watches those pages, installs the app, and sends a notification when a new release lands. Obtainium tracks releases on GitHub, GitLab, F-Droid, IzzyOnDroid, Codeberg, and more. You do not have to build every configuration yourself. A crowdsourced site collects ready-made ones from other users. And, if you are feeling good about a build config you have made, it can be imported and exported too. The project publishes a signing certificate hash and a PGP public key for verifying APK hashes. Keep in mind that sources that rely on web scraping can break when a site changes its design. Obtainium 2. StoryPad - Private Diary StoryPad treats your journal as your own data. Entries"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "stay on your device. Backups go to your own Google Drive only if you switch them on, and local exports are available too. Instead of notebooks, everything lands on one running timeline. A single entry can hold several pages. That works for chapters, prompts, or a day’s scattered notes. I went through the editor, themes, and layouts in a separate hands-on if you want the longer look. The app also tracks moods, shows throwback memories, and locks with a PIN or fingerprint. Keep in mind voice journaling, templates, and a few other extras need an optional one-time Pro purchase. On Android, it comes from the Play Store and has no F-Droid listing. StoryPad 🌐 Official Website 📦 GitHub Repository ©️ Open Source GPL 3.0 License 3. Local Desktop - Linux Desktop on Android Picture LibreOffice, GIMP, and desktop Firefox with extensions running on a tablet. Local Desktop does that without root. It sets up an Arch Linux ARM system in the app’s own"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "libreoffice-says-it-s-still-open-source-after-free-of-charge-wording-s",
+  "title": "LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears",
+  "url": "https://itsfoss.com/news/document-foundation-statutes-update/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears. Two of its own board members voted against the change.",
+  "last_reviewed": "2026-12-22",
+  "read_minutes": 4,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following LibreOffice Says It's Still Open Source After \"Free of Charge\" Wording Sparks Freeware Fears. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 4 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "LibreOffice is staying open source, The Document Foundation says, after new \"free of charge\" wording raised freeware fears. Two of its own board members voted against the change."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "LibreOffice is still free and open source software, and its licence is not changing. The Document Foundation, organization behind LibreOffice, had to spell it out after new wording in its statutes raised fears that it was becoming mere freeware. Earlier, authorities signed off on the updated statutes of The Document Foundation (TDF), and the German non-profit says in a forum post that they are already in effect. In the preamble, TDF now describes its software as something it offers to everyone, from businesses to public bodies, all for use free of charge. TDF describes it as an obligation to offer software at no cost and in ready-to-run form (binaries) as well. The preamble also calls the community independent of the interests of individual people, companies, and organizations. The post lists seven changes in all and links German and English comparisons with the old text. German is the official version, and the English one is a"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "translation. Measured against the 2010 manifesto The Next Decade Manifesto, a single page from 2010, lists access to office tools free of charge as its first commitment, ahead of translation, open formats, and open development. It says nothing about source code or binaries. Free and open source software based on open standards also remains the stated aim in the preamble, and TDF keeps its non-profit and charitable purposes. Apart from that, TDF left most of the free and open source software wording alone. The assets still go to Freies Office Deutschland if the foundation is ever dissolved or wound up, and then to the Free Software Foundation Europe if that association no longer exists. The aim of free use for everyone is still there next to the free of charge wording. Most of the other changes cover who sits on the board and committees and how they act. Where the freeware fears come from The change passed 5-2 in a board vote. Simon"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Phipps, the Deputy Chair, called it \"a VAST mistake to remove reference to Free Software\" and voted no. László Németh also voted against it. He argued that changing \"freie Nutzung\" (free use) to \"kostenfreie Nutzung\" (free of charge use) in the German text redefines free software as freeware. He also said changes this big needed a stricter amendment procedure. TDF rejects that reading. In a follow-up post, it says the change is not a step towards a new licence or a freemium or proprietary model. LibreOffice stays under the MPL 2.0, and TDF never asked contributors to sign over their copyright. Changing the licence would need the consent of every copyright holder, and more than 2,500 developers have contributed since 2010. Board and membership rules TDF says it brought the one-third limit from its bylaws, published in January, into the statutes. Before, the statutes only capped employees of the same company at a third of the board, the"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "kde-joins-the-own-your-phone-movement-in-the-eu",
+  "title": "KDE Joins the \"Own Your Phone\" Movement in the EU",
+  "url": "https://itsfoss.com/news/own-your-phone-initiative/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase.",
+  "last_reviewed": "2026-12-22",
+  "read_minutes": 3,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following KDE Joins the \"Own Your Phone\" Movement in the EU. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 3 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Own Your Phone wants EU rules on bootloader unlocking and open attestation, though the initiative is still in its drafting phase."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Many phones ship with locked bootloaders that stop owners from installing another operating system. Attestation checks such as Play Integrity then let banking and transport apps turn away phones that run one. GrapheneOS has also accused Google of pressuring phone makers and says it expects Pixel bootloaders to be locked eventually. KDE Eco says on its blog that it supports Own Your Phone, an EU-focused campaign that it presents as a way to cut e-waste. According to the campaign's draft, it wants a legal right to unlock bootloaders without conditions, a ban on apps and essential services discriminating between operating systems, and security standards that are open and not tied to one vendor. The homepage and the KDE Eco post word that last ask as software repairability. The draft also reaches beyond phones to any device with a general-purpose processor. Gerard Du Pre founded the campaign. Murena, the /e/ Foundation, and Repair Café are"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "listed as backers next to KDE Eco. If you remember, Murena sells Fairphone models with /e/OS preinstalled and is closely related to the foundation through a shared founder. Does the e-waste argument hold? The European Commission's 2023 impact assessment says almost 20% of users bought a new device because software or apps stopped working, but it never mentions bootloaders and carries no e-waste figures tied to them. It also expected open source operating systems to make only a minimal difference and noted it had no data for that. The Own Your Phone campaign argues that locked bootloaders are what keep people from switching. Under the EU's ecodesign rules, phone makers have to keep issuing operating system updates for at least five years after they sell the last unit of a model. The campaign says a phone with a locked bootloader reaches the end of its useful life once those updates stop, and that is where its e-waste argument comes in."
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Nothing to sign yet The sign-up form on Own Your Phone's homepage only counts people as supporters, and the EU's citizen's initiatives portal shows no ongoing collection for it. Registration needs a group of seven organizers spread across seven member states, and the campaign's about page shows only one of its seven committee seats filled by the founder. Once collection opens, EU citizens old enough to vote in European Parliament elections can sign, and member states may lower that age to 16. Each person signs once, and it counts for their country of nationality. After registration is requested, the Commission has two months to decide. Collection then runs for up to 12 months and needs one million signatures from at least a quarter of member states. After verification, the Commission has six months to respond, and the response can be a decision to take no action. So, until the committee is full, registration is out of reach, and no"
+   }
+  ],
+  "concept_slugs": [
+   "kde-plasma",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "distribution-release-slitaz-5-1",
+  "title": "Distribution Release: SliTaz 5.1",
+  "url": "https://distrowatch.com/13081",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "The SliTaz project has published its first stable release in 14 years. The distribution, which has provided rolling release snapshots over the interim years, has launched a new desktop environment called \"Cocon\", a new package manager called \"spk\", and a new installer called \"tazinst\". \"What is in SliTaz....",
+  "last_reviewed": "2026-12-22",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: SliTaz 5.1. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The SliTaz project has published its first stable release in 14 years. The distribution, which has provided rolling release snapshots over the interim years, has launched a new desktop environment called \"Cocon\", a new package manager called \"spk\", and a new installer called \"tazinst\". \"What is in SliTaz...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The SliTaz project has published its first stable release in 14 years. The distribution, which has provided rolling release snapshots over the interim years, has launched a new desktop environment called \"Cocon\", a new package manager called \"spk\", and a new installer called \"tazinst\". \"What is in SliTaz...."
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-finnix-252",
+  "title": "Distribution Release: Finnix 252",
+  "url": "https://distrowatch.com/13082",
+  "agency": "DistroWatch",
+  "category": "Debian",
+  "description": "Finnix is a small, live utility-focused distribution which is based on Debian. The project's latest release is Finnix 252, which is released about 13 months after version 251. \"Finnix 252 has been released today, containing new packages, features and fixes. Finnix 252 is a regular semi-annual utility release:....",
+  "last_reviewed": "2026-12-22",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Debian user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Finnix 252. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Finnix is a small, live utility-focused distribution which is based on Debian. The project's latest release is Finnix 252, which is released about 13 months after version 251. \"Finnix 252 has been released today, containing new packages, features and fixes. Finnix 252 is a regular semi-annual utility release:...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Finnix is a small, live utility-focused distribution which is based on Debian. The project's latest release is Finnix 252, which is released about 13 months after version 251. \"Finnix 252 has been released today, containing new packages, features and fixes. Finnix 252 is a regular semi-annual utility release:...."
+   }
+  ],
+  "concept_slugs": [
+   "debian",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "linux-kernel-7-4-makes-it-through-a-huge-merge-window-and-ships-with-h",
+  "title": "Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default",
+  "url": "https://itsfoss.com/news/linux-kernel-7-4-release/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Valve's Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT.",
+  "last_reviewed": "2026-12-21",
+  "read_minutes": 3,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Linux Kernel 7.4 Makes It Through a Huge Merge Window and Ships With HDMI 2.1 on by Default. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 3 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Valve's Steam Frame is now supported too, and Intel TDX servers save memory with Dynamic PAMT."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Linux 7.4 cycle was a busy one, and it started before the merge window even opened. Arnd Bergmann sent thirteen patches that would remove the old 32-bit Arm platform code deprecated in Linux 7.3. Then came the merge window itself, which brought in almost 20,000 commits against the 15,000 or so that a typical one sees. Linus Torvalds opened it just before leaving on his yearly family vacation. He put much of that volume down to AI-driven work and pointed to the expectation that 7.4 becomes the next long-term support release as another reason. Then there's the 7.4-rc5 pull request from ext4 maintainer Theodore Ts'o that added more than 41,000 lines to the kernel. Linus scolded him over the size and said it belonged in the merge window. The work was still merged, mind you. Now, announcing the Linux 7.4 release, he has added that: Ok, a pretty big final week to cap off a big release (and not surprisingly, linux-next implies that the"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "next release will be big too). But nothing particularly scary, just \"more of the same\", so no reason to delay the 7.4 release. This last week was dominated by drivers (networking and gpu as usual) and byu some late kvm fixes (and related self-tests). But there's various random noise elsewhere too. Linux 7.4: What's New? AMD GPUs now get HDMI 2.1 Fixed Rate Link support by default. It landed in Linux 7.2 but was held back until the variable refresh rate pieces were ready. With those in place, FreeSync and VRR work over HDMI 2.1. Compatible monitors and TVs can also use Auto Low Latency Mode to drop into a lower latency setting for games. Integrated graphics get a speedup too. The AMDGPU driver now turns on PerfOpt by default. As a result, the iGPU skips the IOMMU when it reaches for system memory, and AI workloads should benefit the most. Ryzen AI 9 HX 370 laptops get a scheduler fix, and the scheduler now prefers a faster idle core"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "over keeping a task near its cache group. Other Zen 5 and Zen 5c Ryzen chips may see the same benefit. Similarly, Intel's Xe driver gets a performance boost for discrete GPUs like Battlemage. It now uses CPU binds and Ultra Low Latency Scheduling on its migration queue. Nova Lake laptops that are due next year get kernel support for the IPU8 image processing unit behind their cameras. The IPU6 driver also adds IPU7 and IPU7.5 support for Panther Lake. Servers using the TDX confidential computing feature save memory with Dynamic PAMT. TDX attestation quotes also get flexible buffer sizes. The old fixed 128k buffers are too small for post-quantum cryptography. The kernel now asks the TDX module how large they should be. In terms of storage, Ext4 gets opt-in buffered IOmap support, and large writes see a significant speedup. It replaces the file system's buffer head usage with the IOmap framework. Read gains are more modest. It is off by"
+   }
+  ],
+  "concept_slugs": [
+   "linux-kernel",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "distrowatch-weekly-issue-1204",
+  "title": "DistroWatch Weekly, Issue 1204",
+  "url": "https://distrowatch.com/13080",
+  "agency": "DistroWatch",
+  "category": "Linux Mint",
+  "description": "This week in DistroWatch Weekly: Review: PureOS 11 News: GhostBSD highlights new features, Haiku clarifies LLM policy, Ubuntu Studio and Edubuntu leader exits both projects, systemd leaks information through terminal Questions and answers: A small office suite Released last week: FreeBSD 15.2, Univention Corporate Server 5.2-8, CAINE 15.0, Linux Mint 27,....",
+  "last_reviewed": "2026-12-21",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux Mint user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following DistroWatch Weekly, Issue 1204. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "This week in DistroWatch Weekly: Review: PureOS 11 News: GhostBSD highlights new features, Haiku clarifies LLM policy, Ubuntu Studio and Edubuntu leader exits both projects, systemd leaks information through terminal Questions and answers: A small office suite Released last week: FreeBSD 15.2, Univention Corporate Server 5.2-8, CAINE 15.0, Linux Mint 27,...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "This week in DistroWatch Weekly: Review: PureOS 11 News: GhostBSD highlights new features, Haiku clarifies LLM policy, Ubuntu Studio and Edubuntu leader exits both projects, systemd leaks information through terminal Questions and answers: A small office suite Released last week: FreeBSD 15.2, Univention Corporate Server 5.2-8, CAINE 15.0, Linux Mint 27,...."
+   }
+  ],
+  "concept_slugs": [
+   "linux-mint",
+   "ubuntu",
+   "linux",
+   "open-source"
+  ]
+ },
+ {
+  "slug": "could-this-be-the-future-of-kde-plasma-desktop",
+  "title": "Could This be the Future of KDE Plasma Desktop?",
+  "url": "https://itsfoss.com/news/kde-oxygen-labs-experiments/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+  "last_reviewed": "2026-12-21",
+  "read_minutes": 3,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Could This be the Future of KDE Plasma Desktop?. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 3 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "There is this new project that is reimagning KDE Plasma and giving it a glassy look."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Filip Fila, one of the contributors behind the return of Oxygen and Air in the Plasma desktop, has shared new mockups from a separate project called Oxygen Labs in a blog post. The mockups try out a beige background with a sand-like texture, shadows for depth, a see-through sidebar, tabs that run into the page, and a start menu avatar that steps outside its box. For context, Oxygen Labs is a repository on KDE’s GitLab that went up in October. A few days later, Nuno Pinheiro, the original Oxygen designer, introduced it in a talk as a place for visual ideas that do not have to become finished features. The revival work shipped to users, but everything listed in the Oxygen Labs repository is still marked experimental. Filip says as much himself and calls the mockups rough prototypes that need more work. Sand grain, shadows, and vertical tabs The beige pane stands out first. Filip says he has never liked beige in interfaces, but he wanted"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "to see if it could carry a light theme. His conclusion was that it only works with a texture on top. That is the sand-like grain you see in the image above. ☝️ Depth comes from shadows and glows. Boxes that only group things melt into the window, while anything you can click looks raised. The sidebar is see-through, but that effect is kept to the parts of a window that matter least, since it can hurt usability/readability. The selected item in that sidebar is a raised pill that curves into the main page; this is Filip's take on vertical tabs. Color gets some attention too. The showcased dark Quick Settings menu has a slider that fades from teal to blue instead of one flat color, and Filip floats the idea of adding a faint glow of the highlight color on dark backgrounds as another possibility. For the app launcher, the goldfish avatar is shown poking out past the menu’s edge to make it appear bigger. These ideas build on earlier"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "prototypes by Nuno, with real transparency and buttons that change shape when pressed. The Oxygen Labs repo started with two items and now lists six components, including a weather applet and a patch for Plasma’s icon settings. All six are marked experimental. The project defines that as likely to break something and fit only for a throwaway test setup, and says the label does not mean KDE approval. The repository also lists a redesigned System Settings app that runs on Plasma 6, though parts of it are unfinished, some of the code is AI-generated, and it can be used to change the settings of the desktop. I would love this to be the new Plasma None of this is official KDE work, and nothing in the README or in Filip’s post mentions a plan for Plasma. It does raise the question of how Plasma would look and feel if KDE ever went in this direction. Filip’s pitch is an interface that feels warmer and friendlier, and the mockups push that"
+   }
+  ],
+  "concept_slugs": [
+   "kde-plasma",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "i-got-an-app-on-flathub-it-took-16-days-4-pull-requests-and-cloudflare",
+  "title": "I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way",
+  "url": "https://itsfoss.com/getting-app-on-flathub/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long.",
+  "last_reviewed": "2026-12-20",
+  "read_minutes": 6,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following I Got an App on Flathub. It Took 16 Days, 4 Pull Requests, and Cloudflare Got in the Way. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 6 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak. The cause: a file path that was 21 bytes too long."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "It took me 16 days and four pull requests to get one app on Flathub. For most of the review, the build was blocked by something that had nothing to do with my code: Cloudflare. You click \"Install\" on Flathub and the app is there in seconds. Here's what happened on the other side of that button when I ported Ashy Terminal, including a bug that also affected people who never use Flatpak. I'm the person who did the port and now maintains the org.communitybig.ashyterm package on Flathub. If you read my Ashy Terminal review, this is the story behind the install command at the end of it: what happened between the first commit and the moment the install button appeared. A quick distinction before we start: Flatpak is the packaging format and the sandbox, while Flathub is the store, with human reviewers who check every submission. Most of the work I'm describing is about Flathub's rules, not Flatpak itself. Step 1: Ask the developers first You"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "don't package someone else's app without talking to them. Flathub's submission form asks whether you are part of the project or have the maintainers' permission, and the ideal package carries no patches: support for Flatpak should live in the project's own code. For Ashy Terminal, that meant opening a pull request in the upstream repository, big-comm/ashyterm, maintained by the BigCommunity project. The work landed as PR #61: a set of changes that let the terminal detect it's running inside a Flatpak and start shells on the host instead of inside the sandbox. Tales, the upstream maintainer, reviewed it carefully, asked for new tests, suggested a fallback to /bin/sh in case the host shell can't be found, and then merged it. Only then could the Flathub package build from a clean release tag, with no local patches. That review also caught a possible freeze when closing tabs. I fixed the split-panel case in a second pull request, PR #63."
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Step 2: Write the recipe (the manifest) A Flathub manifest is a JSON file that tells the build system three things: which base runtime to use, which dependencies to download, and what the app is allowed to access. For Ashy Terminal, the recipe uses the GNOME runtime, builds a few tools from source (VTE, the terminal widget itself, plus sshpass and rsync), and then builds the terminal from the upstream git tag. The most consequential part is the finish-args section, which defines the permissions the app will request: \"finish-args\": [ \"--share=ipc\", \"--share=network\", \"--socket=wayland\", \"--socket=fallback-x11\", \"--device=dri\", \"--filesystem=host\", \"--talk-name=org.freedesktop.Flatpak\" ] The last two lines are where the next section comes in. Step 3: A terminal inside a box can't see your system This is the heart of the story. A terminal emulator is only useful if it can run your shell, with your programs and your files. But a Flatpak"
+   }
+  ],
+  "concept_slugs": [
+   "flatpak",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "distribution-release-vaevictis-os-1-4",
+  "title": "Distribution Release: VaeVictis OS 1.4",
+  "url": "https://distrowatch.com/13079",
+  "agency": "DistroWatch",
+  "category": "Debian",
+  "description": "A new build of VaeVictis OS, version 1.4, is now available. VaeVictis OS is a security-hardened, Debian-based Linux distribution featuring the GNOME desktop; it comes with a number of hardening mechanisms and apps, written with the help of an artificial intelligence (AI) assistant and reviewed by independent AI....",
+  "last_reviewed": "2026-12-20",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Debian user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: VaeVictis OS 1.4. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "A new build of VaeVictis OS, version 1.4, is now available. VaeVictis OS is a security-hardened, Debian-based Linux distribution featuring the GNOME desktop; it comes with a number of hardening mechanisms and apps, written with the help of an artificial intelligence (AI) assistant and reviewed by independent AI...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "A new build of VaeVictis OS, version 1.4, is now available. VaeVictis OS is a security-hardened, Debian-based Linux distribution featuring the GNOME desktop; it comes with a number of hardening mechanisms and apps, written with the help of an artificial intelligence (AI) assistant and reviewed by independent AI...."
+   }
+  ],
+  "concept_slugs": [
+   "debian",
+   "gnome",
+   "linux",
+   "open-source"
+  ]
+ },
+ {
+  "slug": "encrypted-messenger-session-stays-free-for-1-8m-users-but-its-token-is",
+  "title": "Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced",
+  "url": "https://itsfoss.com/news/session-fold-token-swap/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short. The app stays free, but its SESH token is set to become FOLD.",
+  "last_reviewed": "2026-12-19",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Encrypted Messenger Session Stays Free for 1.8M Users, but Its Token Is Being Replaced. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Session's core developers now work at Gnosis Guild, the Berlin lab behind Interfold, months after the messenger's funding ran short. The app stays free, but its SESH token is set to become FOLD."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Session wants to change its token from SESH to FOLD, the token of the Interfold network. Though nothing is live yet, SESH holders would get one FOLD for every four SESH once the conversion program opens. This matters because Session sends messages through a network of nodes run by independent operators, and over 1.8 million people use the private messenger each month. Those operators lock up SESH to run their nodes, and that is why a token change is significant for the whole network. If you remember from earlier this year, the foundation behind the app stopped paying its developers in April, and by June a significantly cut-down team was carrying the work forward. Interfold in plain words Interfold was built by Gnosis Guild, a Berlin-based cryptography lab. It is a network for jobs like sealed-bid auctions and secret ballots, where everyone involved needs a joint result without revealing what each person put in. For now, the two stay"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "apart, each running its own network with its own job, and Session user data stays out of Interfold's reach. The first link between the two is already in place. Session's core developers work from Gnosis Guild and keep building the app there, and the Interfold Foundation backs the work. The token would be the second link. Session itself stays a standalone app with its own branding, and the Swiss foundation behind it still handles the publishing. Session says sharing a token is meant to free up its small team for work on the app. What the swap changes for Session users Session says people who only use the app will not notice a change. The app stays free, and its code stays open for anyone to check. People who hold SESH have more to keep track of. Conversion has not opened yet, and the final terms are due before it does. Official updates will come only through Session's website and Interfold's documentation. Anyone with staked SESH would"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "keep it as SESH until they withdraw it, and nobody needs to act yet. Under the plan, operators who registered nodes by December 15 keep their present 25,000 SESH stake. Anyone setting up a new node afterward would have to put up 16,000 FOLD, and at the planned rate, that is a bigger stake than today's. Node operators would also earn their rewards in FOLD, drawn from a new pool of 6 million FOLD over 30 months. Session Pro, the premium tier whose beta still has no release date, is meant to help keep those rewards going once the 30 months are up. None of this is final. Legal and regulatory hurdles remain, and a final agreement still needs to be reached and approved by Session's foundation. Interfold's own disclaimer says the arrangement could change or fall through altogether. Meanwhile, Session's other work carries on. Work on the next version of its protocol, including encryption meant to hold up against quantum computers, also"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-ryoku-2-0-1",
+  "title": "Distribution Release: Ryoku 2.0.1",
+  "url": "https://distrowatch.com/13077",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "Ryoku, which is a set of desktop Linux distributions built on Arch Linux, CachyOS, NixOS and Void, has received a major update to version 2.0. The new release features three Wayland compositors - Hyprland, niri and Umbriel (which replaces Wayfire). The changelog on the project's GitHub pages offers....",
+  "last_reviewed": "2026-12-18",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Ryoku 2.0.1. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Ryoku, which is a set of desktop Linux distributions built on Arch Linux, CachyOS, NixOS and Void, has received a major update to version 2.0. The new release features three Wayland compositors - Hyprland, niri and Umbriel (which replaces Wayfire). The changelog on the project's GitHub pages offers...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Ryoku, which is a set of desktop Linux distributions built on Arch Linux, CachyOS, NixOS and Void, has received a major update to version 2.0. The new release features three Wayland compositors - Hyprland, niri and Umbriel (which replaces Wayfire). The changelog on the project's GitHub pages offers...."
+   }
+  ],
+  "concept_slugs": [
+   "wayland",
+   "arch-linux",
+   "linux",
+   "open-source"
+  ]
+ },
+ {
+  "slug": "distribution-release-nura-26-12",
+  "title": "Distribution Release: Nura 26.12",
+  "url": "https://distrowatch.com/13078",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "The Nura project (formerly known as postmarketOS) has announced the availability of the first stable release of its Alpine-based Linux distribution for mobile phones and desktop computers after rebranding to Nura in September 2026: \"Welcome to the first release under the new project name Nura. This one is....",
+  "last_reviewed": "2026-12-18",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Nura 26.12. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The Nura project (formerly known as postmarketOS) has announced the availability of the first stable release of its Alpine-based Linux distribution for mobile phones and desktop computers after rebranding to Nura in September 2026: \"Welcome to the first release under the new project name Nura. This one is...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Nura project (formerly known as postmarketOS) has announced the availability of the first stable release of its Alpine-based Linux distribution for mobile phones and desktop computers after rebranding to Nura in September 2026: \"Welcome to the first release under the new project name Nura. This one is...."
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-linux-mint-27",
+  "title": "Distribution Release: Linux Mint 27",
+  "url": "https://distrowatch.com/13076",
+  "agency": "DistroWatch",
+  "category": "Linux Mint",
+  "description": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "last_reviewed": "2026-12-18",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux Mint user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Linux Mint 27. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual...."
+   }
+  ],
+  "concept_slugs": [
+   "linux-mint",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "distribution-release-caine-15-0",
+  "title": "Distribution Release: CAINE 15.0",
+  "url": "https://distrowatch.com/13075",
+  "agency": "DistroWatch",
+  "category": "Ubuntu",
+  "description": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+  "last_reviewed": "2026-12-16",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Ubuntu user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: CAINE 15.0. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu...."
+   }
+  ],
+  "concept_slugs": [
+   "ubuntu",
+   "lts",
+   "linux",
+   "open-source"
+  ]
+ }
+]

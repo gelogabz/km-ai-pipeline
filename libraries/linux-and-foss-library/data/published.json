@@ -1,0 +1,1757 @@
+{
+ "updated_at": "2026-12-27T06:01:29+00:00",
+ "runs": [
+  {
+   "run_id": "2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+    "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+    "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+    "summary": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+    "description": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+    "platform": "Linux",
+    "category": "Linux",
+    "agency": "It's FOSS",
+    "date": "2026-12-26",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/interview/slax-comeback/",
+    "read_minutes": 7,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Linux user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+     "url": "/updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+     "url": "/updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+     "url": "/updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for a linux user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i"
+  },
+  {
+   "run_id": "2026-12-27-8-open-source-projects-that-were-discontinued-in",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+    "slug": "8-open-source-projects-that-were-discontinued-in-2026",
+    "title": "8 Open Source Projects That Were Discontinued in 2026",
+    "summary": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+    "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+    "platform": "Open Source",
+    "category": "Open Source",
+    "agency": "It's FOSS",
+    "date": "2026-12-26",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
+    "read_minutes": 6,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Open source enthusiast",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "8 Open Source Projects That Were Discontinued in 2026",
+     "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — 8 Open Source Projects That Were Discontinued in 2026",
+     "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — 8 Open Source Projects That Were Discontinued in 2026",
+     "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “8 Open Source Projects That Were Discontinued in 2026” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in"
+  },
+  {
+   "run_id": "2026-12-27-from-age-verification-laws-to-fortnite-10-linux-",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+    "summary": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+    "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+    "platform": "Open Source",
+    "category": "Open Source",
+    "agency": "It's FOSS",
+    "date": "2026-12-25",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+    "read_minutes": 8,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Open source enthusiast",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+     "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+     "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+     "url": "/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Arch Linux, Linux, Open Source.",
+     "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "arch-linux",
+      "name": "Arch Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "arch-linux",
+      "term_name": "Arch Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-"
+  },
+  {
+   "run_id": "2026-12-27-distribution-release-mx-linux-25-4",
+   "published_at": "2026-12-27T06:01:18+00:00",
+   "source_update": {
+    "id": "guide:distribution-release-mx-linux-25-4",
+    "slug": "distribution-release-mx-linux-25-4",
+    "title": "Distribution Release: MX Linux 25.4",
+    "summary": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+    "description": "The MX Linux project has published a new update to the distribution's 25.x series. The new release, MX Linux 25.4, introduces a number of fixes, a newer kernel, and updated hardware support from Debian's Unstable branch. \"MX 25.4 is now available. All releases feature updated 6.12.122 Debian kernels,....",
+    "platform": "Debian",
+    "category": "Debian",
+    "agency": "DistroWatch",
+    "date": "2026-12-24",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://distrowatch.com/13083",
+    "read_minutes": 2,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Debian user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Distribution Release: MX Linux 25.4",
+     "url": "/updates/2026-12-27-distribution-release-mx-linux-25-4/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-mx-linux-25-4/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Distribution Release: MX Linux 25.4",
+     "url": "/updates/2026-12-27-distribution-release-mx-linux-25-4/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-mx-linux-25-4/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Distribution Release: MX Linux 25.4",
+     "url": "/updates/2026-12-27-distribution-release-mx-linux-25-4/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-mx-linux-25-4/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Distribution Release: MX Linux 25.4” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Debian, Linux, Open Source.",
+     "Apply the entry to a task for a debian user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "debian",
+      "name": "Debian",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-mx-linux-25-4",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-mx-linux-25-4",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "debian",
+      "term_name": "Debian"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:distribution-release-mx-linux-25-4",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-distribution-release-mx-linux-25-4"
+  },
+  {
+   "run_id": "2026-12-27-this-open-source-android-auto-alternative-ditche",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:this-open-source-android-auto-alternative-ditches-google-except-for-on",
+    "slug": "this-open-source-android-auto-alternative-ditches-google-except-for-on",
+    "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+    "summary": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+    "description": "AARE is a GPL-licensed Android Auto replacement that puts Organic Maps, a browser and plain phone apps on your car screen, no Google account needed. The catch is that most cars accept it only with a certificate taken from Google's own app.",
+    "platform": "Open Source",
+    "category": "Open Source",
+    "agency": "It's FOSS",
+    "date": "2026-12-24",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/aare-android-auto-alternative/",
+    "read_minutes": 3,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Open source enthusiast",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+     "url": "/updates/2026-12-27-this-open-source-android-auto-alternative-ditche/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-this-open-source-android-auto-alternative-ditche/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+     "url": "/updates/2026-12-27-this-open-source-android-auto-alternative-ditche/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-this-open-source-android-auto-alternative-ditche/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — This Open Source Android Auto Alternative Ditches Google, Except for One Certificate",
+     "url": "/updates/2026-12-27-this-open-source-android-auto-alternative-ditche/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-this-open-source-android-auto-alternative-ditche/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “This Open Source Android Auto Alternative Ditches Google, Except for One Certificate” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:this-open-source-android-auto-alternative-ditches-google-except-for-on",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:this-open-source-android-auto-alternative-ditches-google-except-for-on",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:this-open-source-android-auto-alternative-ditches-google-except-for-on",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-this-open-source-android-auto-alternative-ditche"
+  },
+  {
+   "run_id": "2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+    "slug": "holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+    "title": "Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+    "summary": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays.",
+    "description": "Free Arduino boards, a Jetson Orin Nano, a $1,000 lamp robot and thousands of dollars in cash. Here's what you can win by building something over the holidays.",
+    "platform": "Linux",
+    "category": "Linux",
+    "agency": "It's FOSS",
+    "date": "2026-12-24",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/news/holiday-hackathons-2026/",
+    "read_minutes": 7,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Linux user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+     "url": "/updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+     "url": "/updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win",
+     "url": "/updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Holiday Hackathons 2026: 10 DIY, Maker and AI Challenges With Cash, Boards and Robots to Win” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for a linux user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-holiday-hackathons-2026-10-diy-maker-and-ai-chal"
+  },
+  {
+   "run_id": "2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+    "slug": "foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+    "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+    "summary": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
+    "description": "Merry Christmas. We have a little gift for you to celebrate the holiday season.",
+    "platform": "Open Source",
+    "category": "Open Source",
+    "agency": "It's FOSS",
+    "date": "2026-12-24",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/newsletter/foss-weekly-26-52/",
+    "read_minutes": 5,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Open source enthusiast",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+     "url": "/updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+     "url": "/updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff",
+     "url": "/updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “FOSS Weekly #26.52: Kernel 7.4, Tuxmaze, Best FOSS Android Apps, HJKL Mystery and More Linux Stuff” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux Kernel, Linux, Open Source.",
+     "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux-kernel",
+      "name": "Linux Kernel",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux-kernel",
+      "term_name": "Linux Kernel"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-a"
+  },
+  {
+   "run_id": "2026-12-27-distribution-release-salix-2026-12",
+   "published_at": "2026-12-27T06:01:17+00:00",
+   "source_update": {
+    "id": "guide:distribution-release-salix-2026-12",
+    "slug": "distribution-release-salix-2026-12",
+    "title": "Distribution Release: Salix 2026.12",
+    "summary": "The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. \"This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,....",
+    "description": "The Salix project has announced the release of Salix 2026.12. The new update focuses on kernel and desktop upgrades, to improve hardware compatibility and performance. \"This is a major release, with a new 6.18 kernel that brings support for modern hardware, an up to date Xfce 4.20 desktop,....",
+    "platform": "Linux",
+    "category": "Linux",
+    "agency": "DistroWatch",
+    "date": "2026-12-24",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://distrowatch.com/13084",
+    "read_minutes": 2,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Linux user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Distribution Release: Salix 2026.12",
+     "url": "/updates/2026-12-27-distribution-release-salix-2026-12/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-salix-2026-12/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Distribution Release: Salix 2026.12",
+     "url": "/updates/2026-12-27-distribution-release-salix-2026-12/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-salix-2026-12/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Distribution Release: Salix 2026.12",
+     "url": "/updates/2026-12-27-distribution-release-salix-2026-12/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-salix-2026-12/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Distribution Release: Salix 2026.12” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for a linux user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-salix-2026-12",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-salix-2026-12",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:distribution-release-salix-2026-12",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-distribution-release-salix-2026-12"
+  },
+  {
+   "run_id": "2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+   "published_at": "2026-12-27T06:01:18+00:00",
+   "source_update": {
+    "id": "guide:local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+    "slug": "local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+    "title": "Local AI Weekly #15: Frontier AI Gets a Guest List",
+    "summary": "Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.",
+    "description": "Big AI labs are deciding who gets their best models and what they can ask them. Mistral wants to do science in the open instead.",
+    "platform": "Linux",
+    "category": "Linux",
+    "agency": "It's FOSS",
+    "date": "2026-12-23",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/newsletter/local-ai-weekly-15/",
+    "read_minutes": 3,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Linux user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Local AI Weekly #15: Frontier AI Gets a Guest List",
+     "url": "/updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Local AI Weekly #15: Frontier AI Gets a Guest List",
+     "url": "/updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Local AI Weekly #15: Frontier AI Gets a Guest List",
+     "url": "/updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Local AI Weekly #15: Frontier AI Gets a Guest List” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for a linux user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:local-ai-weekly-15-frontier-ai-gets-a-guest-list",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-local-ai-weekly-15-frontier-ai-gets-a-guest-list"
+  },
+  {
+   "run_id": "2026-12-27-13-open-source-android-apps-i-discovered-this-ye",
+   "published_at": "2026-12-27T06:01:18+00:00",
+   "source_update": {
+    "id": "guide:13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+    "slug": "13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+    "title": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+    "summary": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+    "description": "Open source software are not limited to your Linux desktop. Here are open source Android apps I am glad to have discovered this year.",
+    "platform": "Open Source",
+    "category": "Open Source",
+    "agency": "It's FOSS",
+    "date": "2026-12-23",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://itsfoss.com/best-foss-android-apps-2026-27/",
+    "read_minutes": 8,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Open source enthusiast",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+     "url": "/updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — 13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+     "url": "/updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — 13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027",
+     "url": "/updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “13 Open Source Android Apps I Discovered This Year And Will Continue to Use in 2027” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+     "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "free-software",
+      "name": "Free Software",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "open-source",
+      "term_name": "Open Source"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:13-open-source-android-apps-i-discovered-this-year-and-will-continue-t",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-13-open-source-android-apps-i-discovered-this-ye"
+  },
+  {
+   "run_id": "2026-12-27-distribution-release-linux-mint-27",
+   "published_at": "2026-12-27T06:01:29+00:00",
+   "source_update": {
+    "id": "guide:distribution-release-linux-mint-27",
+    "slug": "distribution-release-linux-mint-27",
+    "title": "Distribution Release: Linux Mint 27",
+    "summary": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+    "description": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+    "platform": "Linux Mint",
+    "category": "Linux Mint",
+    "agency": "DistroWatch",
+    "date": "2026-12-18",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://distrowatch.com/13076",
+    "read_minutes": 2,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Linux Mint user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Distribution Release: Linux Mint 27",
+     "url": "/updates/2026-12-27-distribution-release-linux-mint-27/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-linux-mint-27/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Distribution Release: Linux Mint 27",
+     "url": "/updates/2026-12-27-distribution-release-linux-mint-27/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-linux-mint-27/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Distribution Release: Linux Mint 27",
+     "url": "/updates/2026-12-27-distribution-release-linux-mint-27/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-linux-mint-27/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 7,
+     "estimated_minutes": 21
+    },
+    "objectives": [
+     "Describe what the “Distribution Release: Linux Mint 27” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Linux Mint, Linux, Open Source.",
+     "Apply the entry to a task for a linux Mint user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "linux-mint",
+      "name": "Linux Mint",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux-distribution",
+      "name": "Linux Distribution",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-linux-mint-27",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-linux-mint-27",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux-mint",
+      "term_name": "Linux Mint"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "linux",
+      "term_name": "Linux"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:distribution-release-linux-mint-27",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-distribution-release-linux-mint-27"
+  },
+  {
+   "run_id": "2026-12-27-distribution-release-caine-15-0",
+   "published_at": "2026-12-27T06:01:29+00:00",
+   "source_update": {
+    "id": "guide:distribution-release-caine-15-0",
+    "slug": "distribution-release-caine-15-0",
+    "title": "Distribution Release: CAINE 15.0",
+    "summary": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+    "description": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+    "platform": "Ubuntu",
+    "category": "Ubuntu",
+    "agency": "DistroWatch",
+    "date": "2026-12-16",
+    "type": "Briefing",
+    "impact": "reference",
+    "url": "https://distrowatch.com/13075",
+    "read_minutes": 2,
+    "steps_count": 5
+   },
+   "guides": {
+    "writing_guide": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+     "title": "Writing guide",
+     "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+    },
+    "ux_outline": {
+     "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+     "title": "UX outline",
+     "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+    }
+   },
+   "writing_plan": {
+    "content_type": "Briefing",
+    "persona": "Ubuntu user",
+    "ux_audience": "Public",
+    "guides": {
+     "writing_guide": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+      "title": "Writing guide",
+      "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+     },
+     "ux_outline": {
+      "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+      "title": "UX outline",
+      "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+     }
+    }
+   },
+   "products": {
+    "instructional-material": {
+     "title": "Distribution Release: CAINE 15.0",
+     "url": "/updates/2026-12-27-distribution-release-caine-15-0/instructional-material/",
+     "draft_file": "draft/instructional-material/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-caine-15-0/instructional-material/index.md"
+    },
+    "learning-path": {
+     "title": "Learning path — Distribution Release: CAINE 15.0",
+     "url": "/updates/2026-12-27-distribution-release-caine-15-0/learning-path/",
+     "draft_file": "draft/learning-path/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-caine-15-0/learning-path/index.md"
+    },
+    "quiz": {
+     "title": "Knowledge check — Distribution Release: CAINE 15.0",
+     "url": "/updates/2026-12-27-distribution-release-caine-15-0/quiz/",
+     "draft_file": "draft/quiz/index.md",
+     "content_file": "updates/2026-12-27-distribution-release-caine-15-0/quiz/index.md"
+    }
+   },
+   "alignment": {
+    "glossary_path": null,
+    "learning_path": {
+     "kind": "custom-lesson-sequence",
+     "steps": 6,
+     "estimated_minutes": 18
+    },
+    "objectives": [
+     "Describe what the “Distribution Release: CAINE 15.0” entry covers, who it is for, and why it matters.",
+     "Identify 3 key concepts: Ubuntu, Long-Term Support (LTS), Linux.",
+     "Apply the entry to a task for an ubuntu user by naming one fact or next step."
+    ],
+    "path_terms": [
+     {
+      "slug": "ubuntu",
+      "name": "Ubuntu",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "lts",
+      "name": "Long-Term Support (LTS)",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "linux",
+      "name": "Linux",
+      "is_update": false,
+      "grounded": true
+     },
+     {
+      "slug": "open-source",
+      "name": "Open Source",
+      "is_update": false,
+      "grounded": true
+     }
+    ],
+    "quiz_traces": [
+     {
+      "question": "q1",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-caine-15-0",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q2",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj1",
+      "term_slug": "guide:distribution-release-caine-15-0",
+      "term_name": "Source article"
+     },
+     {
+      "question": "q3",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "ubuntu",
+      "term_name": "Ubuntu"
+     },
+     {
+      "question": "q4",
+      "type": "SINGLE_CHOICE",
+      "objective_id": "obj2",
+      "term_slug": "lts",
+      "term_name": "Long-Term Support (LTS)"
+     },
+     {
+      "question": "q5",
+      "type": "ORDERING",
+      "objective_id": "obj2",
+      "term_slug": "guide:distribution-release-caine-15-0",
+      "term_name": "Source article"
+     }
+    ]
+   },
+   "content_dir": "updates/2026-12-27-distribution-release-caine-15-0"
+  }
+ ]
+}

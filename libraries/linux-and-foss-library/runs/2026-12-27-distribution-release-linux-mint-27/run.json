@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-distribution-release-linux-mint-27",
+ "created_at": "2026-12-27T06:01:29+00:00",
+ "updated_at": "2026-12-27T06:01:29+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:distribution-release-linux-mint-27",
+  "slug": "distribution-release-linux-mint-27",
+  "title": "Distribution Release: Linux Mint 27",
+  "summary": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "description": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "platform": "Linux Mint",
+  "category": "Linux Mint",
+  "agency": "DistroWatch",
+  "date": "2026-12-18",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13076",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "POC new entry from refreshed DistroWatch feed."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "POC new entry from refreshed DistroWatch feed."
+  },
+  {
+   "at": "2026-12-27T06:01:29+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:29+00:00",
+  "note": "POC new entry from refreshed DistroWatch feed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:29+00:00",
+  "note": "POC new entry from refreshed DistroWatch feed.",
+  "reviewer": ""
+ }
+}

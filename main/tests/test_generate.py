@@ -45,6 +45,9 @@ class TestGenerateLibrary(unittest.TestCase):
             workflow_text = workflow.read_text(encoding="utf-8")
             self.assertIn("cron:", workflow_text)
             self.assertIn("scripts/refresh.py", workflow_text)
+            self.assertIn("concurrency:", workflow_text)
+            self.assertIn("workspace.json", workflow_text)
+            self.assertIn("git pull --rebase origin main", workflow_text)
 
             def run(*args):
                 return subprocess.run(

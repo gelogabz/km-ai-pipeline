@@ -7,9 +7,10 @@ State as of 2026-12-27.
 - Published libraries under `libraries/` (public portfolio snapshot):
   - `bettergov-library`: 10 guides, 68 Markdown files, 68 site pages, 36 glossary concept pages. Vault: 1,158 units (19 guides, 139 guide sections, 190 services, 320 offices, 490 agencies).
   - `dailydev-library`: 10 posts across Web Development and AI Agents, 63 Markdown files, 63 site pages, 31 glossary concept pages. Vault: 98 units (10 posts, 57 guide sections, 31 concepts).
+  - `linux-and-foss-library`: 25 source entries from It's FOSS and DistroWatch, 12 published entries, 48 Markdown files, 48 site pages, 10 glossary concept pages. Focus concepts: Fedora, Ubuntu, Linux Mint, Pop OS, Debian. Vault: 171 units (25 entries, 130 guide sections, 16 concepts). New-entry refresh POC.
 - `main/` generates new libraries from a normalized `source.json` spec using a standalone boilerplate.
 - Each library runs the same two-gate pipeline, static site, local glossary, and local Ollama chat widget.
-- Tests: 11 per library, 4 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, published data, and the root review log so a test run leaves library state unchanged.
+- Tests: 11 per library (44 total), 4 for the generator. Library tests snapshot and restore `runs/`, `content/`, `site/`, published data, and the root review log so a test run leaves library state unchanged.
 - Running server: root `./serve.sh` serves the bookshelf and all local libraries.
 
 ## Features
@@ -42,7 +43,7 @@ State as of 2026-12-27.
 
 - Widget uses local Ollama when available, OpenRouter through `OPENROUTER_API_KEY`, or both. Model values are prefixed by provider; config reports available providers and labels.
 - Local libraries have gitignored `.env` files for OpenRouter; generated libraries get the same local `.env` when a source key file is present. Keep `.env` out of commits and shared folders.
-- Chat ports live in `workspace.json` (`chat_port`): bettergov 8001, dailydev 8002, new libraries default 8000.
+- Chat ports live in `workspace.json` (`chat_port`): bettergov 8001, dailydev 8002, linux-and-foss 8003, new libraries default 8000.
 
 ### Landing page and refresh
 
@@ -51,10 +52,13 @@ State as of 2026-12-27.
 - `bettergov-library/scripts/refresh.py` pulls the services index and renders guides with Playwright.
 - Every library site footer carries a config-driven `disclaimer` (from `workspace.json` `copy`): both published libraries are marked as independent fan projects, unaffiliated with their source. The shelf page repeats the note in its colophon.
 - `dailydev-library/scripts/refresh.py` pulls daily.dev public sitemap/markdown posts filtered to web development and AI agents, and keeps `workspace.json` topic-concept mapping in step with `source.json`.
-- `.github/workflows/refresh-libraries.yml` refreshes, ingests, and commits snapshots for bettergov-library and dailydev-library daily and on manual dispatch.
+- `linux-and-foss-library/scripts/refresh.py` pulls It's FOSS (https://feed.itsfoss.com/) and DistroWatch (https://distrowatch.com/news/dw.xml), matches existing entries by URL, updates in place, appends new entries, and tags Fedora, Ubuntu, Linux Mint, Pop OS, and Debian. New entries are published only through both gates; `./run.sh discover --guide <slug>` picks them up after refresh + ingest.
+- `.github/workflows/refresh-linux-and-foss-library.yml` refreshes the Linux and FOSS snapshot daily at 06:15 UTC / manual dispatch, commits source/workspace/data changes, and shares the `refresh-libraries` concurrency group.
+- Per-library refresh workflows under `.github/workflows/` — `refresh-bettergov-library.yml`, `refresh-dailydev-library.yml`, and `refresh-linux-and-foss-library.yml` — refresh, ingest, and commit each library snapshot daily and on manual dispatch, sharing the `refresh-libraries` concurrency group.
 - Root `serve.py` / `serve.sh` serves the bookshelf, all library sites, and per-library chat APIs under `/api/<library>/...`; `chat.js` detects the library from the page URL.
 - New libraries generated from `main/` get their own `scripts/refresh.py` hook and `.github/workflows/refresh-<name>-library.yml` cron workflow automatically.
 - `contexts/review-log.md` is the internal admin review log: sources per library plus published changes and reviewer. Not linked from library sites.
+- Root bookshelf lists 3 libraries / 32 published topics, including Linux and FOSS; Linux library site footer carries its own It's FOSS/DistroWatch disclaimer.
 
 ### Generator
 
@@ -85,6 +89,8 @@ State as of 2026-12-27.
 - **2026-12-27 — Root server and chat path fix.** Added `serve.py`/`serve.sh` to serve the shelf, all libraries, and per-library chat APIs from port 8000; `chat.js` now calls `/api/<library>/...` when served under `/libraries/<library>/site/`, so chat is active from the root server.
 - **2026-12-27 — Docs.** Added root README, `SITE-DETAILS.md`, this change log, and refreshed `PLAN.md`.
 - **2026-12-27 — Library presentation and review provenance.** Removed relevancy dots from generated and existing product metadata; sorted published runs newest-first by source date; added 10-per-page hub pagination; added internal `contexts/review-log.md` with automatic publish append and optional `--reviewer`; refreshed Daily.dev topic-concept mapping on refresh.
+- **2026-12-27 — Per-library refresh workflows.** Split the BetterGov and Daily.dev matrix workflow into separate per-library workflows (`refresh-bettergov-library.yml`, `refresh-dailydev-library.yml`), removed `refresh-libraries.yml`, and updated generator output to include the shared `refresh-libraries` concurrency group, `workspace.json` staging, and rebase-before-push. Schedules stagger at 06:00, 06:10, and 06:15 UTC.
+- **2026-12-27 — Linux and FOSS library (new-entry POC).** Generated `libraries/linux-and-foss-library/` from `main/` with It's FOSS RSS and DistroWatch RSS adapters. Seed 10 latest entries, ran refresh to append 15 additional source entries (25 total, 16 concepts including Fedora, Ubuntu, Linux Mint, Pop OS, Debian), published 12 entries including two new entries from the refreshed DistroWatch feed, added generated workflow and bookshelf card, logged sources and publishes in `contexts/review-log.md`. Existing libraries untouched.
 
 ## Deliberate limits
 

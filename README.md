@@ -15,10 +15,13 @@ This repo brings together four areas of my work. Knowledge management sets the v
 | `main/` | Generator and boilerplate. `python3 main/generate.py --spec <source.json>` creates `libraries/<name>-library/`. |
 | `libraries/bettergov-library/` | BetterGov.ph library built from the ai-bot snapshot. 10 published guides, 68 pages, local glossary and chat. |
 | `libraries/dailydev-library/` | daily.dev library filtered to web development and AI agents. 10 published posts, 63 pages, local glossary and chat. |
+| `libraries/linux-and-foss-library/` | Linux and FOSS library from It's FOSS and DistroWatch feeds. 25 source entries, 12 published entries, focus on Fedora, Ubuntu, Linux Mint, Pop OS, and Debian. New-entry refresh POC. |
 | `index.html` | Bookshelf landing page linking all libraries for GitHub Pages. |
 | `SITE-DETAILS.md` | Architecture, data model, design system, and operations. |
 | `contexts/features.md` | Current feature state and change log. |
-| `.github/workflows/refresh-libraries.yml` | Daily/manual snapshot refresh for bettergov-library and dailydev-library. |
+| `.github/workflows/refresh-bettergov-library.yml` | Daily/manual snapshot refresh for bettergov-library. |
+| `.github/workflows/refresh-dailydev-library.yml` | Daily/manual snapshot refresh for dailydev-library. |
+| `.github/workflows/refresh-linux-and-foss-library.yml` | Daily/manual refresh for linux-and-foss-library feed entries. |
 
 ## Quick start
 
@@ -56,4 +59,5 @@ Tests:
 python3 -m unittest discover -s main/tests -v
 cd libraries/bettergov-library && uv run python -m unittest discover -s tests -v
 cd ../dailydev-library && uv run python -m unittest discover -s tests -v
+cd ../linux-and-foss-library && uv run python -m unittest discover -s tests -v
 ```

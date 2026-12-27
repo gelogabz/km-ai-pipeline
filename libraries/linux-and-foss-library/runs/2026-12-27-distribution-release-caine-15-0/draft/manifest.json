@@ -1,0 +1,284 @@
+{
+ "run_id": "2026-12-27-distribution-release-caine-15-0",
+ "generated_at": "2026-12-27T06:01:29+00:00",
+ "status": "published",
+ "source_update": {
+  "id": "guide:distribution-release-caine-15-0",
+  "slug": "distribution-release-caine-15-0",
+  "title": "Distribution Release: CAINE 15.0",
+  "summary": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+  "description": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....",
+  "platform": "Ubuntu",
+  "category": "Ubuntu",
+  "agency": "DistroWatch",
+  "date": "2026-12-16",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13075",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "writing_plan": {
+  "content_type": "Briefing",
+  "persona": "Ubuntu user",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "status_label": "CURRENT",
+ "objectives": [
+  "Describe what the “Distribution Release: CAINE 15.0” entry covers, who it is for, and why it matters.",
+  "Identify 3 key concepts: Ubuntu, Long-Term Support (LTS), Linux.",
+  "Apply the entry to a task for an ubuntu user by naming one fact or next step."
+ ],
+ "persona_action": "Check the original article and official distribution or project pages before acting. Details can change; confirm them at the source.",
+ "deadline": null,
+ "practice_task": "You are helping an ubuntu user understand “Distribution Release: CAINE 15.0”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "Distribution Release: CAINE 15.0",
+   "url": "/updates/2026-12-27-distribution-release-caine-15-0/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-distribution-release-caine-15-0/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — Distribution Release: CAINE 15.0",
+   "url": "/updates/2026-12-27-distribution-release-caine-15-0/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-distribution-release-caine-15-0/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — Distribution Release: CAINE 15.0",
+   "url": "/updates/2026-12-27-distribution-release-caine-15-0/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-distribution-release-caine-15-0/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 6,
+   "estimated_minutes": 18
+  },
+  "objectives": [
+   "Describe what the “Distribution Release: CAINE 15.0” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Ubuntu, Long-Term Support (LTS), Linux.",
+   "Apply the entry to a task for an ubuntu user by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "ubuntu",
+    "name": "Ubuntu",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "lts",
+    "name": "Long-Term Support (LTS)",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-caine-15-0",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-caine-15-0",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "ubuntu",
+    "term_name": "Ubuntu"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "lts",
+    "term_name": "Long-Term Support (LTS)"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:distribution-release-caine-15-0",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response.",
+   "answer_index": 3,
+   "explanation": "The source says: “Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection of tools for forensic analysis and incident response. Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'? Based on Ubuntu....”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "2 minutes.",
+   "answer_index": 1,
+   "explanation": "The source says: “2 minutes.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Ubuntu",
+   "answer_index": 0,
+   "explanation": "Ubuntu: Canonical's Debian-based Linux distribution, published on a six-month cadence with long-term support releases. [Glossary reference](/glossary/ubuntu/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "Long-Term Support (LTS)",
+   "answer_index": 3,
+   "explanation": "Long-Term Support (LTS): A release with an extended security and maintenance window, usually chosen for production and long-lived desktops. [Glossary reference](/glossary/lts/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection…",
+    "Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'?"
+   ],
+   "answer_index": null,
+   "explanation": "The source lists them in this order: Nanni Bassetti has announced the release of CAINE 15.0, a major update of the project's Ubuntu-based Linux distribution with a collection… → Version 15.0 is based on the long-term supported Ubuntu 26.04: \"What's new in CAINE 15.0 'Lumen'?.",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T06:01:29+00:00"
+}

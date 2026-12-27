@@ -1,0 +1,285 @@
+{
+ "run_id": "2026-12-27-8-open-source-projects-that-were-discontinued-in",
+ "generated_at": "2026-12-27T06:01:17+00:00",
+ "status": "published",
+ "source_update": {
+  "id": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+  "slug": "8-open-source-projects-that-were-discontinued-in-2026",
+  "title": "8 Open Source Projects That Were Discontinued in 2026",
+  "summary": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+  "description": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-26",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/news/discontinued-open-source-projects-26/",
+  "read_minutes": 6,
+  "steps_count": 5
+ },
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "writing_plan": {
+  "content_type": "Briefing",
+  "persona": "Open source enthusiast",
+  "ux_audience": "Public",
+  "guides": {
+   "writing_guide": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+    "title": "Writing guide",
+    "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+   },
+   "ux_outline": {
+    "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+    "title": "UX outline",
+    "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+   }
+  }
+ },
+ "status_label": "CURRENT",
+ "objectives": [
+  "Describe what the “8 Open Source Projects That Were Discontinued in 2026” entry covers, who it is for, and why it matters.",
+  "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+  "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+ ],
+ "persona_action": "Check the original article and official distribution or project pages before acting. Details can change; confirm them at the source.",
+ "deadline": null,
+ "practice_task": "You are helping an open source enthusiast understand “8 Open Source Projects That Were Discontinued in 2026”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "products": {
+  "instructional-material": {
+   "title": "8 Open Source Projects That Were Discontinued in 2026",
+   "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/instructional-material/",
+   "draft_file": "draft/instructional-material/index.md",
+   "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/instructional-material/index.md"
+  },
+  "learning-path": {
+   "title": "Learning path — 8 Open Source Projects That Were Discontinued in 2026",
+   "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/learning-path/",
+   "draft_file": "draft/learning-path/index.md",
+   "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/learning-path/index.md"
+  },
+  "quiz": {
+   "title": "Knowledge check — 8 Open Source Projects That Were Discontinued in 2026",
+   "url": "/updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/quiz/",
+   "draft_file": "draft/quiz/index.md",
+   "content_file": "updates/2026-12-27-8-open-source-projects-that-were-discontinued-in/quiz/index.md"
+  }
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “8 Open Source Projects That Were Discontinued in 2026” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Linux, Open Source, Linux Distribution.",
+   "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux-distribution",
+    "name": "Linux Distribution",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "free-software",
+    "name": "Free Software",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux",
+    "term_name": "Linux"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "open-source",
+    "term_name": "Open Source"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:8-open-source-projects-that-were-discontinued-in-2026",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "quiz_answers": [
+  {
+   "question": "q1",
+   "type": "SINGLE_CHOICE",
+   "answer": "From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.",
+   "answer_index": 3,
+   "explanation": "The source says: “From MinIO to Orion, each one of these projects was either shut down, archived, or left without support this year.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q2",
+   "type": "SINGLE_CHOICE",
+   "answer": "Linux users and open source readers following 8 Open Source Projects That Were Discontinued in 2026.",
+   "answer_index": 3,
+   "explanation": "The source says: “Linux users and open source readers following 8 Open Source Projects That Were Discontinued in 2026.”",
+   "objective_id": "obj1"
+  },
+  {
+   "question": "q3",
+   "type": "SINGLE_CHOICE",
+   "answer": "Linux",
+   "answer_index": 0,
+   "explanation": "Linux: The open source operating system kernel and the wider ecosystem of distributions and desktop software built around it. [Glossary reference](/glossary/linux/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q4",
+   "type": "SINGLE_CHOICE",
+   "answer": "Open Source",
+   "answer_index": 3,
+   "explanation": "Open Source: Software whose license lets people inspect, use, modify, and share the code, usually under an approved open source license. [Glossary reference](/glossary/open-source/)",
+   "objective_id": "obj2"
+  },
+  {
+   "question": "q5",
+   "type": "ORDERING",
+   "answer": [
+    "Have you ever gone looking for an update and found a goodbye notice instead? It stings a bit more when that tool has been doing its job on…",
+    "Its transition page now steers people towards the commercial Simcenter Radioss, and researchers can apply to a partner program for source…",
+    "The GitHub repository was archived in February, reopened for a while, and then locked again in April. Its README now says outright that the…"
+   ],
+   "answer_index": null,
+   "explanation": "The source lists them in this order: Have you ever gone looking for an update and found a goodbye notice instead? It stings a bit more when that tool has been doing its job on… → Its transition page now steers people towards the commercial Simcenter Radioss, and researchers can apply to a partner program for source… → The GitHub repository was archived in February, reopened for a while, and then locked again in April. Its README now says outright that the….",
+   "objective_id": "obj2"
+  }
+ ],
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "published_at": "2026-12-27T06:01:17+00:00"
+}

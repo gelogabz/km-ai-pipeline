@@ -1,0 +1,203 @@
+{
+  "name": "linux-and-foss",
+  "title": "Linux and FOSS",
+  "hub_title": "Linux and FOSS — Published Library",
+  "site_title": "KM AI Pipeline — Linux and FOSS",
+  "chat_port": 8003,
+  "tag": "Linux & FOSS library",
+  "tagline": "Linux news, open source projects, and the five focus distributions",
+  "source_name": "It's FOSS and DistroWatch",
+  "copy": {
+    "items": "entries",
+    "item": "entry",
+    "latest_label": "Latest entries",
+    "rail_label": "In this entry",
+    "source_label": "Source article",
+    "source_desc": "What this entry covers and why it matters.",
+    "part_desc": "Open this part of the entry.",
+    "path_desc": "A custom lesson sequence built for this entry.",
+    "filter_aria": "Filter entries by topic",
+    "categories": "topics",
+    "content_type": "Briefing",
+    "source_name": "It's FOSS and DistroWatch",
+    "concept_heading": "Key concepts",
+    "concept_noun": "concept",
+    "concept_noun_plural": "concepts",
+    "covers_heading": "What this entry covers",
+    "covers_label": "What this entry covers",
+    "overview_heading": "See what this entry covers",
+    "prepare_heading": "Get ready to read",
+    "prepare_label": "Before you read",
+    "prepare_check": "Name what you will check first in the entry and why. Compare it with the source article.",
+    "step_check": "Explain in one sentence what key idea {first}–{last} covers. Compare it with the summary above.",
+    "step_check_one": "Explain in one sentence what key idea {first} covers. Compare it with the summary above.",
+    "key_idea_check": "Summarize key idea {number} in your own words. Compare your sentence with the key idea above.",
+    "terms_heading": "Concepts to know",
+    "terms_check": "Pick one {concept_noun} and explain how it connects to “{title}”.",
+    "source_check": "confirm the details and links in the original article",
+    "authority_note": "Check the original article and official distribution or project pages before acting. Details can change; confirm them at the source.",
+    "practice": "You are helping {persona} understand “{title}”. Using the entry, name one fact that matters for their Linux setup and the {concept_noun} it connects to. Compare your answer with the Summary and Key points.",
+    "objective_cover": "Describe what the “{title}” entry covers, who it is for, and why it matters.",
+    "objective_apply": "Apply the entry to a task for {persona} by naming one fact or next step.",
+    "quiz_purpose_stem": "Which summary best matches the source entry “{title}”?",
+    "quiz_concept_stem_one": "Which {concept_noun} linked to “{title}” matches this description?",
+    "quiz_concept_stem_two": "Imagine you are {persona} following “{title}”. Which {concept_noun} described below do you need?",
+    "quiz_step_prompt": "Put these key ideas from the “{title}” entry in the order they appear.",
+    "glossary_heading": "Concepts",
+    "glossary_source_label": "Reference",
+    "used_in_label": "Entries",
+    "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by It's FOSS or DistroWatch. Always confirm details on the original article."
+  },
+  "topic_concepts": {
+    "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "8-open-source-projects-that-were-discontinued-in-2026": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie": [
+      "arch-linux",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "this-open-source-android-auto-alternative-ditches-google-except-for-on": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "holiday-hackathons-2026-10-diy-maker-and-ai-challenges-with-cash-board": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "foss-weekly-26-52-kernel-7-4-tuxmaze-best-foss-android-apps-hjkl-myste": [
+      "linux-kernel",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "distribution-release-salix-2026-12": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "distribution-release-mx-linux-25-4": [
+      "debian",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "local-ai-weekly-15-frontier-ai-gets-a-guest-list": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "linux-foundation-s-year-end-sale-gives-you-up-to-75-off-certification": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "13-open-source-android-apps-i-discovered-this-year-and-will-continue-t": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "libreoffice-says-it-s-still-open-source-after-free-of-charge-wording-s": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "kde-joins-the-own-your-phone-movement-in-the-eu": [
+      "kde-plasma",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "distribution-release-slitaz-5-1": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "distribution-release-finnix-252": [
+      "debian",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "linux-kernel-7-4-makes-it-through-a-huge-merge-window-and-ships-with-h": [
+      "linux-kernel",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "distrowatch-weekly-issue-1204": [
+      "linux-mint",
+      "ubuntu",
+      "linux",
+      "open-source"
+    ],
+    "could-this-be-the-future-of-kde-plasma-desktop": [
+      "kde-plasma",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "i-got-an-app-on-flathub-it-took-16-days-4-pull-requests-and-cloudflare": [
+      "flatpak",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "distribution-release-vaevictis-os-1-4": [
+      "debian",
+      "gnome",
+      "linux",
+      "open-source"
+    ],
+    "encrypted-messenger-session-stays-free-for-1-8m-users-but-its-token-is": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "distribution-release-ryoku-2-0-1": [
+      "wayland",
+      "arch-linux",
+      "linux",
+      "open-source"
+    ],
+    "distribution-release-nura-26-12": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
+    "distribution-release-linux-mint-27": [
+      "linux-mint",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "distribution-release-caine-15-0": [
+      "ubuntu",
+      "lts",
+      "linux",
+      "open-source"
+    ]
+  }
+}

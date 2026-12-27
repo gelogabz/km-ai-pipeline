@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-from-age-verification-laws-to-fortnite-10-linux-",
+ "created_at": "2026-12-27T06:01:17+00:00",
+ "updated_at": "2026-12-27T06:01:17+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+  "summary": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-25",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+  "read_minutes": 8,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

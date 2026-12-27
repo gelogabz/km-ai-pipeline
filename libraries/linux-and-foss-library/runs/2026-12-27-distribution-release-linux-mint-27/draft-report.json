@@ -1,0 +1,242 @@
+{
+ "id": "draft-report-2026-12-27-distribution-release-linux-mint-27",
+ "run_id": "2026-12-27-distribution-release-linux-mint-27",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T06:01:29+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:distribution-release-linux-mint-27",
+  "slug": "distribution-release-linux-mint-27",
+  "title": "Distribution Release: Linux Mint 27",
+  "summary": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "description": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "platform": "Linux Mint",
+  "category": "Linux Mint",
+  "agency": "DistroWatch",
+  "date": "2026-12-18",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://distrowatch.com/13076",
+  "read_minutes": 2,
+  "steps_count": 5
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “Distribution Release: Linux Mint 27” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Linux Mint, Linux, Open Source.",
+   "Apply the entry to a task for a linux Mint user by naming one fact or next step."
+  ],
+  "instructional_material_lead": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....",
+  "practice_task": "You are helping a linux Mint user understand “Distribution Release: Linux Mint 27”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+  "learning_path_steps": [
+   "See what this entry covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "Which summary best matches the source entry “Distribution Release: Linux Mint 27”?",
+   "options": [
+    "The Salix project has announced the release of Salix 2026.12.",
+    "The SliTaz project has published its first stable release in 14 years.",
+    "There is this new project that is reimagning KDE Plasma and giving it a glassy look.",
+    "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\"."
+   ],
+   "answer": "The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\".",
+   "explanation": "The source says: “The Linux Mint project has announced the launch of Linux Mint 27 which carries the codename \"Adrien\". Linux Mint 27 is a long-term release with support through to 2031. Adrien ships with several new features and applications, including a new calendar, kernel management tools, and a new virtual....”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “Distribution Release: Linux Mint 27” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Linux Mint, Linux, Open Source.",
+   "Apply the entry to a task for a linux Mint user by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "linux-mint",
+    "name": "Linux Mint",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux-distribution",
+    "name": "Linux Distribution",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-linux-mint-27",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:distribution-release-linux-mint-27",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux-mint",
+    "term_name": "Linux Mint"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux",
+    "term_name": "Linux"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:distribution-release-linux-mint-27",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "pass"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-distribution-release-linux-mint-27/instructional-material/index.md",
+  "content/updates/2026-12-27-distribution-release-linux-mint-27/learning-path/index.md",
+  "content/updates/2026-12-27-distribution-release-linux-mint-27/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:29+00:00",
+  "note": "POC new entry from refreshed DistroWatch feed.",
+  "reviewer": ""
+ }
+}

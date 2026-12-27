@@ -1,0 +1,65 @@
+{
+ "run_id": "2026-12-27-this-pocket-linux-distro-was-dormant-for-years-i",
+ "created_at": "2026-12-27T06:01:17+00:00",
+ "updated_at": "2026-12-27T06:01:17+00:00",
+ "status": "published",
+ "trigger": {
+  "id": "guide:this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+  "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
+  "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
+  "summary": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+  "description": "Slax developer Tomas Matejicek told us AI now does most of the coding behind the distro's fast comeback. He also talks about the opt-in AI assistant, USB encryption and why Slax dropped 32-bit.",
+  "platform": "Linux",
+  "category": "Linux",
+  "agency": "It's FOSS",
+  "date": "2026-12-26",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/interview/slax-comeback/",
+  "read_minutes": 7,
+  "steps_count": 5
+ },
+ "history": [
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "discovery",
+   "action": "report_generated",
+   "note": "Gate 1 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "gate_1_report",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "drafting",
+   "action": "drafts_generated",
+   "note": "Instructional material, learning path, and quiz drafted; Gate 2 report ready."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "gate_2_products",
+   "action": "approved",
+   "note": "Initial Linux and FOSS seed."
+  },
+  {
+   "at": "2026-12-27T06:01:17+00:00",
+   "stage": "publishing",
+   "action": "published",
+   "note": "Markdown products published; site rebuilt; bot index updated."
+  }
+ ],
+ "gate_1_report": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed."
+ },
+ "gate_2_products": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

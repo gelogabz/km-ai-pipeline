@@ -42,7 +42,7 @@ python3 scripts/refresh.py     # pull fresh daily.dev web development and AI age
 ./run.sh ingest
 ```
 
-The script reads daily.dev public sitemaps and markdown post pages, keeps only posts tagged in web development or AI agent topics, and balances web and AI topics. GitHub Actions can run this daily through `.github/workflows/refresh-libraries.yml`.
+The script reads daily.dev public sitemaps and markdown post pages, keeps only posts tagged in web development or AI agent topics, and balances web and AI topics. GitHub Actions can run this daily through `.github/workflows/refresh-dailydev-library.yml`.
 
 ## Source
 

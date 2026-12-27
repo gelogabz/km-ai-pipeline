@@ -1,0 +1,242 @@
+{
+ "id": "draft-report-2026-12-27-from-age-verification-laws-to-fortnite-10-linux-",
+ "run_id": "2026-12-27-from-age-verification-laws-to-fortnite-10-linux-",
+ "type": "draft-review-report",
+ "status": "awaiting_products_review",
+ "generated_at": "2026-12-27T06:01:17+00:00",
+ "apply_order": "Writing guide for voice/structure, UX outline for layout and metadata, then sitegen parse check.",
+ "guides": {
+  "writing_guide": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/writing-guide.md",
+   "title": "Writing guide",
+   "sha256": "bcd7a9f6302fc27e37499fd2d420f5c526b96b03a323bda884017c1735db3e24"
+  },
+  "ux_outline": {
+   "path": "km-ai-pipeline-proj/libraries/linux-and-foss-library/style/ux-outline.md",
+   "title": "UX outline",
+   "sha256": "3ea5f1e2c5387383b8c0fb504bbd4f455efe85c4447a8f91783650ddf6217555"
+  }
+ },
+ "trigger": {
+  "id": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "slug": "from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+  "title": "From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026",
+  "summary": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "description": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "platform": "Open Source",
+  "category": "Open Source",
+  "agency": "It's FOSS",
+  "date": "2026-12-25",
+  "type": "Briefing",
+  "impact": "reference",
+  "url": "https://itsfoss.com/news/linux-open-source-stories-2026/",
+  "read_minutes": 8,
+  "steps_count": 5
+ },
+ "samples": {
+  "objectives": [
+   "Describe what the “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Arch Linux, Linux, Open Source.",
+   "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+  ],
+  "instructional_material_lead": "What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.",
+  "practice_task": "You are helping an open source enthusiast understand “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026”. Using the entry, name one fact that matters for their Linux setup and the concept it connects to. Compare your answer with the Summary and Key points.",
+  "learning_path_steps": [
+   "See what this entry covers",
+   "Get ready to read",
+   "Key idea 1",
+   "Key idea 2",
+   "Key idea 3",
+   "Concepts to know",
+   "Apply it to your work"
+  ],
+  "quiz_questions": 5,
+  "quiz_types": [
+   "ORDERING",
+   "SINGLE_CHOICE"
+  ],
+  "quiz_sample": {
+   "type": "SINGLE_CHOICE",
+   "prompt": "Which summary best matches the source entry “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026”?",
+   "options": [
+    "Porting Ashy Terminal to Flathub exposed an SSH bug that also hit people who never use Flatpak.",
+    "What a year 2026 has been.",
+    "This week in DistroWatch Weekly: Review: PureOS 11 News: GhostBSD highlights new features, Haiku clarifies LLM policy, Ubuntu Studio and Edubuntu leader exits both projects, systemd leaks information through terminal Questions and answers:…",
+    "Ryoku, which is a set of desktop Linux distributions built on Arch Linux, CachyOS, NixOS and Void, has received a major update to version 2.0."
+   ],
+   "answer": "What a year 2026 has been.",
+   "explanation": "The source says: “What a year 2026 has been. We have seen the AUR flooded with malware, France turning to Linux, and Fortnite arriving on Linux.”"
+  }
+ },
+ "evaluation": {
+  "L1": "Informal reaction check after reading; no gate.",
+  "L2": "5 questions knowledge check with explanatory feedback.",
+  "L3": "Optional 7-day follow-up: ask the learner which step they completed or still need to prepare."
+ },
+ "alignment": {
+  "glossary_path": null,
+  "learning_path": {
+   "kind": "custom-lesson-sequence",
+   "steps": 7,
+   "estimated_minutes": 21
+  },
+  "objectives": [
+   "Describe what the “From Age Verification Laws to Fortnite: 10 Linux and Open Source Stories That Defined 2026” entry covers, who it is for, and why it matters.",
+   "Identify 3 key concepts: Arch Linux, Linux, Open Source.",
+   "Apply the entry to a task for an open source enthusiast by naming one fact or next step."
+  ],
+  "path_terms": [
+   {
+    "slug": "arch-linux",
+    "name": "Arch Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux",
+    "name": "Linux",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "open-source",
+    "name": "Open Source",
+    "is_update": false,
+    "grounded": true
+   },
+   {
+    "slug": "linux-distribution",
+    "name": "Linux Distribution",
+    "is_update": false,
+    "grounded": true
+   }
+  ],
+  "quiz_traces": [
+   {
+    "question": "q1",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q2",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj1",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   },
+   {
+    "question": "q3",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "arch-linux",
+    "term_name": "Arch Linux"
+   },
+   {
+    "question": "q4",
+    "type": "SINGLE_CHOICE",
+    "objective_id": "obj2",
+    "term_slug": "linux",
+    "term_name": "Linux"
+   },
+   {
+    "question": "q5",
+    "type": "ORDERING",
+    "objective_id": "obj2",
+    "term_slug": "guide:from-age-verification-laws-to-fortnite-10-linux-and-open-source-storie",
+    "term_name": "Source article"
+   }
+  ]
+ },
+ "checklist": [
+  {
+   "item": "Source URL and reviewed date present",
+   "status": "pass"
+  },
+  {
+   "item": "Persona and audience set",
+   "status": "pass"
+  },
+  {
+   "item": "Metadata present (category, type, status, reviewed date, source)",
+   "status": "pass"
+  },
+  {
+   "item": "Learning objectives visible and measurable",
+   "status": "pass"
+  },
+  {
+   "item": "Persona-specific action included",
+   "status": "pass"
+  },
+  {
+   "item": "Practice or transfer task included",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path concepts grounded in the guide",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path is generated for this topic, not reused from a fixed course",
+   "status": "pass"
+  },
+  {
+   "item": "Learning path includes objectives, practice, and step checks",
+   "status": "pass"
+  },
+  {
+   "item": "Glossary links point to local glossary pages",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz mixes question types",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz includes explanatory feedback",
+   "status": "pass"
+  },
+  {
+   "item": "Evaluation plan covers L1/L2 and L3 where required",
+   "status": "pass"
+  },
+  {
+   "item": "Headline names the topic",
+   "status": "manual"
+  },
+  {
+   "item": "Reader-first lead verified by editor",
+   "status": "manual"
+  },
+  {
+   "item": "Every acronym/term explained on first use",
+   "status": "manual"
+  },
+  {
+   "item": "No hype words",
+   "status": "pass"
+  },
+  {
+   "item": "Quiz questions trace to objectives and learning path",
+   "status": "pass"
+  },
+  {
+   "item": "Markdown renders through static-site-gen parser",
+   "status": "pass"
+  }
+ ],
+ "files_after_approval": [
+  "content/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/instructional-material/index.md",
+  "content/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/learning-path/index.md",
+  "content/updates/2026-12-27-from-age-verification-laws-to-fortnite-10-linux-/quiz/index.md"
+ ],
+ "bot_after_approval": "Published instructional material and learning path sections will be appended to data/published-vault.jsonl for retrieval.",
+ "decision": {
+  "decision": "approved",
+  "at": "2026-12-27T06:01:17+00:00",
+  "note": "Initial Linux and FOSS seed.",
+  "reviewer": ""
+ }
+}

@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-27T03:45:56+00:00",
+ "generated_at": "2026-12-27T05:05:05+00:00",
  "vault_units": 1158,
  "counts_by_kind": {
   "agency": 490,
@@ -10,15 +10,15 @@
  },
  "sources": [
   {
-   "path": "/Users/gelo/web-projects/km-ai-pipeline-proj/libraries/bettergov-library/data/snapshots/services.json",
+   "path": "/home/runner/work/km-ai-pipeline/km-ai-pipeline/libraries/bettergov-library/data/snapshots/services.json",
    "type": "bettergov.ph search index snapshot (services, offices, agencies)",
-   "sha256": "1459523c5aa2285a4f86b147e437ebca7c073e843022d26dcc2058f632fab10b",
+   "sha256": "e40ee5d501cb4f69045f2f9545266b4428d5cfd4b9edc088093531ec00f76e67",
    "records": 1000
   },
   {
-   "path": "/Users/gelo/web-projects/km-ai-pipeline-proj/libraries/bettergov-library/data/snapshots/guides.json",
+   "path": "/home/runner/work/km-ai-pipeline/km-ai-pipeline/libraries/bettergov-library/data/snapshots/guides.json",
    "type": "bettergov.ph rendered guides snapshot",
-   "sha256": "0d4c754731a2d58aa3c9c0a3c084fd2c0c98a3574a7e7569e7b554c01aaa1bdd",
+   "sha256": "5777392f2cf359d56dd2affb2003dbce0de05ac48641c8cbfb2019de3224eae0",
    "guides": 19
   }
  ]

@@ -48,6 +48,50 @@
   },
   "topics": [
     {
+      "slug": "i-became-a-station-master-on-linux-and-the-job-includes-sweeping-platf",
+      "title": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
+      "url": "https://itsfoss.com/train-station-tycoon/",
+      "category": "Linux",
+      "agency": "It's FOSS",
+      "persona": "Linux user",
+      "description": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux.",
+      "date": "2026-12-27",
+      "read_minutes": 5,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following I Became a Station Master on Linux, and the Job Includes Sweeping Platforms. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 5 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "In Train Station Tycoon, you don't just send trains to platforms. You hire cleaners, hand out bonuses and pay €500 every time you pick the wrong track. Runs natively on Linux."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "I've been playing city builders and transport management sims for a long time. The Cities series and the Transport Fever games are favorites I still haven't managed to grow out of (I've yet to play Transport Fever 3, but hopefully soon). So when Steam recommended Train Station Tycoon to me, I knew I had to give it a try. Being a railfan helps too, or so I like to tell myself. 🚋🤷 The game puts you in charge of a railway station. Your job is to decide which train goes to which platform and keep the connections working, which gets harder once equipment fails, someone falls ill, or an animal wanders onto the line. You can start small and build all the way up to 30 tracks, on your own or with friends. It comes from a French indie studio, Abyssal Interactive, and has been in Early Access since October 1, 2026, with version 1.0 due on February 1, 2027. I tested the v0.15.0 demo on my Ubuntu 26.04 LTS setup to see if running a station is as"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "fun as it sounds. I Became a Station Master The demo handed me a small two-track station and left the running of it entirely to me. As it turns out, there's a lot more to the job than waving trains through, what with platforms to assign and staff to look after. I also ended up doing a bit of sweeping on the platforms. Setting up the map I started a fresh save as a custom game, which lets you tweak the rules before the first train shows up. Options like starting money, how busy the line is, which train types run, and how often things go wrong are all available. The cities and train names start out French, but you’re not stuck with them. You can paste in your own list of cities or import a JSON file and rename the trains by hand or import those too (think ICE, Narita Express, or Northeast Regional). There are templates to export if you don’t want to write those files from scratch. Either way, I believe it’s a neat way to mix some realism"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "into a cartoony-looking game. Running the trains The transport plan is where the real work happens. You pick a platform track for every train, announce it, and see it through until it leaves. You’d expect the driver and conductor to handle getting passengers off and on. But nope, that’s on you too, and the schedule won’t wait for you to come to terms with that. Send a train to the wrong track and undoing it costs €500, so look before you click. The game does help by recommending a track and showing when it’ll be free, which I feel makes it a tad bit too easy to manage things. Building up the station Nothing appears on the platform unless you put it there through the construction menu. Plants and other decorations make the station more attractive, while passenger information displays, litter bins, and ticket validators make it more convenient. None of it is free: a bench is €400, and the dual information display is €4,500. Staff have"
+        }
+      ]
+    },
+    {
       "slug": "this-pocket-linux-distro-was-dormant-for-years-its-developer-says-ai-b",
       "title": "This Pocket Linux Distro Was Dormant for Years. Its Developer Says AI Brought It Back",
       "url": "https://itsfoss.com/interview/slax-comeback/",

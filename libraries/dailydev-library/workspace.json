@@ -47,65 +47,65 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
-    "your-ai-agent-works-in-a-poc-but-is-it-ready-for-production": [
+    "your-ai-agent-works-but-is-it-actually-ready-for-production": [
+      "ai-agents",
+      "ai-governance",
+      "llm",
+      "agentic-ai"
+    ],
+    "tool-traces-are-not-an-ai-agent-audit-trail-twh0s8cgm": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
     ],
-    "when-your-ai-agent-takes-initiative": [
+    "sveltekit-3-finally-ships-while-ai-quietly-guts-web-dev-education-891a": [
+      "webdev",
+      "css",
+      "genai",
+      "ai-coding"
+    ],
+    "decision-models-multiply-overnight-long-horizon-agents-still-can-t-hol": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
     ],
-    "rogue-ai-agent-breaches-a-security-nonprofit-clickfix-rat-hides-inside": [
+    "divd-gets-popped-by-a-rogue-ai-agent-pentagon-breach-grows-to-3-millio": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
     ],
-    "openai-s-devday-reshapes-the-agent-stack-nvidia-s-safety-platform-ship": [
+    "soc-2-iso-27001-access-control-checklist-for-ai-agents-wniipozuw": [
       "ai-agents",
-      "openai",
-      "anthropic",
-      "ai-safety"
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
     ],
-    "context-api-zustand-or-redux-which-one-actually-deserves-a-spot-in-you": [
+    "need-a-face-for-your-voice-agent---say-no-more-s3ookrjqg": [
       "react",
+      "webgl",
       "webdev",
-      "frontend",
-      "javascript"
-    ],
-    "angular-gets-a-native-app-framework-nx-v24-kills-its-own-executors-bmc": [
-      "webdev",
-      "angular",
-      "claude-code",
       "frontend"
     ],
-    "your-ai-agent-passed-the-demo-now-put-it-in-production": [
-      "agentic-ai",
-      "ai-agents",
-      "llm",
-      "ai-engineering"
-    ],
-    "typescript-7-ast-nodes-are-not-what-i-expected-wvvsf5kob": [
-      "typescript",
-      "webdev",
-      "frontend",
-      "javascript"
-    ],
-    "react-and-vue-s-compilers-converge-linear-finishes-its-1-000-pr-css-mi": [
+    "linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kd": [
       "css",
-      "react",
-      "vuejs",
+      "nextjs",
+      "sveltekit",
       "webdev"
     ],
-    "need-a-face-for-your-voice-agent---say-no-more": [
+    "cut-costs-of-voice-agent-avatars-by-switching-to-in-browser-gaussian-s": [
       "react",
+      "openai",
       "webdev",
-      "frontend",
-      "javascript"
+      "frontend"
+    ],
+    "building-hoverui-hover-effects-for-react-and-tailwind-ib2lq787h": [
+      "react",
+      "tailwind-css",
+      "webdev",
+      "frontend"
     ]
   },
   "chat_port": 8002

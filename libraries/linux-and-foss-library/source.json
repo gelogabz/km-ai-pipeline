@@ -48,6 +48,182 @@
   },
   "topics": [
     {
+      "slug": "iximiuz-labs-is-ending-its-lifetime-plan-on-december-31-and-you-can-st",
+      "title": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
+      "url": "https://itsfoss.com/news/iximiuz-labs-lifetime/",
+      "category": "Linux",
+      "agency": "It's FOSS",
+      "persona": "Linux user",
+      "description": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended.",
+      "date": "2026-12-28",
+      "read_minutes": 4,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 4 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "Reading about Linux and Kubernetes only takes you so far. iximiuz Labs gives you real machines to break and fix, and you have until December 31 to pay once and keep access. Highly recommended."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "You can read ten tutorials on cgroups and still freeze when a process eats all the memory on your server. Linux, Docker and Kubernetes are skills you learn and master by typing commands, breaking things and fixing them. That's what iximiuz Labs is for. It's a well-reputed learning platform by Ivan Velichko, with hands-on labs, daily challenges, guided courses and a community of fellow learners. So far, you could pay once and get lifetime access to it. That option goes away on December 31, 2026. After that, it will only be a recurring subscription. There is still chance. You get it before 31st December and save 20% on the lifetime price. If you do not like it, which is rare, you can get a refund within 30 days. That's a win-win. Get iximiuz Labs lifetime access with 20% off This article contains affiliate links. Please read our affiliate policy. What do you get with iximiuz Labs? Everything runs in your browser, on actual Linux virtual"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "machines. You don't have to set up anything on your own computer, and you don't have to worry about ruining it either. Challenges, including a fresh set every day Challenges are the part I'd point you to first. You get a problem and a machine, and you have to solve it. If you get stuck, there are hints and explained solutions. Every day, the Today's Practice page picks one challenge for you in each of the four categories: Linux, networking, containers and Kubernetes. The challenges come in varying difficulty levels, and you can skip the ones that don't interest you. Like Tuxdle, I find daily challenges interesting. Tutorials, courses and guided paths If you are not ready for challenges yet, start with the learning material. Tutorials show how things work under the hood, while courses take you through a topic from start to finish. Playgrounds for your own experiments Playgrounds are ready-to-use environments where you can try whatever"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "you want. There's a Linux VM with Docker Engine, a multi-node Kubernetes cluster, an Ubuntu 26.04 server and several other Linux distros. You can also build a custom lab with multiple VMs, or take a bare VM and install an operating system on it. Think of it as a homelab without the hardware. Who is iximiuz Labs for? Students and beginners who have learned the theory but don't get enough real-world problems to practice on. Working sysadmins and DevOps engineers who want to keep their skills sharp, especially in areas their day job doesn't touch. People preparing for certification exams. Exams like CKA and LFCS make you solve tasks on the command line, so hands-on practice helps more than flashcards. Linux and Docker users who simply want to test and improve what they know. You don't need a career goal for that. Why is the lifetime plan going away? These labs run on real infrastructure of VMs and containers, and that costs money every"
+        }
+      ]
+    },
+    {
+      "slug": "i-made-kitty-terminal-behave-like-guake-and-quake",
+      "title": "I Made Kitty Terminal Behave Like Guake and Quake",
+      "url": "https://itsfoss.com/kitty-drop-down-terminal/",
+      "category": "Linux",
+      "agency": "It's FOSS",
+      "persona": "Linux user",
+      "description": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely.",
+      "date": "2026-12-28",
+      "read_minutes": 5,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following I Made Kitty Terminal Behave Like Guake and Quake. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 5 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "Kitty is so freaking versatile. What can it not do? Drop down terminal? Absolutely."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Guake and Quake are two of the most popular top down terminals. You press a keyboard combination, the terminal drops down from top. You run commands and when the task is done, you send it back up with keyboard shortcut again. This was pretty impressive 15 years back. It still is. The tiny problem for me is that I use use Kitty, and I do not want to change my favorite terminal. The good news is that Kitty supports this feature as quick access terminal. It's a kitten, which is Kitty's name for the small programs that ship with it, so there's nothing extra to install. The defaults are fine, but I wanted a smaller terminal that doesn't fill the full width of the screen. I'll show you how to get there faster, and how to keep a program like htop ready in it. I used Kitty on CachyOS with KDE Plasma and Wayland for this. 📋 You need Kitty 0.42 or newer. It doesn't work on GNOME with Wayland, because GNOME doesn't support the protocol it needs."
+        },
+        {
+          "heading": "Key points 2",
+          "text": "Open the drop-down terminal Run this command in a terminal: kitten quick-access-terminal A terminal opens at the top of the screen. By default, it takes the full width. Run the same command again and it hides. It isn't closed, so your work is still there when you bring it back. To close it for real, press Ctrl+D or type exit inside it. Assign a keyboard shortcut Typing a command to open a terminal defeats the purpose, so give it a key. Kitty doesn't set one for you. On KDE Plasma, open System Settings -> Keyboard -> Shortcuts and click Add New -> Command or Script. Enter kitten quick-access-terminal as the command, and then add a key for it. I use Meta+Shift+T. On other desktops, look for custom shortcuts in the keyboard settings and use the same command. Change the size and position The drop-down has its own configuration file, separate from your regular kitty.conf. Create it here: ~/.config/kitty/quick-access-terminal.conf 📋 The"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "documentation has a sample file with options commented out with #. This gives you a terminal at the top that's 20 lines tall, with some space on the left, right and top: edge top lines 20 margin_left 150 margin_right 150 margin_top 25 Close the running drop-down with Ctrl+D and open it again to see the changes. If you only hide and show it, you're still looking at the old one. Why lines or columns may have no effect I couldn't understand why columns did nothing at one point. It turns out that this is by design. Which one works depends on the edge option, the one that decides where the terminal appears. A terminal at the top always stretches across the screen, so columns is ignored and only lines matters. For one on the left, it's the other way around. From my understanding, here is how it works. edge Where it appears Size option that works top, bottom Top or bottom of the screen lines left, right Left or right side columns center"
+        }
+      ]
+    },
+    {
+      "slug": "9-events-that-defined-2026-for-ubuntu",
+      "title": "9 Events That Defined 2026 for Ubuntu",
+      "url": "https://itsfoss.com/news/ubuntu-stories-2026/",
+      "category": "Ubuntu",
+      "agency": "It's FOSS",
+      "persona": "Ubuntu user",
+      "description": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors.",
+      "date": "2026-12-28",
+      "read_minutes": 6,
+      "steps_count": 5,
+      "concepts": [
+        "ubuntu",
+        "linux",
+        "open-source",
+        "linux-distribution"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following 9 Events That Defined 2026 for Ubuntu. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 6 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "Ubuntu's Year 2026 in highlight: Fiddling with AI, battling DDoS attacks and shaky community flavors."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Every LTS year is a big year for Ubuntu, and 2026 was no exception. But this time, the LTS release was only part of the story. Canonical dropped Xorg, raised the RAM bar, announced its AI plans, finished swapping core utilities for Rust versions, and quietly shut down services the community had used for nearly two decades. Its servers also went down for days, right when you needed security updates the most. I have rounded up some of the most impactful Ubuntu stories for the year 2026. This is interesting for Ubuntu users as well as other Linux users as Ubuntu often sets the precedence for other distros. 1. Ubuntu 26.04 LTS says goodbye to Xorg The biggest Ubuntu event of the year was, of course, the release of Ubuntu 26.04 LTS \"Resolute Raccoon\" on 23 April. It ships with GNOME 50 and Linux kernel 7.0, giving you years of standard support until 2031. The main change is that this is the first LTS in Ubuntu’s history without an Xorg"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "desktop session. Don’t panic, though. Your X11 apps still run through Xwayland. It is also the first Ubuntu release to ship NVIDIA CUDA in its own repositories, which is a big deal if you work with AI or GPU workloads. Linux 7.0 was tagged final only 11 days before the release. That kernel had almost no public testing before getting a ten-year support commitment. If you are on Ubuntu 24.04, you won’t be offered the upgrade until the 26.04.1 point release. I covered everything new in Ubuntu 26.04 in detail if you want the full picture. 2. Ubuntu desktop now wants 6 GB of RAM minimum Weeks before the LTS release, Canonical raised the minimum RAM requirement for Ubuntu Desktop to 6 GB. Earlier it was 4 GB. Speak of the timing. When RAM prices are already through the roof thanks to the AI data center rush, and here is a Linux distro asking for more memory than Windows 11 does on paper. Of course, Windows 11 running on 4 GB is way too far"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "fetched so Ubuntu is being more realistic here. To be fair, 6 GB RAM is not a hard requirement. Ubuntu 26.04 still installs on systems with less memory; it just may not feel as smooth. If you have an older machine, you are better off with a lighter flavor like Xubuntu or Lubuntu anyway. 3. AI is coming to Ubuntu (opt-in, they promise) Right after the LTS release, Canonical’s VP of Engineering Jon Seager laid out the AI roadmap for Ubuntu on Ubuntu Discourse. No, Ubuntu is not becoming an AI product. The plan leans on local inference and open-weight models, delivered as inference snaps. There is no global AI kill switch, though. Canonical’s argument is that since all the AI features come as snaps, you can remove the snaps to remove the AI. Canonical also confirmed it will accept AI-co-written code into Ubuntu. That part didn’t go down well with everyone. We covered the roadmap in detail when it was announced. Other than that, Ubuntu is"
+        }
+      ]
+    },
+    {
+      "slug": "yourflix-gives-your-local-movie-collection-a-media-server-look-minus-t",
+      "title": "YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server",
+      "url": "https://itsfoss.com/yourflix/",
+      "category": "Open Source",
+      "agency": "It's FOSS",
+      "persona": "Open source enthusiast",
+      "description": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex.",
+      "date": "2026-12-27",
+      "read_minutes": 5,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following YourFlix Gives Your Local Movie Collection a Media Server Look, Minus the Server. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 5 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "An open source Linux desktop app that turns your folders of movies and TV shows into a poster-filled library, without setting up Jellyfin or Plex."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "If you have a folder full of movies and TV shows, you've probably looked at Jellyfin or Plex at some point. They turn a messy collection into a proper library, with posters, summaries and a \"continue watching\" row. But they're servers. You install them, keep them running, create users, set up libraries, and then open a browser or a client app to watch. That's worth it if you stream to your TV and phone from a homelab. It's a lot of work if you just want to enjoy the movies sitting on your own disk. That's why I created YourFlix. YourFlix: a media server interface, minus the server YourFlix is a regular desktop app for Linux. You point it at the folders where you keep your movies and TV shows, and it builds a library out of them, with posters, backdrops, cast and ratings. The videos play right inside the app. There's no server, no account, and nothing running in the background once you close it. Your video files are never renamed, moved"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "or modified. Underneath, it runs MPV, one of the best video players out there. For the user interface, YourFlix uses Flutter. Your local movies, displayed like Netflix When you add a folder, YourFlix scans it and works out what each file is from its name. A file called Sintel (2010).mkv becomes the movie Sintel. A file named Show/Season 1/Show.S01E02.mkv becomes the second episode of that show. It then fetches the details from TMDB. The home screen shows a large featured title at the top, followed by rows for Continue Watching, Recently Added, Movies, TV Shows and genres. Posters, backdrops and episode thumbnails are downloaded as soon as a title is matched. So your library keeps working when you're offline, which is handy on a laptop. Get movie details, cast and more Opening a title shows its summary, genres, director, cast, rating and runtime, along with a trailer button (plays on YouTube) and links to TMDB and IMDb. Play picks up"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "from where you stopped earlier. TV shows list their episodes season by season, with thumbnails and summaries, and mark the ones you've already watched. When an episode ends, the next one starts on its own. The player is libmpv, so it handles almost any video format and uses hardware decoding. It picks up embedded subtitles and .srt, .ass or .vtt files sitting next to the video, and you can load one from a file too. ASS styling is kept, and you can switch audio tracks. It supports the usual shortcuts that you find in most video players. Space plays or pauses, the arrow keys seek and change the volume, F goes fullscreen and N jumps to the next episode. You can fix the wrong movie match Matching by file name is not perfect. A file called Spring.mkv could match any of several films with that name, and a remake can get mixed up with the original. That's what Fix Match is for. You open the title, click Fix Match. Clicking on that opens a"
+        }
+      ]
+    },
+    {
       "slug": "i-became-a-station-master-on-linux-and-the-job-includes-sweeping-platf",
       "title": "I Became a Station Master on Linux, and the Job Includes Sweeping Platforms",
       "url": "https://itsfoss.com/train-station-tycoon/",

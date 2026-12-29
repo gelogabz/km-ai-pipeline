@@ -47,17 +47,35 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
-    "your-ai-agent-works-but-is-it-actually-ready-for-production": [
-      "ai-agents",
-      "ai-governance",
-      "llm",
-      "agentic-ai"
-    ],
-    "tool-traces-are-not-an-ai-agent-audit-trail-twh0s8cgm": [
+    "remix-3-goes-stable-webmcp-teaches-pages-to-talk-to-agents-mvxhgq44i": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
+    ],
+    "gpt-6-1-sol-claims-a-saturated-benchmark-plugin4shell-hits-four-coding": [
+      "ai",
+      "ai-agents",
+      "claude-code",
+      "llm"
+    ],
+    "fable-becomes-the-advisor-to-opus-5-5-in-claude-code-6uqknl2cq": [
+      "ai-agents",
+      "anthropic",
+      "claude-code",
+      "llm"
+    ],
+    "ai-coding-agents-get-a-supply-chain-problem-of-their-own-epic-halts-sh": [
+      "ai-agents",
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
+    ],
+    "claude-code---themes-engine-charts-graphs-colors-all-you-ever-wanted-r": [
+      "claude-code",
+      "ai-agents",
+      "llm",
+      "agentic-ai"
     ],
     "sveltekit-3-finally-ships-while-ai-quietly-guts-web-dev-education-891a": [
       "webdev",
@@ -65,23 +83,11 @@
       "genai",
       "ai-coding"
     ],
-    "decision-models-multiply-overnight-long-horizon-agents-still-can-t-hol": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
-    ],
-    "divd-gets-popped-by-a-rogue-ai-agent-pentagon-breach-grows-to-3-millio": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
-    ],
-    "soc-2-iso-27001-access-control-checklist-for-ai-agents-wniipozuw": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
+    "pwa-turning-your-web-app-into-a-native-like-app-rycb2uott": [
+      "webdev",
+      "react",
+      "frontend",
+      "javascript"
     ],
     "need-a-face-for-your-voice-agent---say-no-more-s3ookrjqg": [
       "react",
@@ -98,12 +104,6 @@
     "cut-costs-of-voice-agent-avatars-by-switching-to-in-browser-gaussian-s": [
       "react",
       "openai",
-      "webdev",
-      "frontend"
-    ],
-    "building-hoverui-hover-effects-for-react-and-tailwind-ib2lq787h": [
-      "react",
-      "tailwind-css",
       "webdev",
       "frontend"
     ]

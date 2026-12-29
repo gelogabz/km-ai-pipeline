@@ -48,6 +48,94 @@
   },
   "topics": [
     {
+      "slug": "linux-man-pages-future-is-uncertain-as-maintainer-stops-work-due-to-la",
+      "title": "Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding",
+      "url": "https://itsfoss.com/news/linux-man-pages-maintainer-stops-work/",
+      "category": "Linux",
+      "agency": "It's FOSS",
+      "persona": "Linux user",
+      "description": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on.",
+      "date": "2026-12-29",
+      "read_minutes": 4,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following Linux man-pages Future is Uncertain as Maintainer Stops Work Due to Lack of Funding. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 4 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "It's a shame on big tech that they can make billions off Linux but won't help out the Linux man-pages community project everyone depends on."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "💡 - Alejandro Colomar stopped work on Linux man-pages and shadow (from /etc/shadow) a few days back. - Sponsors fell from five to three, and the money no longer covers the work. - Your existing man pages still work, but documentation for new kernel and glibc features could fall behind. - Shadow has other maintainers, though it loses an active contributor. - Big companies and the Linux Foundation should step in with funding. Read the F***ing Manual! But before you read it, someone maintains it so that we all get the same man pages everywhere. Type man 2 open on your Linux system and you get a detailed page about a system call. Someone has to write that page, correct it and keep it current. For the past several years, that someone has largely been Alejandro Colomar. And now he’s stopping. In an email to the Linux kernel mailing list on Christmas eve, Colomar said he will “temporarily and indefinitely stop working” on Linux man-pages and"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "shadow projects. The reason is money. A handful of companies had been sponsoring his work for the past two years, but their number dropped from five to three. According to Colomar, money was already on the lower end when he had proposed sponsorship. The increase he expected never came, inflation is growing, and the reduced number of sponsors meant even lesser revenue. There’s more. Sponsorship renewals take months. Google’s patch reward money for his shadow work has also stopped, as the project is no longer in that program’s scope. He says the Sovereign Tech Agency and others have so far ignored his requests for sponsorship. This has happened before. Colomar had been doing the job unpaid when he suspended it in September 2024. He resumed in November after a sponsorship deal was arranged through the Linux Foundation. What is the Linux man-pages project? Linux man-pages is the official project, hosted on kernel.org, that documents the"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "interfaces programs use to talk to the Linux kernel and the C library (mainly glibc). Most people may think of it just as a help document on Linux commands but it also covers system calls, library functions, file formats and overviews of how things such as signals work. It’s a really old project. Rik Faith started it in 1993, Andries Brouwer took over in 1995, and Michael Kerrisk in 2004. Colomar joined as co-maintainer in 2020, and Kerrisk is still listed alongside him. Don’t developers write their own man pages? Many do. The man pages for ls, grep or systemctl come from the projects that make those tools. They are not affected by this. The kernel and, for the most part, glibc don’t ship man pages with their code. The man-pages project fills that gap. Its maintainer reviews contributions, checks them against how the code behaves, documents new features, fixes mistakes and puts out releases. Will the man pages on your distro be"
+        }
+      ]
+    },
+    {
+      "slug": "13-best-foss-linux-apps-i-came-across-in-2026",
+      "title": "13 Best FOSS Linux Apps I Came Across in 2026",
+      "url": "https://itsfoss.com/best-foss-linux-apps-2026/",
+      "category": "Open Source",
+      "agency": "It's FOSS",
+      "persona": "Open source enthusiast",
+      "description": "From a new email client to new office suite, here are the FOSS apps for Linux desktop we discovered in 2026.",
+      "date": "2026-12-29",
+      "read_minutes": 8,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following 13 Best FOSS Linux Apps I Came Across in 2026. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "From a new email client to new office suite, here are the FOSS apps for Linux desktop we discovered in 2026."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "Another year is almost done, and your Linux system has probably picked up a few new tenants along the way. Some moved in for good; others stayed for one evening of tinkering and were never opened again. That's half the fun of running a Linux-powered OS. There is always one more app to try, one more command to paste, and one more weekend that was supposed to be productive. 😅 My own 2026 had its share of finds. Not all of them are newcomers. So here are the open source apps that stuck with me this year. I use several of them regularly, and the others are well worth a spot on your radar. 📋 This list isn't ranked. Jump to whatever sounds useful and skip the rest. Also, I discovered these tools in 2026. They might have existed before that. 1. OpenMouse - Mouse Settings Without Official App Logitech and SteelSeries still keep their official mouse software limited to Windows and macOS. OpenMouse steps into that gap as a free and open source"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "configurator that works across more than 40 brands. Sensitivity, polling rate, and RGB all sit in one place, and you can remap your buttons too. Onboard profiles are supported for mice that carry their settings with them. Pick the desktop app if you want something installed on your system. The web version runs straight away in Chromium browsers, while Firefox users need a small helper called Bridge. I find myself coming back to OpenMouse fairly regularly, as I like to change up the lighting on my mouse every so often. OpenMouse 2. Graphite - Vector Art You Can Rewire Changing an early step in a design can mean redoing everything that came after it. Graphite takes a nondestructive route. You can go back, adjust an old choice, and watch the rest of the artwork follow along. Layers sit alongside a node graph here. Stick to the layers for ordinary vector work, or wire up nodes when you want shapes and patterns generated for you. Finished"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "pieces can be exported as SVG, PNG, or JPG. The Rust-based editor is still in alpha and runs in your browser, and you can add it to your system as a PWA. A native Linux app is at the release candidate stage. Testing links are posted on the project’s Discord. Graphite 3. BleachBit TUI - Disk Cleanup Over SSH A server with a filling disk is a bad place to go looking for a graphical cleaner. BleachBit’s terminal interface puts the familiar cleanup tool inside your SSH session. You tick the items you want gone, run a preview, and then delete. Anyone who already uses the graphical app will find their saved choices and keep list waiting for them. The TUI is still alpha software with some features missing, so treat it with care on machines that are production-sensitive or daily-use. BleachBit 4. Kudu - Spring Cleaning in One App If your system has been piling up junk all year, Kudu can deal with it. It goes after caches, logs, and crash dumps"
+        }
+      ]
+    },
+    {
       "slug": "iximiuz-labs-is-ending-its-lifetime-plan-on-december-31-and-you-can-st",
       "title": "iximiuz Labs Is Ending Its Lifetime Plan on December 31, and You Can Still Get It for 20% Less",
       "url": "https://itsfoss.com/news/iximiuz-labs-lifetime/",

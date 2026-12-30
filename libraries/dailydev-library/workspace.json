@@ -47,35 +47,47 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
+    "wordpress-accessibility-lawsuits-spike-pnpm-trims-itself-back-down-rfe": [
+      "tailwind-css",
+      "accessibility",
+      "webdev",
+      "frontend"
+    ],
+    "gitlab-gets-a-perfect-cvss-score-openai-s-air-gap-gets-breached-twice": [
+      "openai",
+      "mcp",
+      "ai-agents",
+      "llm"
+    ],
+    "gemini-4-argon-ships-with-a-1m-token-ceiling-while-agent-benchmarks-ge": [
+      "ai",
+      "ai-agents",
+      "mcp",
+      "llm"
+    ],
+    "web-development-software-development-android-app-development-hire-prof": [
+      "webdev",
+      "frontend",
+      "javascript",
+      "css"
+    ],
     "remix-3-goes-stable-webmcp-teaches-pages-to-talk-to-agents-mvxhgq44i": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
     ],
-    "gpt-6-1-sol-claims-a-saturated-benchmark-plugin4shell-hits-four-coding": [
-      "ai",
-      "ai-agents",
+    "how-to-stop-cursor-and-claude-code-from-breaking-clean-architecture-in": [
+      "ai-coding",
       "claude-code",
+      "ai-agents",
       "llm"
     ],
-    "fable-becomes-the-advisor-to-opus-5-5-in-claude-code-6uqknl2cq": [
-      "ai-agents",
-      "anthropic",
-      "claude-code",
-      "llm"
-    ],
-    "ai-coding-agents-get-a-supply-chain-problem-of-their-own-epic-halts-sh": [
+    "how-much-access-should-a-desktop-ai-agent-need-for-one-task": [
       "ai-agents",
       "llm",
       "agentic-ai",
       "ai-engineering"
-    ],
-    "claude-code---themes-engine-charts-graphs-colors-all-you-ever-wanted-r": [
-      "claude-code",
-      "ai-agents",
-      "llm",
-      "agentic-ai"
     ],
     "sveltekit-3-finally-ships-while-ai-quietly-guts-web-dev-education-891a": [
       "webdev",
@@ -92,18 +104,6 @@
     "need-a-face-for-your-voice-agent---say-no-more-s3ookrjqg": [
       "react",
       "webgl",
-      "webdev",
-      "frontend"
-    ],
-    "linear-ditches-css-in-js-for-stylex-github-s-migration-pays-off-elu0kd": [
-      "css",
-      "nextjs",
-      "sveltekit",
-      "webdev"
-    ],
-    "cut-costs-of-voice-agent-avatars-by-switching-to-in-browser-gaussian-s": [
-      "react",
-      "openai",
       "webdev",
       "frontend"
     ]

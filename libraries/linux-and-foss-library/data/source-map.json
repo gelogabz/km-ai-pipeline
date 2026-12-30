@@ -1,16 +1,16 @@
 {
- "generated_at": "2026-12-29T14:55:18+00:00",
- "vault_units": 220,
+ "generated_at": "2026-12-30T14:09:36+00:00",
+ "vault_units": 227,
  "counts_by_kind": {
   "concept": 16,
-  "guide": 32,
-  "guide-section": 172
+  "guide": 33,
+  "guide-section": 178
  },
  "sources": [
   {
    "path": "source.json",
    "type": "normalized library source spec",
-   "topics": 32,
+   "topics": 33,
    "concepts": 16
   }
  ]

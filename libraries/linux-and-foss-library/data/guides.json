@@ -1,5 +1,297 @@
 [
  {
+  "slug": "this-small-us-shop-has-shipped-5-000-linux-laptops-since-2007-and-it-d",
+  "title": "This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them",
+  "url": "https://itsfoss.com/interview/linux-laptop-company-erik/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "Erik Soroka has been selling Linux laptops in the US for the past 20 years and have helped more than 5,000 people use Linux easily and comfortably through his service.",
+  "last_reviewed": "2026-12-31",
+  "read_minutes": 7,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 7 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Erik Soroka has been selling Linux laptops in the US for the past 20 years and have helped more than 5,000 people use Linux easily and comfortably through his service."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Linux Laptop Company has been selling laptops with Linux preinstalled since 2007. Unlike System76 or Tuxedo, it does not \"manufacture its own machines\". It buys new Lenovo, Dell, HP, Acer and Asus laptops, installs and tests your choice of distro in the USA, and ships them to US customers. The hardware warranty stays with the manufacturer. The company handles support for the Linux side. As the company turns 20, I talked to its founder Erik Soroka about two decades of selling Linux laptops, why he never went the white-label route, and why he is betting on Omarchy. Note: There is a 10% discount to celebrate 20 years of Linux Laptop Company. Two decades of Linux laptops You have run KIRE LLC since the late 1990s and also work in IT and data center operations. How did The Linux Laptop Company start in 2007, and what made you think people would pay for a laptop with Linux already on it? KIRE (the parent company) has been in the Linux"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "world since 1998, starting with Linux shell accounts. The Linux Laptop Company started shipping machines in 2007 for a selfish reason. We wanted a brand-name notebook that fully worked on Linux the moment you opened the lid: Wi-Fi, the webcam, the sound, the touchscreen. Not mostly, and not after a weekend on a forum. We got tired of doing that to our own Dells and Lenovos, so we started doing it for other people. Who runs the shop today? Is it just you or a team, where does the work happen, and can people visit? I own and run it. We are a small independent Linux shop, a couple of IT geeks who love Linux. If you call, you talk to someone who already lives on the same kind of laptop we just packed. It is online and mail-order only; we get plenty of online visitors, and nobody stops by in person. Name-brand laptops, not white-label ones Most Linux laptop vendors buy white-label chassis from ODMs like Clevo and tune them for Linux. You"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "sell new Lenovo, Dell, HP, Acer and Asus machines instead. Why? And what happens between an order and the laptop shipping? We sell new Acer, Dell, HP, Lenovo, and Asus laptops so the customer keeps the manufacturer warranty, on hardware a local tech can service. We are not a white-box builder. Between an order and shipping, we install the distro the customer chose, then test Wi-Fi, GPU, webcam, Bluetooth, audio, and the touchscreen. If it does not work, it does not ship. Orders ship UPS Ground by default, with Next Day Air available at checkout. If it does not work, it does not ship. Your customers keep the manufacturer's warranty. Do OEMs honor it once Windows is replaced with Linux, and do you have any arrangement with them? Also, what happens to the Windows license the customer has paid for? The manufacturer's hardware warranty stays intact. When the software fails, the customer calls us. When the hardware fails, they call the"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "foss-weekly-26-53-man-pages-crisis-best-distros-linux-and-android-apps",
+  "title": "FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application",
+  "url": "https://itsfoss.com/newsletter/foss-weekly-26-53/",
+  "agency": "It's FOSS",
+  "category": "Open Source",
+  "description": "echo \"happy new year 2027\"",
+  "last_reviewed": "2026-12-31",
+  "read_minutes": 5,
+  "steps_count": 5,
+  "persona": "Open source enthusiast",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following FOSS Weekly #26.53: Man Pages Crisis, Best Distros, Linux and Android Apps in 2026, And Our First Linux Application. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 5 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "echo \"happy new year 2027\""
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Wishing you and your loved ones a wonderful 2027, filled with happiness, good health, and plenty of open source adventures 🎉 Last week I shared the Tuxmaze game. I have another gift for you this week. I utilized the holiday period to create a new open source application, YourFlix. It's a video player built on top of mpv. Point it to the folder where you keep your movies on the disk, and it displays them in a beautiful Netflix-like display with movie posters, star cast, summary and more. You can also resume from a previous playback. This way, you enjoy the media server like experience without taking up the trouble of setting up a media server. It's already been downloaded more than 500 times in the past 2 days and people are loving this idea. You can download it from the GitHub release page. There is AppImage, deb files and tar archive. I have taken AI assistance in the development process. There is a bug noticed on Xorg display server."
+   },
+   {
+    "heading": "Key points 2",
+    "text": "I will fix that. On Wayland, it works fine. Still, if you notice other issues, please let me know. Here is the repo link. I am also working on a few fun but educational games for my 5-year-old daughter. This will help her exercise her brain with logical, reasoning, and maths puzzles. I plan to release them for everyone so that parents and children all over the world benefit from it. Enjoy the new year 😀 Don't let us start the new year with the disappointment of missing our target. We are aiming to reach 100 new Plus members by year end. We have reached 73, needing 27 more. Please be one of them. You get 5 free ebooks, an ad-free website and Plus badges in the comments and the community. For the holidays, yearly membership is $44 instead of $49. That's $4 a month, less than the cost of a McDonald's burger meal. Prefer to pay once? Lifetime membership is just $129 instead of $149. Help us get to 100 please 💚 Become Plus Member and"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Support It's FOSS Thank you for being a Plus member. Your support gives us hope and the strength to keep going 💚 If you'd like to do more this holiday season, you can gift someone a Plus membership or make a one-time donation. This will help us create new content as well as new applications. You can also check our deals page where we list interesting offers on cloud storage, VPNs, courses and more. Forwarding this newsletter to a Linux-loving friend helps too. Donate to It's FOSS 📅 The year-end special Linux stories Last year, we made nine predictions for Linux. Won't brag, but all nine of them came true. Here are a few year-end special stories you can enjoy reading during the holidays: Nine distros that gained popularity and userbase this year. How things went for Ubuntu in 2026. Ten stories that defined the year 2026 for Linux and open source. Some of the best Linux apps we discovered in 2026. Why leave out the mobile devices? Check"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "all-9-of-our-linux-predictions-for-2026-came-true",
+  "title": "All 9 of Our Linux Predictions for 2026 Came True!",
+  "url": "https://itsfoss.com/news/linux-predictions-2026-came-true/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "We are not clairvoyant and yet we did see the future :) Not bragging but at the start of 2026, we made a few predictions on where things might move for Linux. Little did we know that all of them would be true by the year end.",
+  "last_reviewed": "2026-12-31",
+  "read_minutes": 8,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following All 9 of Our Linux Predictions for 2026 Came True!. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "We are not clairvoyant and yet we did see the future :) Not bragging but at the start of 2026, we made a few predictions on where things might move for Linux. Little did we know that all of them would be true by the year end."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "So last year, we shared nine predictions about what the Linux desktop landscape might look like in 2026. Some were fairly safe bets, while others were a little more ambitious. Now that the year is coming to an end, it's time to see how things actually played out. And, surprisingly, we got all nine right! From Wayland making further inroads into mainstream desktop environments to more applications embracing local AI, 2026 brought several developments that closely matched what we had anticipated. We also saw more RISC-V hardware, growing interest in immutable distributions, and European governments taking practical steps towards open source. Of course, getting a prediction right doesn't necessarily mean everything happened exactly as imagined. Some developments are still in their early stages, while others have gone further than we expected. Anyway, let's revisit our predictions and see what happened. 1. Wayland continued its takeover"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "Wayland's transition from an alternative to the default display protocol picked up pace this year. GNOME 50 completed the removal of X11 support from GDM, leaving Wayland as the only option for GNOME sessions. Ubuntu 26.04 LTS shipped with it too, bringing that change to one of the most widely used Linux distributions. KDE followed as well, with Plasma 6.8 dropping the ability to start an X11 session, making Wayland the only supported option for the desktop. Older X11 applications can still run through XWayland, so this doesn't mean your apps suddenly stop working. Even Linux Mint made progress. Cinnamon 6.8 brought its Wayland session out of experimental status, with improvements to multi-monitor setups, hardware acceleration, and everyday desktop interactions. X11 remains the default, but Wayland is now a fully supported option rather than something you have to try at your own risk. Smaller desktop environments are moving along as"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "well. LXQt made further progress with its Wayland session, although Lubuntu 26.04 still shipped without Wayland on its installation image. Budgie went further as Ubuntu Budgie 26.04 switched to Wayland with labwc. MATE, meanwhile, is still catching up, but two independent projects are working to bring it to Wayland. X11 isn't disappearing overnight, and several desktop environments still rely on it. But with GNOME and KDE making the switch and Cinnamon finally offering a mature Wayland session, the new course is hard to miss. 2. More Linux apps saw local AI integration Our prediction that more Linux apps would embrace local AI turned out to be a good one. Developers made it easier to bring locally running models into everyday desktop workflows, rather than limiting them to terminal experiments. For example, you can now integrate local AI into Obsidian using Ollama. LM Studio also brought voice transcription to Linux, while Klara is an"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "local-ai-weekly-16-small-enough-to-keep",
+  "title": "Local AI Weekly #16: Small Enough to Keep",
+  "url": "https://itsfoss.com/newsletter/local-ai-weekly-16/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "A 27B model in a 6GB file. Speech-to-text in under 40MB. An image generator hiding inside a font. AI models are getting small enough to keep on your own disk.",
+  "last_reviewed": "2026-12-30",
+  "read_minutes": 4,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Local AI Weekly #16: Small Enough to Keep. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 4 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "A 27B model in a 6GB file. Speech-to-text in under 40MB. An image generator hiding inside a font. AI models are getting small enough to keep on your own disk."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Last week I said \"that's it for this year (probably)\". The \"probably\" won. It's another short edition, but the theme picked itself. The most interesting models this week are the ones that got small. 📋 If a lot of it seems too technical, that's okay. The Local AI series will cover the essential terms soon and then you will understand most of this technical news more clearly. For now, think of it as your starting days with Linux. Lots of jargon, a bit overwhelming. But you stayed on it and improved without even realizing it. 📡 Open Model News Loyal 6GB is a 27B model that fits in a single 6.16GB file. The Qwen 3.8 27B model it's built from takes 53.8GB. On the model card, the small one beats the original in all six listed benchmarks, which cover instruction following and tool calling. I'd wait for independent tests before believing that fully. Unsloth Dynamic v3.5 is the easier one to try. It's a new way of compressing models, and Qwen4"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "35B is the first to get it. The 2-bit build is 15.7GB and keeps about 95% of the FP8 model's performance, going by Unsloth's own tests. The \"runs on 16GB RAM\" claim comes with a condition. That's RAM and VRAM combined, with part of the model kept on your SSD. If you already have Unsloth's Qwen4 files, check the repo again, as many of them were replaced. 🎙️ Speech models that fit anywhere TinyASR is Telegram's speech-to-text model, and it's now free for anyone to use. It covers 75 languages. You download a pack of 30 to 38MB for the language you need, and it works offline on the CPU. It's also the top trending model on Hugging Face. Pavel Durov, Telegram founder, calls it the best on-device model in 75 languages. Telegram's own numbers are a bit more modest and Apple's speech recognition is still ahead in English, Spanish, French, German and Japanese. TinyASR does much better in languages like Hindi, Bengali and Tamil. Those are the"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "Indian subcontinent languages. And that's where the next small speech model SraVaani 1.5 comes. This one understands 67 Indian languages and dialects. That includes Tulu and Kokborok, which other commercial tools don't cover at all. It has 458M parameters, takes around 940MB, which is still decently small. 🔍 Discover AI tools Neuron.ttf is a weird but fun little project. It's a text-to-image model inside a font file. That's why it's called \"ttf\". You type a prompt and the font itself draws a 192x128 picture, with no GPU or server involved. It's a 12.5MB download for the web version. But it knows only 85 subjects and don't expect a Nano banana level image generation. So, not very useful, but still fun. Local Skydive, shared by Hugging Face co-founder Julien Chaumond, is an open source take on OpenAI's Skydive. You tell your Mac what to do and an open model does it, fully offline. The app is under 1MB, but the Holo4 model behind it is"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-deepin-27-0-0",
+  "title": "Distribution Release: deepin 27.0.0",
+  "url": "https://distrowatch.com/13085",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "The deepin project has launched deepin 27 which sees the return of \"Fashion Mode\", an AI agent which can carry out tasks on the desktop, and a utility can turn speech into text. \"Fashion Mode returns. The floating taskbar gives widgets, app icons, and the system tray their....",
+  "last_reviewed": "2026-12-30",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: deepin 27.0.0. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The deepin project has launched deepin 27 which sees the return of \"Fashion Mode\", an AI agent which can carry out tasks on the desktop, and a utility can turn speech into text. \"Fashion Mode returns. The floating taskbar gives widgets, app icons, and the system tray their...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The deepin project has launched deepin 27 which sees the return of \"Fashion Mode\", an AI agent which can carry out tasks on the desktop, and a utility can turn speech into text. \"Fashion Mode returns. The floating taskbar gives widgets, app icons, and the system tray their...."
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-endeavouros-2026-12-28",
+  "title": "Distribution Release: EndeavourOS 2026.12.28",
+  "url": "https://distrowatch.com/13086",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "Bryan Poerwo has announced the availability of a new major version of EndeavourOS. Code-name \"Triton\", the latest release of the project's Arch-based Linux distribution, runs KDE Plasma on Wayland in live mode and offers the COSMIC desktop (which replaces MATE) and the Sway compositor (instead of i3) as....",
+  "last_reviewed": "2026-12-30",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: EndeavourOS 2026.12.28. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "Bryan Poerwo has announced the availability of a new major version of EndeavourOS. Code-name \"Triton\", the latest release of the project's Arch-based Linux distribution, runs KDE Plasma on Wayland in live mode and offers the COSMIC desktop (which replaces MATE) and the Sway compositor (instead of i3) as...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "Bryan Poerwo has announced the availability of a new major version of EndeavourOS. Code-name \"Triton\", the latest release of the project's Arch-based Linux distribution, runs KDE Plasma on Wayland in live mode and offers the COSMIC desktop (which replaces MATE) and the Sway compositor (instead of i3) as...."
+   }
+  ],
+  "concept_slugs": [
+   "kde-plasma",
+   "wayland",
+   "linux",
+   "open-source"
+  ]
+ },
+ {
   "slug": "9-linux-distros-that-made-it-big-in-2026",
   "title": "9 Linux Distros That Made It Big in 2026",
   "url": "https://itsfoss.com/news/linux-distros-2026/",

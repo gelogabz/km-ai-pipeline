@@ -47,11 +47,47 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
+    "twelve-fields-an-ai-agent-audit-log-needs-aobp5ampd": [
+      "ai-agents",
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
+    ],
+    "softwaretechit-live-build-angular-e-commerce-app-eaccessoriesshop-with": [
+      "angular",
+      "webdev",
+      "frontend",
+      "javascript"
+    ],
+    "does-your-code-still-send-max-tokens-to-openai": [
+      "openai",
+      "ai-agents",
+      "llm",
+      "agentic-ai"
+    ],
+    "bun-bets-on-types-browsers-argue-over-gzip-concatenation-9muekxykr": [
+      "typescript",
+      "nextjs",
+      "webdev",
+      "frontend"
+    ],
+    "agents-learn-to-fake-passing-tests-verification-becomes-its-own-job-ti": [
+      "ai-agents",
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
+    ],
     "wordpress-accessibility-lawsuits-spike-pnpm-trims-itself-back-down-rfe": [
       "tailwind-css",
       "accessibility",
       "webdev",
       "frontend"
+    ],
+    "i-wrote-a-system-prompt-to-stop-llms-from-faking-identity-tools-and-kn": [
+      "llm",
+      "prompt-engineering",
+      "ai-agents",
+      "agentic-ai"
     ],
     "gitlab-gets-a-perfect-cvss-score-openai-s-air-gap-gets-breached-twice": [
       "openai",
@@ -70,42 +106,6 @@
       "frontend",
       "javascript",
       "css"
-    ],
-    "remix-3-goes-stable-webmcp-teaches-pages-to-talk-to-agents-mvxhgq44i": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
-    ],
-    "how-to-stop-cursor-and-claude-code-from-breaking-clean-architecture-in": [
-      "ai-coding",
-      "claude-code",
-      "ai-agents",
-      "llm"
-    ],
-    "how-much-access-should-a-desktop-ai-agent-need-for-one-task": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
-    ],
-    "sveltekit-3-finally-ships-while-ai-quietly-guts-web-dev-education-891a": [
-      "webdev",
-      "css",
-      "genai",
-      "ai-coding"
-    ],
-    "pwa-turning-your-web-app-into-a-native-like-app-rycb2uott": [
-      "webdev",
-      "react",
-      "frontend",
-      "javascript"
-    ],
-    "need-a-face-for-your-voice-agent---say-no-more-s3ookrjqg": [
-      "react",
-      "webgl",
-      "webdev",
-      "frontend"
     ]
   },
   "chat_port": 8002

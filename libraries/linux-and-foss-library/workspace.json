@@ -49,6 +49,18 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by It's FOSS or DistroWatch. Always confirm details on the original article."
   },
   "topic_concepts": {
+    "distribution-release-ideal-os-2027-01-01": [
+      "debian",
+      "linux",
+      "open-source",
+      "linux-distribution"
+    ],
+    "15-rising-linux-distros-to-watch-out-for-in-2027": [
+      "linux",
+      "open-source",
+      "linux-distribution",
+      "free-software"
+    ],
     "this-small-us-shop-has-shipped-5-000-linux-laptops-since-2007-and-it-d": [
       "linux",
       "open-source",
@@ -60,6 +72,12 @@
       "open-source",
       "linux-distribution",
       "free-software"
+    ],
+    "distribution-release-kali-linux-2026-4": [
+      "gnome",
+      "linux",
+      "open-source",
+      "linux-distribution"
     ],
     "all-9-of-our-linux-predictions-for-2026-came-true": [
       "linux",

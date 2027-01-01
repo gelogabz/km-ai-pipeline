@@ -1,5 +1,99 @@
 [
  {
+  "slug": "distribution-release-ideal-os-2027-01-01",
+  "title": "Distribution Release: iDeal OS 2027.01.01",
+  "url": "https://distrowatch.com/13088",
+  "agency": "DistroWatch",
+  "category": "Debian",
+  "description": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks....",
+  "last_reviewed": "2027-01-01",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Debian user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: iDeal OS 2027.01.01. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks...."
+   }
+  ],
+  "concept_slugs": [
+   "debian",
+   "linux",
+   "open-source",
+   "linux-distribution"
+  ]
+ },
+ {
+  "slug": "15-rising-linux-distros-to-watch-out-for-in-2027",
+  "title": "15 Rising Linux Distros to Watch Out For in 2027",
+  "url": "https://itsfoss.com/news/rising-distros-watch-2027/",
+  "agency": "It's FOSS",
+  "category": "Linux",
+  "description": "From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027.",
+  "last_reviewed": "2027-01-01",
+  "read_minutes": 8,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1",
+   "Key points 2",
+   "Key points 3"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following 15 Rising Linux Distros to Watch Out For in 2027. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "From ambitious newcomers to experimental desktops exploring new directions, these Linux distributions deserve your attention in 2027."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "There is always something interesting happening in the Linux world. While familiar distributions continue to evolve, new projects keep showing up with their own ideas about what a Linux operating system should look like. Some are building their own desktop environments and package managers; others are experimenting with immutable systems or bringing Linux to hardware that has traditionally been difficult to support. And then there are distro projects using AI in ways that go beyond simply adding another chatbot to the desktop. Not all of them are ready for everyday use just yet, but that's part of what makes them interesting. Here are some Linux distributions and related projects worth keeping an eye on as we head into 2027. 1. Pond If you like the idea of Arch Linux but would rather not spend hours assembling a desktop environment, Pond is an interesting alternative. Developed by Butterfly Interaction, this rolling-release"
+   },
+   {
+    "heading": "Key points 2",
+    "text": "distribution uses the Niri Wayland compositor and builds its desktop around a colorful sidebar, a compact dock, a minimap for managing workspaces, and a keyboard-focused launcher. Its package manager also takes care of choosing between Pacman, Nix, and Flatpak as the default source for individual applications. Pond is still labeled an Early Preview, but it already has a simplified installer, hardware detection, automatic driver setup, and bootable snapshots around Pacman transactions. There's even a Windows installer designed to make dual-booting less painful. Its unusual desktop design and effort to make a Niri-based environment approachable make Pond worth following as it matures through 2027. 2. namiOS The interesting thing about namiOS is how much of the system it lets you define through plain configuration files. Built around its own nami package manager and Nixpkgs, the immutable distribution separates system, user, and project"
+   },
+   {
+    "heading": "Key points 3",
+    "text": "settings into three declarative files. It also comes with a custom desktop built around the niri compositor and GNOME apps, with features like tiling and scrolling window layouts, atomic rollbacks, and hourly backups being included. The project is still in alpha, with access to namiOS distributed through its tester signup. Its separate nami package manager, however, is publicly available for existing Linux installations. It's 0.51.0 release added a share sheet and OCR-based text extraction, including the ability to select and copy text from images. Its focus on declarative configuration and workflows that accommodate both people and AI agents makes it an interesting project to follow. 3. PulsarOS Bitten Fruit PulsarOS Bitten Fruit takes the macOS-inspired Linux desktop idea beyond a familiar dock and top panel. It aims to recreate the overall workflow with its own applications, global menus, Mission Control-style window management,"
+   }
+  ],
+  "concept_slugs": [
+   "linux",
+   "open-source",
+   "linux-distribution",
+   "free-software"
+  ]
+ },
+ {
   "slug": "this-small-us-shop-has-shipped-5-000-linux-laptops-since-2007-and-it-d",
   "title": "This Small US Shop Has Shipped 5,000 Linux Laptops Since 2007, and It Doesn't Make Any of Them",
   "url": "https://itsfoss.com/interview/linux-laptop-company-erik/",
@@ -101,6 +195,48 @@
    "open-source",
    "linux-distribution",
    "free-software"
+  ]
+ },
+ {
+  "slug": "distribution-release-kali-linux-2026-4",
+  "title": "Distribution Release: Kali Linux 2026.4",
+  "url": "https://distrowatch.com/13087",
+  "agency": "DistroWatch",
+  "category": "Linux",
+  "description": "The Kali Linux project has announced the release of Kali Linux 2026.4. Some of the key changes in this release involve improving the GNOME desktop's performance. \"With this release, we are updating GNOME to version 51, bringing another round of performance improvements and quality-of-life changes to the Kali....",
+  "last_reviewed": "2026-12-31",
+  "read_minutes": 2,
+  "steps_count": 5,
+  "persona": "Linux user",
+  "headings": [
+   "At a glance",
+   "Before you start",
+   "Summary",
+   "Key points 1"
+  ],
+  "sections": [
+   {
+    "heading": "At a glance",
+    "text": "Who this is for: Linux users and open source readers following Distribution Release: Kali Linux 2026.4. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+   },
+   {
+    "heading": "Before you start",
+    "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+   },
+   {
+    "heading": "Summary",
+    "text": "The Kali Linux project has announced the release of Kali Linux 2026.4. Some of the key changes in this release involve improving the GNOME desktop's performance. \"With this release, we are updating GNOME to version 51, bringing another round of performance improvements and quality-of-life changes to the Kali...."
+   },
+   {
+    "heading": "Key points 1",
+    "text": "The Kali Linux project has announced the release of Kali Linux 2026.4. Some of the key changes in this release involve improving the GNOME desktop's performance. \"With this release, we are updating GNOME to version 51, bringing another round of performance improvements and quality-of-life changes to the Kali...."
+   }
+  ],
+  "concept_slugs": [
+   "gnome",
+   "linux",
+   "open-source",
+   "linux-distribution"
   ]
  },
  {

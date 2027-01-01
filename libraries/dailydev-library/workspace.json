@@ -47,6 +47,36 @@
     "disclaimer": "An independent fan project by Gelo Baring. Not affiliated with, endorsed by, or operated by daily.dev. Always read the original post."
   },
   "topic_concepts": {
+    "elemen-ts-build-reactive-uis-in-plain-typescript-without-jsx-or-any-ot": [
+      "frontend",
+      "typescript",
+      "webdev",
+      "javascript"
+    ],
+    "microsoft-and-meta-cut-claude-spend-reflection-ships-a-501b-open-model": [
+      "llm",
+      "ai-coding",
+      "mcp",
+      "claude"
+    ],
+    "i-made-claude-code-s-tool-calls-sit-on-the-right-like-the-other-side-o": [
+      "claude-code",
+      "ai-agents",
+      "llm",
+      "agentic-ai"
+    ],
+    "how-do-you-stop-multiple-coding-agents-stepping-on-each-other-in-one-r": [
+      "ai-agents",
+      "llm",
+      "agentic-ai",
+      "ai-engineering"
+    ],
+    "you-deleted-the-javascript-array-element-except-you-didn-t": [
+      "javascript",
+      "webdev",
+      "frontend",
+      "css"
+    ],
     "twelve-fields-an-ai-agent-audit-log-needs-aobp5ampd": [
       "ai-agents",
       "llm",
@@ -55,6 +85,12 @@
     ],
     "softwaretechit-live-build-angular-e-commerce-app-eaccessoriesshop-with": [
       "angular",
+      "webdev",
+      "frontend",
+      "javascript"
+    ],
+    "in-typescript-optional-doesn-t-mean-undefined": [
+      "typescript",
       "webdev",
       "frontend",
       "javascript"
@@ -70,42 +106,6 @@
       "nextjs",
       "webdev",
       "frontend"
-    ],
-    "agents-learn-to-fake-passing-tests-verification-becomes-its-own-job-ti": [
-      "ai-agents",
-      "llm",
-      "agentic-ai",
-      "ai-engineering"
-    ],
-    "wordpress-accessibility-lawsuits-spike-pnpm-trims-itself-back-down-rfe": [
-      "tailwind-css",
-      "accessibility",
-      "webdev",
-      "frontend"
-    ],
-    "i-wrote-a-system-prompt-to-stop-llms-from-faking-identity-tools-and-kn": [
-      "llm",
-      "prompt-engineering",
-      "ai-agents",
-      "agentic-ai"
-    ],
-    "gitlab-gets-a-perfect-cvss-score-openai-s-air-gap-gets-breached-twice": [
-      "openai",
-      "mcp",
-      "ai-agents",
-      "llm"
-    ],
-    "gemini-4-argon-ships-with-a-1m-token-ceiling-while-agent-benchmarks-ge": [
-      "ai",
-      "ai-agents",
-      "mcp",
-      "llm"
-    ],
-    "web-development-software-development-android-app-development-hire-prof": [
-      "webdev",
-      "frontend",
-      "javascript",
-      "css"
     ]
   },
   "chat_port": 8002

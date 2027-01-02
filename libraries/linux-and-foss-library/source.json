@@ -48,13 +48,93 @@
   },
   "topics": [
     {
+      "slug": "distribution-release-mocaccinoos-27-01",
+      "title": "Distribution Release: MocaccinoOS 27.01",
+      "url": "https://distrowatch.com/13089",
+      "category": "Linux",
+      "agency": "DistroWatch",
+      "persona": "Linux user",
+      "description": "The MocaccinoOS team has announced the availability of MocaccinoOS 27.01, an updated build of the project's set of Gentoo-based Linux distributions with COSMIC, GNOME, KDE Plasma, MATE and Xfce desktop environments: \"We're excited to kick off 2027 with the release of MocaccinoOS 27.01, bringing improved language support, updated....",
+      "date": "2027-01-02",
+      "read_minutes": 2,
+      "steps_count": 5,
+      "concepts": [
+        "kde-plasma",
+        "gnome",
+        "linux",
+        "open-source"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following Distribution Release: MocaccinoOS 27.01. What it costs: Free to read at DistroWatch; check the original article for access terms. How long it takes: 2 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original DistroWatch article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "The MocaccinoOS team has announced the availability of MocaccinoOS 27.01, an updated build of the project's set of Gentoo-based Linux distributions with COSMIC, GNOME, KDE Plasma, MATE and Xfce desktop environments: \"We're excited to kick off 2027 with the release of MocaccinoOS 27.01, bringing improved language support, updated...."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "The MocaccinoOS team has announced the availability of MocaccinoOS 27.01, an updated build of the project's set of Gentoo-based Linux distributions with COSMIC, GNOME, KDE Plasma, MATE and Xfce desktop environments: \"We're excited to kick off 2027 with the release of MocaccinoOS 27.01, bringing improved language support, updated...."
+        }
+      ]
+    },
+    {
+      "slug": "18-interesting-linux-terminal-tools-i-will-keep-on-using-in-2027",
+      "title": "18 Interesting Linux Terminal Tools I Will Keep on Using in 2027",
+      "url": "https://itsfoss.com/interesting-terminal-tools/",
+      "category": "Linux",
+      "agency": "It's FOSS",
+      "persona": "Linux user",
+      "description": "Some terminal tools are productive, some are fun, some make your terminal beautiful. Here are some of the best Linux terminal tools we come across.",
+      "date": "2027-01-02",
+      "read_minutes": 8,
+      "steps_count": 5,
+      "concepts": [
+        "linux",
+        "open-source",
+        "linux-distribution",
+        "free-software"
+      ],
+      "sections": [
+        {
+          "heading": "At a glance",
+          "text": "Who this is for: Linux users and open source readers following 18 Interesting Linux Terminal Tools I Will Keep on Using in 2027. What it costs: Free to read at It's FOSS; check the original article for access terms. How long it takes: 8 minutes."
+        },
+        {
+          "heading": "Before you start",
+          "text": "Skim the summary, open the original It's FOSS article for links and screenshots, and note which distribution or project you use."
+        },
+        {
+          "heading": "Summary",
+          "text": "Some terminal tools are productive, some are fun, some make your terminal beautiful. Here are some of the best Linux terminal tools we come across."
+        },
+        {
+          "heading": "Key points 1",
+          "text": "I like exploring new terminal tools, and 2026 gave me plenty of them. Some solve a very specific problem, like making sense of messy log files. Others are here because they make the terminal a more fun place to be. I've picked a handful of them for this list as they are going to be part of my workflow. Not all of them are brand new, some have been around for years. This is also not a ranking, so jump to whatever sounds useful to you. I've linked the GitHub page of each tool, where you'll find the installation steps for your distro. 1. Terminal Text Editor (TTT) If you like VS Code but want to stay in the terminal, start with TTT. It's a single Go binary that gives you a file explorer, tabs, split panes, a command palette and Git integration, with no configuration needed. What I liked most is the mouse support. It goes beyond clicking and scrolling, because the right-click menu changes depending on where you click. Multiple cursors also"
+        },
+        {
+          "heading": "Key points 2",
+          "text": "worked for me without any plugins. You'll need to install ripgrep for the workspace search, and a language server for each language you want completions in. If Vim-style editors feel like too much to learn, TTT is worth a try. I've covered it in detail in its dedicated article. 2. Newsboat Newsboat is an RSS and Atom feed reader for the terminal. Its built-in HTML renderer lets you read many articles in full, without opening a browser. You can filter out articles by title, author or content, and combine several feeds into one based on your own rules. It also works with services like The Old Reader and NewsBlur, and there's basic podcast support. I've set it up as a custom tab in Linux Mint's Velocitty terminal, so my feeds are just a couple of clicks away. You can do something similar in any terminal that supports profiles or startup commands. 3. Rich-CLI Think of Rich-CLI as a prettier way to look at files. Run rich with a file name,"
+        },
+        {
+          "heading": "Key points 3",
+          "text": "and it detects the format and displays it properly. Code gets syntax highlighting, Markdown gets rendered, JSON gets formatted, and CSV files turn into neat tables. rich README.md rich data.csv rich script.py -n -g --theme dracula In the last command, -n adds line numbers and -g adds indentation guides. There's also a --pager option for long files, and you can export the output to an HTML file with -o. 4. Ziggity Ziggity is a terminal interface for Git, written in Zig. If you've used Lazygit, the workflow will feel familiar, but this one is written from scratch and not a port. You can stage individual lines, commit, rebase and browse the history, with a live diff next to it. Slow operations like fetch and push run in the background, so the interface doesn't freeze while you wait. It's small too. The project lists a 1.9 MB binary that starts in about 3.2 ms, though those are its own numbers. Whether it can replace Lazygit for you"
+        }
+      ]
+    },
+    {
       "slug": "distribution-release-ideal-os-2027-01-01",
       "title": "Distribution Release: iDeal OS 2027.01.01",
       "url": "https://distrowatch.com/13088",
       "category": "Debian",
       "agency": "DistroWatch",
       "persona": "Debian user",
-      "description": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks....",
+      "description": "The iDeal OS project has published an update to bring its distribution up to date with its parent, MX Linux. The release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks to the....",
       "date": "2027-01-01",
       "read_minutes": 2,
       "steps_count": 5,
@@ -75,11 +155,11 @@
         },
         {
           "heading": "Summary",
-          "text": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks...."
+          "text": "The iDeal OS project has published an update to bring its distribution up to date with its parent, MX Linux. The release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks to the...."
         },
         {
           "heading": "Key points 1",
-          "text": "The iDeal OS project has published an update to bring its distribution up to date with the project's parent, MX Linux. The project's release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks...."
+          "text": "The iDeal OS project has published an update to bring its distribution up to date with its parent, MX Linux. The release announcement states: \"We are pleased to announce the release of iDeal OS 4.7, a maintenance update following MX Linux 25.4 and Debian 13.8 (thanks to the...."
         }
       ]
     },
